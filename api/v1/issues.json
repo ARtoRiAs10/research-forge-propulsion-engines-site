@@ -1,0 +1,103 @@
+{
+  "domain": "propulsion-engines",
+  "issues": [
+    {
+      "week": "2026-W52",
+      "title": "Weekly Letter — 2026-W52",
+      "date": "2026-12-21",
+      "paper_ids": [
+        "2610.21188",
+        "2609.17600",
+        "2305.03674",
+        "2208.13740",
+        "1208.4779",
+        "2111.09251",
+        "2408.07566",
+        "1110.1163",
+        "2502.19315",
+        "2501.17058",
+        "2011.14797",
+        "2002.07058",
+        "2201.02676",
+        "2205.09437",
+        "1708.05639",
+        "0808.2257",
+        "2504.17261",
+        "2406.02811",
+        "2106.01376",
+        "1209.1684",
+        "2409.10837",
+        "2005.00105",
+        "2208.13887",
+        "2007.13201",
+        "2302.01959",
+        "2111.04057",
+        "2512.03990",
+        "2010.08151",
+        "2001.04542",
+        "2301.00116"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2610.21188",
+          "rank": 1,
+          "title": "Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles",
+          "score": 0.147059,
+          "topics": [
+            "ice-hybrid",
+            "combustion-chemical-kinetics"
+          ],
+          "one_line": "We evaluate five synthetic fault types on 217 steady-state operating points from a heavy-duty diesel engine, excluding all measurements at selected engine speeds from training."
+        },
+        {
+          "paper_id": "2609.17600",
+          "rank": 2,
+          "title": "Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor",
+          "score": 0.121921,
+          "topics": [
+            "combustion-chemical-kinetics",
+            "ice-hybrid",
+            "fuel-cells-hydrogen",
+            "rocket-jet-propulsion"
+          ],
+          "one_line": "This study investigates aerothermal holding mechanisms, flashback safety margins, and emission pathways in a dual-swirl combustor across equivalence ratios from 0.55 to 1.00."
+        },
+        {
+          "paper_id": "2305.03674",
+          "rank": 3,
+          "title": "A reaction mechanism for oxygen plasmas",
+          "score": 0.09167,
+          "topics": [
+            "electric-propulsion",
+            "combustion-chemical-kinetics"
+          ],
+          "one_line": "The kinetic scheme is validated in a DC glow discharge for gas pressures of 0.2-10 Torr and currents of 10-40 mA, using the 0D LisbOn KInetics (LoKI) simulation tool and available experimental data."
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "ice-hybrid",
+          "count": 9
+        },
+        {
+          "topic": "thermodynamic-cycles",
+          "count": 8
+        },
+        {
+          "topic": "combustion-chemical-kinetics",
+          "count": 7
+        },
+        {
+          "topic": "rocket-jet-propulsion",
+          "count": 6
+        },
+        {
+          "topic": "engine-control-ml",
+          "count": 6
+        }
+      ],
+      "text": "Weekly Letter 2026-W52: 30 papers ranked. Top picks: #1 Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles; #2 Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor; #3 A reaction mechanism for oxygen plasmas. Active topics: ice-hybrid (9), thermodynamic-cycles (8), combustion-chemical-kinetics (7), rocket-jet-propulsion (6), engine-control-ml (6).",
+      "issue_number": 1
+    }
+  ]
+}

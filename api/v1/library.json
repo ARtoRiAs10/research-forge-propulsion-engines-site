@@ -1,0 +1,45 @@
+{
+  "domain": "propulsion-engines",
+  "library": {
+    "datasets": [
+      {
+        "name": "MATH",
+        "count": 2
+      }
+    ],
+    "tools": [
+      "Cantera",
+      "CoolProp",
+      "OpenFOAM",
+      "SciPy",
+      "PyTorch",
+      "pyomo"
+    ],
+    "sources": {
+      "arxiv_categories": [
+        "physics.flu-dyn",
+        "physics.chem-ph",
+        "physics.app-ph",
+        "eess.SY"
+      ],
+      "arxiv_query": "cat:physics.flu-dyn OR cat:physics.chem-ph OR cat:physics.app-ph OR cat:eess.SY",
+      "openalex": false,
+      "semantic_scholar": true,
+      "crossref": true,
+      "biorxiv": false,
+      "ntrs": true,
+      "metadata_sources": [],
+      "max_results_per_run": 60,
+      "lookback_days": 30
+    },
+    "metadata_sources": [],
+    "eval": {},
+    "method_families": [
+      "cycle_calculator",
+      "nozzle_flow",
+      "mechanism_reduction",
+      "engine_map",
+      "ignition_delay"
+    ]
+  }
+}

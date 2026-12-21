@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engine Control &amp; ML · Research Forge — Propulsion &amp; Engines</title>
+  <meta name="description" content="Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-propulsion-engines-site">
+  <link rel="stylesheet" href="/research-forge-propulsion-engines-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-propulsion-engines-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-propulsion-engines-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-propulsion-engines-site/topics/engine-control-ml/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-propulsion-engines-site/" aria-label="Research Forge — Propulsion &amp; Engines home">
+      <img class="mark" src="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" alt="" width="28" height="28">
+      <span>Research Forge — Propulsion &amp; Engines</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a><a href="/research-forge-propulsion-engines-site/library/">Library</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-propulsion-engines-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a><a href="/research-forge-propulsion-engines-site/library/">Library</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a>
+        <a href="/research-forge-propulsion-engines-site/llms.txt">llms.txt</a><a href="/research-forge-propulsion-engines-site/api/v1/index.json">JSON API</a><a href="/research-forge-propulsion-engines-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast tight w">
+  <nav class="crumbs"><a href="/research-forge-propulsion-engines-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><span aria-hidden="true">/</span><span>Engine Control &amp; ML</span></nav>
+  <p class="kicker"><i></i>engine-control-ml<span>6 papers</span></p>
+  <h1>Engine Control &amp; ML</h1>
+  <p class="dek">Engine control, estimation, diagnostics and learned surrogates.</p>
+</section>
+<section class="w">
+  
+  <ol class="plist">
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">28</span><span>2020-10-16</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2010-08151/">Physics-based Machine Learning Discovered Nano-circuitry for Nonlinear Ion Transport in Nanoporous Electrodes</a></h3>
+        <p class="dek2">This bridging technique allows us to gain physical insights of ion dynamics in nanoporous electrodes, such as the non-ideal cyclic voltammetry.</p>
+        <div class="pm"><span>Hualin Zhan, Richard Sandberg, Fan Feng, Qinghua Liang, Ke Xie, Lianhai Zu, Dan Li, Jeffe…</span></div>
+      </div>
+      <div class="pr-n"><span>0.023</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">4</span><span>2022-08-29</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2208-13740/">Transport of aerosols and nanoparticles through respirators and masks</a></h3>
+        <p class="dek2">In several countries wearing multiple surgical masks or N95 respirators was mandatory in public during the COVID pandemic.</p>
+        <div class="pm"><span>K. V. Chinmaya, Moumita Ghosh, G Mohan Rao, Siddharth Ghosh</span></div>
+      </div>
+      <div class="pr-n"><span>0.071</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">30</span><span>2022-12-31</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2301-00116/">Diffusion within pores fully revealed by magnetic resonance</a></h3>
+        <p class="dek2">Here, we address this challenge by employing a special sequence of magnetic field gradient pulses for measuring the diffusion propagator, which allows for `listening to the drum&#39; and determining not only the pore&#39;s shap…</p>
+        <div class="pm"><span>Evren Özarslan, Cem Yolcu, Alfredo Ordinola, Deneb Boito, Tom Dela Haije, Mathias Højgaar…</span></div>
+      </div>
+      <div class="pr-n"><span>0.016</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">18</span><span>2024-06-04</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2406-02811/">Changes in boiling controlled by molar concentration-dependent diffusion of surfactants</a></h3>
+        <p class="dek2">While this heat transfer mechanism is generally effective, a rapid increase in surface temperature can lead to hydrodynamic instabilities, resulting in a boiling crisis.</p>
+        <div class="pm"><span>Mario R. Mata, Matic Može, Armin Hadžić, Giseop Lee, Blake Naccarato, Isaac Berk, Iztok G…</span><a class="topic" href="/research-forge-propulsion-engines-site/topics/heat-transfer/">Heat Transfer</a></div>
+      </div>
+      <div class="pr-n"><span>0.032</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">7</span><span>2024-08-14</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2408-07566/">Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys</a></h3>
+        <p class="dek2">The innovation lies in parametrization of startup control sequence and application of an evolutionary algorithm (NSGA-II) to improve control performance, significantly reducing startup time and energy consumption.</p>
+        <div class="pm"><span>Chengyuan Li, Leran Guo, Shanfang Huang, Jian Deng</span><a class="topic" href="/research-forge-propulsion-engines-site/topics/thermodynamic-cycles/">Thermodynamic Cycles</a></div>
+      </div>
+      <div class="pr-n"><span>0.062</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+    <li class="pr">
+      <div class="pr-d"><span class="rank">27</span><span>2025-12-03</span><span class="src src-arxiv">arxiv</span></div>
+      <div>
+        <h3><a href="/research-forge-propulsion-engines-site/papers/2512-03990/">Applied Neural Network-Based Active Control for Vortex-Induced Vibrations Suppression in a Two-Degree-of-Freedom Cylinder</a></h3>
+        <p class="dek2">Both strategies significantly enhance vibration suppression, achieving up to 99% reduction in vibrations despite uncertainties in the system.</p>
+        <div class="pm"><span>Soha Ilbeigi, Ashkan Bagherzadeh, Alireza Sharifi</span></div>
+      </div>
+      <div class="pr-n"><span>0.024</span><small>score</small><span class="cites">0 cites</span></div>
+    </li>
+    
+  </ol>
+  
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-propulsion-engines-site/">
+          <img class="mark" src="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" alt="" width="28" height="28">
+          <span>Research Forge — Propulsion &amp; Engines</span>
+        </a>
+        <p>Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.</p>
+        <p class="muted">Week 2026-W52 · 30 papers · 9 topics · 5 prototypes · 0 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Code Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-propulsion-engines-site/library/">Datasets &amp; tools</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-propulsion-engines-site/llms.txt">llms.txt</a><a href="/research-forge-propulsion-engines-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-propulsion-engines-site/api/v1/index.json">JSON API</a><a href="/research-forge-propulsion-engines-site/feed.xml">RSS</a><a href="/research-forge-propulsion-engines-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-propulsion-engines-site/assets/site.js" defer></script>
+</body>
+</html>

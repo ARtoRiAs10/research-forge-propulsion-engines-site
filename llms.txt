@@ -1,0 +1,59 @@
+# Research Forge — Propulsion & Engines
+
+> Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.
+
+Weekly screened research for the Propulsion & Engines domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-propulsion-engines-site/api/v1/index.json`.
+
+Counts: 30 papers, 9 topics, 5 prototypes, 0 repositories, 1 issue(s).
+
+## This week
+
+- [Weekly Letter — 2026-W52](/research-forge-propulsion-engines-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 30 papers ranked. Top picks: #1 Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles; #2 Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor; #3 A reaction mechanism for oxygen plasmas. Active topics: ice-hybrid (9), thermodynamic-cycles (8), combustion-chemical-kinetics (7), rocket-jet-propulsion (6), engine-control-ml (6).
+
+## Topics
+
+- [Combustion & Chemical Kinetics](/research-forge-propulsion-engines-site/topics/combustion-chemical-kinetics/index.md): 7 papers. Reaction mechanisms, ignition, flames, emissions formation.
+- [Turbomachinery](/research-forge-propulsion-engines-site/topics/turbomachinery/index.md): 2 papers. Turbines, compressors, fans and blade aerodynamics.
+- [Rocket & Jet Propulsion](/research-forge-propulsion-engines-site/topics/rocket-jet-propulsion/index.md): 6 papers. Nozzles, thrust chambers, air-breathing and rocket engines.
+- [Electric Propulsion](/research-forge-propulsion-engines-site/topics/electric-propulsion/index.md): 3 papers. Ion and Hall thrusters, plasma propulsion, power processing.
+- [ICE & Hybrid Powertrains](/research-forge-propulsion-engines-site/topics/ice-hybrid/index.md): 9 papers. Internal combustion engines, hybrid and electrified powertrains.
+- [Thermodynamic Cycles](/research-forge-propulsion-engines-site/topics/thermodynamic-cycles/index.md): 8 papers. Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.
+- [Heat Transfer](/research-forge-propulsion-engines-site/topics/heat-transfer/index.md): 6 papers. Conduction, convection, radiation, cooling and thermal management.
+- [Fuel Cells & Hydrogen](/research-forge-propulsion-engines-site/topics/fuel-cells-hydrogen/index.md): 4 papers. Fuel cell systems, electrolysis, hydrogen storage and combustion.
+- [Engine Control & ML](/research-forge-propulsion-engines-site/topics/engine-control-ml/index.md): 6 papers. Engine control, estimation, diagnostics and learned surrogates.
+
+## Top papers
+
+- [Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles](/research-forge-propulsion-engines-site/papers/2610-21188/index.md) — score 0.147, 0 citations
+- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122, 0 citations
+- [A reaction mechanism for oxygen plasmas](/research-forge-propulsion-engines-site/papers/2305-03674/index.md) — score 0.092, 0 citations
+- [Transport of aerosols and nanoparticles through respirators and masks](/research-forge-propulsion-engines-site/papers/2208-13740/index.md) — score 0.071, 0 citations
+- [Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures](/research-forge-propulsion-engines-site/papers/1208-4779/index.md) — score 0.069, 0 citations
+
+## Prototypes
+
+- [Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles](/research-forge-propulsion-engines-site/prototypes/2610-21188/index.md): template `engine_map_surrogate`, status not_attempted
+- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/prototypes/2609-17600/index.md): template `mechanism_reduction`, status not_attempted
+- [Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures](/research-forge-propulsion-engines-site/prototypes/1208-4779/index.md): template `ignition_delay`, status failed
+- [Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys](/research-forge-propulsion-engines-site/prototypes/2408-07566/index.md): template `cycle_calculator`, status failed
+- [Vortex rings from notched nozzles](/research-forge-propulsion-engines-site/prototypes/1708-05639/index.md): template `nozzle_flow`, status not_attempted
+
+## Pages
+
+- [Papers](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/papers/index.md)
+- [Topics](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/topics/index.md)
+- [Radar](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/radar/index.md)
+- [Prototypes](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/prototypes/index.md)
+- [Library](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/library/index.md)
+- [Weekly Letter](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/issues/index.md)
+- [About](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/about/index.md)
+
+## Data
+
+- [API index](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/api/v1/index.json)
+- [Papers JSON](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/api/v1/papers.json)
+- [Topics JSON](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/api/v1/topics.json)
+- [Prototypes JSON](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/api/v1/prototypes.json)
+- [Search index](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/api/v1/search.json)
+- [RSS](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/feed.xml)
+- [Sitemap](/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/sitemap.xml)
