@@ -2,7 +2,10 @@
 
 Fuel cell systems, electrolysis, hydrogen storage and combustion.
 
-- [Calculation of the Minimum Ignition Energy based on the ignition delay time](/research-forge-propulsion-engines-site/papers/1110-1163/index.md) — score 0.056
-- [Modulation of heterogeneous surface charge and flow pattern in electrically gated converging-diverging nanochannel](/research-forge-propulsion-engines-site/papers/2002-07058/index.md) — score 0.040
-- [Electrical Circuit Modelling of Nanofluidic Systems](/research-forge-propulsion-engines-site/papers/2205-09437/index.md) — score 0.037
-- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122
+- [Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30060/index.md) — score 0.282
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.330
+- [Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology](/research-forge-propulsion-engines-site/papers/2612-30472/index.md) — score 0.265
+- [Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors](/research-forge-propulsion-engines-site/papers/2612-30491/index.md) — score 0.274
+- [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](/research-forge-propulsion-engines-site/papers/2612-30919/index.md) — score 0.265
+- [Probing van der Waals interactions with halo state spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30921/index.md) — score 0.268
+- [A comprehensive benchmark for water with foundation machine learned interatomic potentials](/research-forge-propulsion-engines-site/papers/2612-31292/index.md) — score 0.278

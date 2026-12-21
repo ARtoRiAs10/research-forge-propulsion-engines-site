@@ -2,9 +2,10 @@
 
 Nozzles, thrust chambers, air-breathing and rocket engines.
 
-- [Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures](/research-forge-propulsion-engines-site/papers/1208-4779/index.md) — score 0.069
-- [Vortex rings from notched nozzles](/research-forge-propulsion-engines-site/papers/1708-05639/index.md) — score 0.036
-- [Cavitation bubble dynamics and sonochemiluminescence activity inside sonicated submerged flow tubes](/research-forge-propulsion-engines-site/papers/2011-14797/index.md) — score 0.042
-- [The nozzle shock in tidal disruption events](/research-forge-propulsion-engines-site/papers/2106-01376/index.md) — score 0.031
-- [Transport of aerosols and nanoparticles through respirators and masks](/research-forge-propulsion-engines-site/papers/2208-13740/index.md) — score 0.071
-- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122
+- [The axisymmetry of subsonic elliptical-jet noise examined through a resolvent lens](/research-forge-propulsion-engines-site/papers/2612-29885/index.md) — score 0.293
+- [A laboratory study of the depth-resolved wave-induced mean flow in a rotating frame](/research-forge-propulsion-engines-site/papers/2612-30877/index.md) — score 0.269
+- [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
+- [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II](/research-forge-propulsion-engines-site/papers/ntrs-19900063590/index.md) — score 0.096
+- [Jet-A reaction mechanism study for combustion application](/research-forge-propulsion-engines-site/papers/ntrs-19910021867/index.md) — score 0.077
+- [Numerical simulation of Jet-A combustion approximated by improved propane chemical kinetics](/research-forge-propulsion-engines-site/papers/ntrs-19910061154/index.md) — score 0.067
+- [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113

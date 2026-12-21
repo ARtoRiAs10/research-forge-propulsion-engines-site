@@ -2,10 +2,14 @@
 
 Reaction mechanisms, ignition, flames, emissions formation.
 
-- [Insights into the pi- p -> eta n reaction mechanism](/research-forge-propulsion-engines-site/papers/0808-2257/index.md) — score 0.033
-- [Calculation of the Minimum Ignition Energy based on the ignition delay time](/research-forge-propulsion-engines-site/papers/1110-1163/index.md) — score 0.056
-- [Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures](/research-forge-propulsion-engines-site/papers/1208-4779/index.md) — score 0.069
-- [A reaction mechanism for oxygen plasmas](/research-forge-propulsion-engines-site/papers/2305-03674/index.md) — score 0.092
-- [Semi-analytical model of optothermal fluidics in a confinement](/research-forge-propulsion-engines-site/papers/2409-10837/index.md) — score 0.028
-- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122
-- [Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles](/research-forge-propulsion-engines-site/papers/2610-21188/index.md) — score 0.147
+- [A slump of yield-stress material on a vertically vibrating plate](/research-forge-propulsion-engines-site/papers/2612-30237/index.md) — score 0.268
+- [Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations](/research-forge-propulsion-engines-site/papers/2612-30498/index.md) — score 0.264
+- [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-propulsion-engines-site/papers/2612-30632/index.md) — score 0.274
+- [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
+- [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II](/research-forge-propulsion-engines-site/papers/ntrs-19900063590/index.md) — score 0.096
+- [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
+- [Jet-A reaction mechanism study for combustion application](/research-forge-propulsion-engines-site/papers/ntrs-19910021867/index.md) — score 0.077
+- [Numerical simulation of Jet-A combustion approximated by improved propane chemical kinetics](/research-forge-propulsion-engines-site/papers/ntrs-19910061154/index.md) — score 0.067
+- [The promising chemical kinetics for the simulation of propane-air combustion with KIVA-II code](/research-forge-propulsion-engines-site/papers/ntrs-19930066004/index.md) — score 0.057
+- [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113
+- [Combustion Of Metals In Reduced Gravity And Extraterrestrial Environments](/research-forge-propulsion-engines-site/papers/ntrs-20040053551/index.md) — score 0.080

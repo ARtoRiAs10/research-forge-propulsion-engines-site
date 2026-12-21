@@ -2,354 +2,761 @@
   "domain": "propulsion-engines",
   "papers": [
     {
-      "id": "2610.21188",
-      "title": "Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles",
-      "url": "/research-forge-propulsion-engines-site/papers/2610-21188/",
+      "id": "2612.30509",
+      "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30509/",
       "topics": [
-        "ice-hybrid",
-        "combustion-chemical-kinetics"
+        "turbomachinery"
       ],
-      "abstract": "Faulty sensor readings can distort estimates of fuel use and carbon dioxide emissions from diesel engines. We evaluate two procedures that use relationships learned from healthy measurements to diagnose faults and guide fuel correction. The diagnosis procedure tests whether replacing a suspected faulty reading with an estimated healthy value helps a model predict another sensor's recorded reading ",
-      "score": 0.147059,
+      "abstract": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical description of the measurement. Here we introduce Agentic Ultrafast Quantum Chemistry (AUQChem), a reusable skill tree that we developed to gui",
+      "score": 0.374162,
       "citations": 0
     },
     {
-      "id": "2609.17600",
-      "title": "Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor",
-      "url": "/research-forge-propulsion-engines-site/papers/2609-17600/",
+      "id": "ntrs-19950042442",
+      "title": "Mathematical description of complex chemical kinetics and application to CFD modeling codes",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19950042442/",
+      "topics": [
+        "combustion-chemical-kinetics",
+        "rocket-jet-propulsion",
+        "turbomachinery",
+        "ice-hybrid"
+      ],
+      "abstract": "A major effort in combustion research at the present time is devoted to the theoretical modeling of practical combustion systems. These include turbojet and ramjet air-breathing engines as well as ground-based gas-turbine power generating systems. The ability to use computational modeling extensively in designing these products not only saves time and money, but also helps designers meet the quite",
+      "score": 0.112749,
+      "citations": 0
+    },
+    {
+      "id": "2612.30432",
+      "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30432/",
+      "topics": [
+        "engine-control-ml",
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "Simulating electrified systems on the required length and time scales to match experimental observations is a central challenge in atomistic modeling. Machine learning potentials are in principle able to reach these time scales; however, they typically fail to include the required physics in the form of charge transfer, long-range interactions, and different electrochemical potentials. In this wor",
+      "score": 0.329872,
+      "citations": 0
+    },
+    {
+      "id": "ntrs-19910012813",
+      "title": "Application of mixing-controlled combustion models to gas turbine combustors",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19910012813/",
       "topics": [
         "combustion-chemical-kinetics",
         "ice-hybrid",
-        "fuel-cells-hydrogen",
+        "engine-control-ml",
+        "turbomachinery"
+      ],
+      "abstract": "Gas emissions were studied from a staged Rich Burn/Quick-Quench Mix/Lean Burn combustor were studied under test conditions encountered in High Speed Research engines. The combustor was modeled at conditions corresponding to different engine power settings, and the effect of primary dilution airflow split on emissions, flow field, flame size and shape, and combustion intensity, as well as mixing, w",
+      "score": 0.10043,
+      "citations": 0
+    },
+    {
+      "id": "2612.30242",
+      "title": "Echo states, synchronization, and universality for continuous-time recurrent neural networks",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30242/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "In reservoir computing, the echo state property (ESP) requires the state of a discrete-time state-space system to be uniquely determined by its input history. We formulate a continuous-time counterpart as the existence of a unique bounded past solution for each bounded continuous input, and show that a uniform bound on these solutions ensures continuity of the input-to-state map in the compact-ope",
+      "score": 0.319643,
+      "citations": 0
+    },
+    {
+      "id": "ntrs-19900063590",
+      "title": "Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19900063590/",
+      "topics": [
+        "combustion-chemical-kinetics",
+        "rocket-jet-propulsion",
+        "turbomachinery"
+      ],
+      "abstract": "Numerical solutions of the Jet-A spray combustion were obtained by means of the KIVA-II computer code after Jet-A properties were added to the 12 chemical species the program had initially contained. Three different reaction mechanism models are considered. The first model consists of 131 reactions and 45 species; it is evaluated by comparing calculated ignition delay times with available shock tu",
+      "score": 0.09587,
+      "citations": 0
+    },
+    {
+      "id": "2612.30704",
+      "title": "Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30704/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Ultrasensitive magnetometry provides powerful tools for probing fundamental physics and weak magnetic phenomena. More than two decades after atomic magnetometers first achieved subfemtotesla sensitivity at room temperature, levitated ferromagnets have emerged as a promising route to even higher magnetic-field sensitivity through their high density of aligned electron spins and ultralow mechanical ",
+      "score": 0.312731,
+      "citations": 0
+    },
+    {
+      "id": "ntrs-19900016854",
+      "title": "Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19900016854/",
+      "topics": [
+        "combustion-chemical-kinetics",
+        "ice-hybrid",
+        "rocket-jet-propulsion",
+        "engine-control-ml"
+      ],
+      "abstract": "Jet-A spray combustion has been evaluated in gas turbine combustion with the use of propane chemical kinetics as the first approximation for the chemical reactions. Here, the numerical solutions are obtained by using the KIVA-2 computer code. The KIVA-2 code is the most developed of the available multidimensional combustion computer programs for application of the in-cylinder combustion dynamics o",
+      "score": 0.089836,
+      "citations": 0
+    },
+    {
+      "id": "2612.31180",
+      "title": "Walking and Running on Yielding and Fluidizing Ground",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31180/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "We study the detailed locomotor mechanics of a small, lightweight robot (DynaRoACH, 10 cm, 25 g) which can move on a granular substrate of closely packed 3 mm diameter glass particles at speeds up to 50 cm/s (5 body length/s), approaching the performance of small, high-performing, desert-dwelling lizards. To reveal how the robot achieves this high performance, we use high speed imaging to capture ",
+      "score": 0.311042,
+      "citations": 7
+    },
+    {
+      "id": "ntrs-20040053551",
+      "title": "Combustion Of Metals In Reduced Gravity And Extraterrestrial Environments",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-20040053551/",
+      "topics": [
+        "combustion-chemical-kinetics",
+        "heat-transfer"
+      ],
+      "abstract": "The recent focus of this research project has been to model the combustion of isolated metal droplets and, in particular, to couple the existing theories and formulations of phenomena such as condensation, reaction kinetics, radiation, and surface reactions to formulate a more complete combustion model. A fully transient, one-dimensional (spherical symmetry) numerical model that uses detailed chem",
+      "score": 0.080477,
+      "citations": 0
+    },
+    {
+      "id": "2612.30063",
+      "title": "Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30063/",
+      "topics": [
+        "engine-control-ml",
+        "turbomachinery",
+        "ice-hybrid"
+      ],
+      "abstract": "Helicopter airframes are subjected to periodic rotor-induced loads that excite structural vibrations and can degrade performance, structural integrity, and passenger comfort. Suppressing these vibrations is challenging because structural dynamics can be complex and uncertain, limiting the effectiveness of controllers that rely on accurate mathematical models. Motivated by these challenges, this pa",
+      "score": 0.310603,
+      "citations": 0
+    },
+    {
+      "id": "ntrs-19910021867",
+      "title": "Jet-A reaction mechanism study for combustion application",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19910021867/",
+      "topics": [
+        "combustion-chemical-kinetics",
+        "rocket-jet-propulsion",
+        "ice-hybrid"
+      ],
+      "abstract": "Simplified chemical kinetic reaction mechanisms for the combustion of Jet A fuel are studied. Initially 40 reacting species and 118 elementary chemical reactions were chosen based on the literature review of previous works. Through a sensitivity analysis with the use of LSENS General Kinetics and Sensitivity Analysis Code, 16 species and 21 elementary chemical reactions were determined from this s",
+      "score": 0.076859,
+      "citations": 0
+    },
+    {
+      "id": "2612.30416",
+      "title": "Achieving picometric accuracy with the S-Dirac reconstruction method",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30416/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "The best accuracy is required to analyze the structure of critical interfaces, hence advanced computational methods are required to analyze high-resolution TEM images. To denoise and super-resolve the positions of atoms from a noisy datacube, the sparse-Dirac method involves extracting the Dirac delta functions at the positions corresponding to the most probable locations of the atomic potentials,",
+      "score": 0.309424,
+      "citations": 0
+    },
+    {
+      "id": "ntrs-19910061154",
+      "title": "Numerical simulation of Jet-A combustion approximated by improved propane chemical kinetics",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19910061154/",
+      "topics": [
+        "combustion-chemical-kinetics",
         "rocket-jet-propulsion"
       ],
-      "abstract": "Burning neat hydrogen in aircraft turbines eliminates carbon emissions, yet rapid reaction rates trigger nozzle flashback hazards and high nitrogen oxide emissions across flight throttles. This study investigates aerothermal holding mechanisms, flashback safety margins, and emission pathways in a dual-swirl combustor across equivalence ratios from 0.55 to 1.00. Three-dimensional simulations combin",
-      "score": 0.121921,
+      "abstract": "Through the effort devoted to the chemical kinetics for propane air combustion, three mechanisms are developed. The full mechanism consists of 131 reactions. This mechanism is used as a guide for the evaluation of other mechanisms, but because of the long expected cpu time, it is not to be incorporated into the computer code KIVA-II for actual simulation. Through the sensitivity analysis, a reduce",
+      "score": 0.067089,
       "citations": 0
     },
     {
-      "id": "2305.03674",
-      "title": "A reaction mechanism for oxygen plasmas",
-      "url": "/research-forge-propulsion-engines-site/papers/2305-03674/",
-      "topics": [
-        "electric-propulsion",
-        "combustion-chemical-kinetics"
-      ],
-      "abstract": "This work presents a reaction mechanism for oxygen plasmas, i.e. a set of reactions and corresponding rate coefficients that are validated against benchmark experiments. The kinetic scheme is validated in a DC glow discharge for gas pressures of 0.2-10 Torr and currents of 10-40 mA, using the 0D LisbOn KInetics (LoKI) simulation tool and available experimental data. The comparison comprises not on",
-      "score": 0.09167,
-      "citations": 0
-    },
-    {
-      "id": "2208.13740",
-      "title": "Transport of aerosols and nanoparticles through respirators and masks",
-      "url": "/research-forge-propulsion-engines-site/papers/2208-13740/",
+      "id": "2612.29885",
+      "title": "The axisymmetry of subsonic elliptical-jet noise examined through a resolvent lens",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29885/",
       "topics": [
         "engine-control-ml",
         "rocket-jet-propulsion",
         "thermodynamic-cycles"
       ],
-      "abstract": "In several countries wearing multiple surgical masks or N95 respirators was mandatory in public during the COVID pandemic. In this study, we investigated the transportation and filtering mechanism of heterogeneous nanoparticles and viruses through surgical masks and N95 respirators. We conducted experiments in vitro using aerosol spray paints containing nanoparticles and validated the findings in ",
-      "score": 0.071413,
+      "abstract": "Extant measurements of subsonic elliptical jets have found their acoustic field almost indistinguishable from those produced by circular jets. This work seeks to explain this disparity between hydrodynamic and acoustic symmetry using a novel form of the approach termed Helmholtz-Equation Acoustic Resolvent (HEAR). In HEAR the resolvent operator is used to interrogate the efficiency of the acoustic",
+      "score": 0.293077,
       "citations": 0
     },
     {
-      "id": "1208.4779",
-      "title": "Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures",
-      "url": "/research-forge-propulsion-engines-site/papers/1208-4779/",
+      "id": "ntrs-19930066004",
+      "title": "The promising chemical kinetics for the simulation of propane-air combustion with KIVA-II code",
+      "url": "/research-forge-propulsion-engines-site/papers/ntrs-19930066004/",
       "topics": [
-        "combustion-chemical-kinetics",
-        "rocket-jet-propulsion",
-        "heat-transfer"
+        "combustion-chemical-kinetics"
       ],
-      "abstract": "Ignition of Jet-A/air mixtures was studied behind reflected shock waves. Heating of shock tube at temperature of 150 C was used to prepare a homogeneous fuel mixture. Ignition delay times were measured from OH emission at 309 nm and from absorption of He-Ne laser radiation at 3.3922 micrometers. The conditions behind shock waves were calculated by one-dimensional shock wave theory from initial con",
-      "score": 0.069116,
+      "abstract": "The development of chemical kinetics for the simulation of propane-air combustion with the use of computer code KIVA-II since 1989 is summarized here. In order to let readers understand the general feature well, a brief description of the KIVA-II code, specially related with the chemical reactions is also given. Then the results of recent work with 20 reaction mechanism is presented. It is also co",
+      "score": 0.05704,
       "citations": 0
     },
     {
-      "id": "2111.09251",
-      "title": "A fast solver for the pseudo-two-dimensional model of lithium-ion batteries",
-      "url": "/research-forge-propulsion-engines-site/papers/2111-09251/",
+      "id": "2612.29767",
+      "title": "New Grids Need New Computing to Maintain Reliability and Resiliency",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29767/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Increased demand for electrical power, addition of nondispatchable generation and fast ramping loads, imminent retirement of large generation units, and more frequent and severe weather events make grid operations more complex and require better analysis tools. To address these growing challenges we developed scalable computational capability for stochastic economic dispatch that can be deployed o",
+      "score": 0.292299,
+      "citations": 0
+    },
+    {
+      "id": "2612.31099",
+      "title": "KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31099/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "Accommodating the rising electricity demand requires an analytical framework for evaluating various grid enhancement options. This paper presents KPG193-cem, an open-source extension of the synthetic Korean transmission system KPG193. Integrating the 11th Basic Plan for Long-Term Electricity Supply and Demand with associated transmission plans, we construct a reference expansion pathway with 193 b",
+      "score": 0.284642,
+      "citations": 0
+    },
+    {
+      "id": "2612.30060",
+      "title": "Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30060/",
+      "topics": [
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "Photoinduced ultrafast structural rearrangements in molecular systems remain difficult to observe because transient isomers often evolve on femtosecond timescales with identical spectral signatures. Here, we combine time-resolved x-ray absorption and photoelectron spectroscopy using an x-ray free-electron laser with ab initio molecular dynamics and multireference electronic structure calculations ",
+      "score": 0.282198,
+      "citations": 0
+    },
+    {
+      "id": "2612.31025",
+      "title": "Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31025/",
+      "topics": [
+        "ice-hybrid",
+        "engine-control-ml"
+      ],
+      "abstract": "On its 10th anniversary, we review the Extended Periodic Motion Concept (EPMC), which defines amplitude-dependent modal frequency, damping ratio, and periodic modal oscillation while accounting for secondary harmonic and modal contributions. To maintain periodicity under dissipation, the EPMC introduces a negative damping term; this work analyzes the extent to which this artificial term distorts t",
+      "score": 0.281412,
+      "citations": 0
+    },
+    {
+      "id": "2612.30484",
+      "title": "Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30484/",
+      "topics": [
+        "engine-control-ml",
+        "ice-hybrid"
+      ],
+      "abstract": "Climate-related extreme weather and environmental hazards increasingly threaten railway infrastructure, yet current monitoring systems struggle to reconcile heterogeneous, asynchronous, and uncertain evidence from mobile and trackside sensors, satellite Earth Observation (EO), and maintenance records. This paper presents a hierarchical Artificial Intelligence of Things (AIoT) digital-twin architec",
+      "score": 0.281051,
+      "citations": 0
+    },
+    {
+      "id": "2612.30123",
+      "title": "Quantitative single-protein profiling with optical nanocavities",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30123/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "Sensors capable of rapid and sensitive single-protein profiling are desirable for molecular characterisation and classification. Label-free approaches, such as from resonant optical sensors, offer a target-agnostic and reagent-free platform combined with exquisite sensitivity. Prior plasmonic and photonic cavities have struggled to combine reproducible uniform field profiles that enable quantitati",
+      "score": 0.279605,
+      "citations": 0
+    },
+    {
+      "id": "2612.31292",
+      "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31292/",
+      "topics": [
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a te",
+      "score": 0.278073,
+      "citations": 0
+    },
+    {
+      "id": "2612.30017",
+      "title": "Operational Experience with Synchrophasor-Based Oscillation Monitoring at RTE France",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30017/",
       "topics": [
         "electric-propulsion"
       ],
-      "abstract": "The pseudo-two-dimensional (P2D) model is a complex mathematical model that can capture the electrochemical processes in Li-ion batteries. However, the model also brings a heavy computational burden. Many simplifications to the model have been introduced in the literature to reduce the complexity. We present a method for fast computation of the P2D model which can be used when simplifications are ",
-      "score": 0.06496,
+      "abstract": "Oscillations in electrical quantities are inherent to power systems and arise from interactions among system components, and are defined by the system's electromechanical modes. Poorly damped oscillations can adversely affect power quality, equipment health, and the protection system. Since modal damping varies with operating conditions, continuous monitoring of system modes is essential for maint",
+      "score": 0.277495,
       "citations": 0
     },
     {
-      "id": "2408.07566",
-      "title": "Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys",
-      "url": "/research-forge-propulsion-engines-site/papers/2408-07566/",
+      "id": "2612.30561",
+      "title": "Expansion Planning for Self-Reliant Multi-Energy Distribution Networks under Uncertain AI Control Residual Risk",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30561/",
       "topics": [
-        "thermodynamic-cycles",
         "engine-control-ml",
+        "turbomachinery"
+      ],
+      "abstract": "Growing distributed energy resource (DER) installations and AI control are reshaping future distribution network operation, increasing the need for flexible network topologies and self-reliant local resources. This paper proposes an expansion planning framework for self-reliant multi-energy distribution networks that bridges AI-controlled operation and infrastructure planning through three coupled",
+      "score": 0.276522,
+      "citations": 0
+    },
+    {
+      "id": "2612.30258",
+      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30258/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions to a search space structured around geometric hypotheses and task-relevant control parameters. For each hypothesis, an LLM",
+      "score": 0.276457,
+      "citations": 0
+    },
+    {
+      "id": "2612.30883",
+      "title": "Formal Assurance Case Semantics",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30883/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Assurance cases are used across safety- and security-critical industries, and a range of standard notations have been developed to express them. However, these notations are documentation-oriented, for they are designed to communicate an argument to a human reviewer. Thus, notation standards strive to support a wide range of dialectic primitives and patterns, while leaving room for interpretation ",
+      "score": 0.276069,
+      "citations": 0
+    },
+    {
+      "id": "2612.29814",
+      "title": "Output Feedback Stabilization of Ginzburg-Landau Fields Coupled to a Nondiffusive Gain Reservoir",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29814/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "This paper studies the output feedback stabilization of stationary states of a Ginzburg-Landau equation. The equation describes a complex field that is amplified by a reservoir without diffusion. The inputs act only on the reservoir, and only the intensity of the field is measured. The problem is not trivial for three reasons. First, without diffusion, each point of the reservoir relaxes at its ow",
+      "score": 0.274682,
+      "citations": 0
+    },
+    {
+      "id": "2612.30632",
+      "title": "Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30632/",
+      "topics": [
+        "engine-control-ml",
+        "combustion-chemical-kinetics"
+      ],
+      "abstract": "Neural networks for chemical equilibrium can accelerate reactive flow simulations, but data-driven (DD) approaches require labelled equilibrium solutions and do not guarantee element balance. We introduce GEM-PINNs, physics-informed neural networks that learn the equilibrium composition as a function of temperature, pressure, and feed by solving the Gibbs energy minimization (GEM) problem directly",
+      "score": 0.274433,
+      "citations": 0
+    },
+    {
+      "id": "2612.30533",
+      "title": "A New Approach of State Parametrization for Data-Driven Output Feedback LQR",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30533/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "This paper develops a new state parametrization approach for data-driven output feedback linear quadratic regulator (LQR) design for unknown continuous-time multi-input multioutput systems. Unlike previous state parametrization methods based on Luenberger observers, the proposed Sylvester equation construction asymptotically represents the unavailable state using a directly generated filtered-stat",
+      "score": 0.274174,
+      "citations": 0
+    },
+    {
+      "id": "2612.29949",
+      "title": "Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29949/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "Bodies in a nematic liquid crystal (LC) interact through the elasticity of the fluid medium. In an active nematic, bodies also interact through the fluid flow generated by active stresses. To rapidly and accurately compute these interactions, we develop a boundary integral formulation in the one-constant approximation of LC elasticity in the limit of small rotational viscosity (an elastostatic lim",
+      "score": 0.273849,
+      "citations": 0
+    },
+    {
+      "id": "2612.30491",
+      "title": "Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30491/",
+      "topics": [
+        "fuel-cells-hydrogen",
+        "engine-control-ml"
+      ],
+      "abstract": "Hydrogen corridors for fuel-cell electric heavy goods vehicles will be deployed in stages, yet freight services cannot wait for a dense, high-capacity refueling network. This study formulates early corridor operation as an event-driven multi-agent decision problem that couples vehicle routing, driver-hours compliance, finite station inventory, time-varying hydrogen replenishment, refueling capacit",
+      "score": 0.27362,
+      "citations": 0
+    },
+    {
+      "id": "2612.30431",
+      "title": "Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$_2$ FETs",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30431/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "Avalanche multiplication provides high internal gain in photodetectors based on two-dimensional (2D) transition metal dichalcogenides, but it has mostly been studied for electron-initiated processes; hole-initiated avalanche remains largely unexplored. We use asymmetric platinum (Pt) and nickel (Ni) contacts to compare electron- and hole-initiated avalanche in submicron WSe$_2$ field-effect transi",
+      "score": 0.273176,
+      "citations": 0
+    },
+    {
+      "id": "2612.30411",
+      "title": "Electron scattering cross sections from acetonitrile (CH$_3$CN)",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30411/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "Total electron scattering cross sections for acetonitrile (CH$_3$CN) have been measured for impact energies from 1.4 to 80 eV with a magnetically confined electron transmission beam apparatus, with random uncertainties within 5%. To our knowledge, these are the first experimental total cross sections reported for this molecule. Differential and integral elastic, electronic excitation and ionizatio",
+      "score": 0.272985,
+      "citations": 0
+    },
+    {
+      "id": "2612.31142",
+      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31142/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-veri",
+      "score": 0.272769,
+      "citations": 0
+    },
+    {
+      "id": "2612.31137",
+      "title": "Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31137/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Line openings and bus splits are the cheapest remedy for N-1 overloads, but their combinations grow too fast for exact methods, and heuristics that scale give no guarantee on what they discard. We show that this combinatorics has an exploitable structure. Every opening, split or outage is a rank-one change of the network; partitioning the grid into \\emph{areas}, we prove that the effects of action",
+      "score": 0.270928,
+      "citations": 0
+    },
+    {
+      "id": "2612.30453",
+      "title": "Ensemble-based optimisation of wall actuation promoting transition in a flat-plate boundary layer",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30453/",
+      "topics": [
+        "turbomachinery"
+      ],
+      "abstract": "Among the classical transition scenarios in a forced flat-plate boundary layer, fundamental (K-type), subharmonic (H-type) or oblique, the chosen path usually depends on the details of an imposed disturbance environment. Here, this choice is left to the nonlinear flow through optimisation. Blowing and suction strategies at the wall superpose a planar Tollmien-Schlichting (TS) wave and two oblique-",
+      "score": 0.270662,
+      "citations": 0
+    },
+    {
+      "id": "2612.31304",
+      "title": "Matsubara Quantum Instanton Theory",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31304/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "By applying Matsubara dynamics to the short-time limit of a quantum flux autocorrelation function, we derive a new `Matsubara quantum instanton' (MQI) approximation to the thermal reaction rate which rigorously includes anharmonicity into instanton theory and reduces to conventional semiclassical instanton theory in the steepest-descent limit. A key step in the derivation is the analytic continuat",
+      "score": 0.270234,
+      "citations": 0
+    },
+    {
+      "id": "2612.30055",
+      "title": "Finite-Time Distributed Circumnavigation with Bearing-Based Control under Limited Target Information",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30055/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "In this paper, we study the circumnavigation of a stationary target by a heterogeneous group of $n$ unicycle agents that move at constant, possibly different, linear speeds and are steered only through their angular speeds. Only some agents, the leaders, can measure the range and bearing of the target; the followers can measure only the bearing and relative heading of one neighbour and receive a o",
+      "score": 0.270106,
+      "citations": 0
+    },
+    {
+      "id": "2612.29918",
+      "title": "A family of transcritical exact solutions for the 2D nonlinear shallow water equations: draining vortex inspired by a black hole",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29918/",
+      "topics": [
+        "electric-propulsion"
+      ],
+      "abstract": "The 2D shallow water equations are the most widely used governing equations for flood modelling. Exact solutions are essential for verifying their solvers, as such solutions are free of scale effects and uncertainties inherent in measured data. To our knowledge, no exact solution has smooth 2D transcritical flow on a flat bed, where the emergence of flow regimes can be decoupled from topographic f",
+      "score": 0.269893,
+      "citations": 0
+    },
+    {
+      "id": "2612.30877",
+      "title": "A laboratory study of the depth-resolved wave-induced mean flow in a rotating frame",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30877/",
+      "topics": [
+        "rocket-jet-propulsion"
+      ],
+      "abstract": "On a rotating Earth, wave-induced transport results from the Stokes drift in the direction of wave propagation together with an Eulerian-mean current arising due to the Earth's rotation. Because of its importance for the distribution of pollutants, nutrients and plankton, several theoretical models have been developed. However, their predictions of the wave-induced drift at depth have not yet been",
+      "score": 0.269065,
+      "citations": 0
+    },
+    {
+      "id": "2612.30237",
+      "title": "A slump of yield-stress material on a vertically vibrating plate",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30237/",
+      "topics": [
+        "combustion-chemical-kinetics"
+      ],
+      "abstract": "An axisymmetric droplet of elasto-viscoplastic material, deposited on a thin film of the same material, sits atop a vertically vibrating plate and spreads subject to gravity and surface tension. When the flow is shallow with relatively insignificant oscillatory inertia, elastic stresses are negligible and the constitutive law reduces to a purely viscoplastic model. The dynamical features of this f",
+      "score": 0.26828,
+      "citations": 0
+    },
+    {
+      "id": "2612.30459",
+      "title": "Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30459/",
+      "topics": [
         "electric-propulsion",
-        "ice-hybrid"
-      ],
-      "abstract": "This paper presents the development and optimization of a Space Nuclear Power System (SNPS) utilizing a helium-xenon gas-cooled Closed Brayton Cycle (CBC). A comprehensive dynamic system analysis code NuHeXSys (Nuclear Helium-Xenon Brayton Cycle Power System) was created, integrating non-ideal gas properties, a multi-channel thermal-hydraulic reactor core, and detailed turbo-machinery components. ",
-      "score": 0.061593,
-      "citations": 0
-    },
-    {
-      "id": "1110.1163",
-      "title": "Calculation of the Minimum Ignition Energy based on the ignition delay time",
-      "url": "/research-forge-propulsion-engines-site/papers/1110-1163/",
-      "topics": [
-        "combustion-chemical-kinetics",
-        "fuel-cells-hydrogen"
-      ],
-      "abstract": "The Minimum Ignition Energy (MIE) of an initially Gaussian temperature profile is found both by Direct Numerical Simulations (DNS) and from a new novel model. The model is based on solving the heat diffusion equation in zero dimensions for a Gaussian velocity distribution. The chemistry is taken into account through the ignition delay time, which is required as input to the model. The model result",
-      "score": 0.056023,
-      "citations": 0
-    },
-    {
-      "id": "2502.19315",
-      "title": "Epitaxial high-K AlBN barrier GaN HEMTs",
-      "url": "/research-forge-propulsion-engines-site/papers/2502-19315/",
-      "topics": [
-        "heat-transfer"
-      ],
-      "abstract": "We report a polarization-induced 2D electron gas (2DEG) at an epitaxial AlBN/GaN heterojunction grown on a SiC substrate. Using this 2DEG in a long conducting channel, we realize ultra-thin barrier AlBN/GaN high electron mobility transistors that exhibit current densities of more than 0.25 A/mm, clean current saturation, a low pinch-off voltage of -0.43 V, and a peak transconductance of 0.14 S/mm.",
-      "score": 0.053317,
-      "citations": 0
-    },
-    {
-      "id": "2501.17058",
-      "title": "Interfacial Temperature and Density Discontinuities for Phase-Change Heat Transfer With Non-condensable Gas",
-      "url": "/research-forge-propulsion-engines-site/papers/2501-17058/",
-      "topics": [
-        "heat-transfer"
-      ],
-      "abstract": "In recent prior work, the author derived interfacial mass and heat flux conditions for phase-change processes. The mass flux condition is identical to the Schrage equation, but the additional heat flux expression enables one to couple the interface to the continua in both the liquid and the vapor phases and compute the interfacial temperature and density discontinuities. However, questions exist o",
-      "score": 0.051561,
-      "citations": 0
-    },
-    {
-      "id": "2011.14797",
-      "title": "Cavitation bubble dynamics and sonochemiluminescence activity inside sonicated submerged flow tubes",
-      "url": "/research-forge-propulsion-engines-site/papers/2011-14797/",
-      "topics": [
-        "ice-hybrid",
-        "rocket-jet-propulsion"
-      ],
-      "abstract": "Bubble dynamics and luminol emissions of cavitation in sub-millimeter-sized PFA flow tubes, submerged in an ultrasonic bath reactor, are studied at 27 kHz driving frequency. Nucleation of cavitation inside the tubes only takes place via a free interface, realized here in form of an alternating water-air slug flow. High-speed recordings show that cavitation bubbles in the water slugs often develop ",
-      "score": 0.041542,
-      "citations": 0
-    },
-    {
-      "id": "2002.07058",
-      "title": "Modulation of heterogeneous surface charge and flow pattern in electrically gated converging-diverging nanochannel",
-      "url": "/research-forge-propulsion-engines-site/papers/2002-07058/",
-      "topics": [
-        "fuel-cells-hydrogen"
-      ],
-      "abstract": "The present study aims at utilizing field effect phenomenon to induce heterogeneous surface charge and consequently changing the fluid flow in a solid state nanochannel with converging-diverging periodicity. It is shown that the proposed geometry causes non-uniform radial field adjacent to channel walls which is stronger around the diverging section and weaker next to the converging part of the wa",
-      "score": 0.040443,
-      "citations": 0
-    },
-    {
-      "id": "2201.02676",
-      "title": "Tunable electronic properties of germanene and two-dimensional group-III phosphides heterobilayers",
-      "url": "/research-forge-propulsion-engines-site/papers/2201-02676/",
-      "topics": [
-        "heat-transfer"
-      ],
-      "abstract": "In this research work, the 2D structure of the germanene layer is compounded with 2D group-III phosphides: AlP and GaP. The planar structure of AlP and low-buckled GaP have been taken to form the bilayer patterns. In each case, three stacking patterns are considered, and their relaxed interlayer distance and binding energy have been reported. The binding energy being around in the range between ~1",
-      "score": 0.040346,
-      "citations": 0
-    },
-    {
-      "id": "2205.09437",
-      "title": "Electrical Circuit Modelling of Nanofluidic Systems",
-      "url": "/research-forge-propulsion-engines-site/papers/2205-09437/",
-      "topics": [
-        "fuel-cells-hydrogen"
-      ],
-      "abstract": "Nanofluidic systems exhibit transport characteristics that have made technological marvels such as desalination, energy harvesting, and highly sensitive biomolecule sensing possible by virtue of their ability to influence small currents due to the selective transport of ions. Traditionally many of these applications have relied on the use of nanoporous membranes. The immense complexities of membra",
-      "score": 0.03697,
-      "citations": 0
-    },
-    {
-      "id": "1708.05639",
-      "title": "Vortex rings from notched nozzles",
-      "url": "/research-forge-propulsion-engines-site/papers/1708-05639/",
-      "topics": [
-        "rocket-jet-propulsion",
-        "ice-hybrid"
-      ],
-      "abstract": "The formation of a vortex ring from a piston/nozzle apparatus depends on the nozzle exit's shape. Here we study the formation mechanism and the evolution of asymmetrical rings from notched nozzles using direct numerical simulations. Three types of nozzle are used: i) V-notched; ii) A-notched and iii)W-notched nozzles. The results show that a distinct main vortex ring is formed following the shape ",
-      "score": 0.035987,
-      "citations": 0
-    },
-    {
-      "id": "0808.2257",
-      "title": "Insights into the pi- p -> eta n reaction mechanism",
-      "url": "/research-forge-propulsion-engines-site/papers/0808-2257/",
-      "topics": [
-        "combustion-chemical-kinetics"
-      ],
-      "abstract": "A dynamical coupled-channels formalism is used to investigate the $η-$meson production mechanism on the proton induced by pions, in the total center-of-mass energy region from threshold up to 2 GeV. We show how and why studying exclusively total cross section data might turn out to be misleading in pinning down the reaction mechanism.",
-      "score": 0.0334,
-      "citations": 0
-    },
-    {
-      "id": "2504.17261",
-      "title": "Symbolic Representation for Any-to-Any Generative Tasks",
-      "url": "/research-forge-propulsion-engines-site/papers/2504-17261/",
-      "topics": [
-        "ice-hybrid",
         "thermodynamic-cycles"
       ],
-      "abstract": "We propose a symbolic generative task description language and a corresponding inference engine capable of representing arbitrary multimodal tasks as structured symbolic flows. Unlike conventional generative models that rely on large-scale training and implicit neural representations to learn cross-modal mappings, often at high computational cost and with limited flexibility, our framework introdu",
-      "score": 0.033109,
+      "abstract": "Understanding the relationship between metal-oxygen bonding and the electrochemical behavior of redox-active organic materials is essential for the development of new organic battery chemistries. Here, we investigate the stepwise insertion of Na, Mg, and Ca into poly(1,4-anthraquinone) (P14AQ) using density functional tight binding (DFTB) calculations. We consider all 71 unique P14AQ conformers of",
+      "score": 0.268044,
       "citations": 0
     },
     {
-      "id": "2406.02811",
-      "title": "Changes in boiling controlled by molar concentration-dependent diffusion of surfactants",
-      "url": "/research-forge-propulsion-engines-site/papers/2406-02811/",
+      "id": "2612.30921",
+      "title": "Probing van der Waals interactions with halo state spectroscopy",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30921/",
       "topics": [
-        "heat-transfer",
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "Magnetic lanthanide atoms are central to the study of dipolar quantum gases, yet their two-body interaction still lacks a quantitative microscopic description. Their collisions involve many strongly coupled molecular channels, and the strength of the anisotropic van der Waals interaction that couples them is uncertain by more than one order of magnitude. Using bound-state spectroscopy of $^{162}$D",
+      "score": 0.267539,
+      "citations": 0
+    },
+    {
+      "id": "2612.29779",
+      "title": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29779/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "The objective of PointGoal navigation is to guide mobile robot to their destination in the shortest distance possible without a prioir map. However, due to the environment uncertainty, finding a solution is complicated. To address this issue, we propose a conscious frontier analysis model based on a partially observable Markov decision process. Our model uses synthetic maps for training and select",
+      "score": 0.267085,
+      "citations": 2
+    },
+    {
+      "id": "2612.31281",
+      "title": "Bifurcation & Stability of Wave Trains in Dispersion Generalized Ostrovsky Equations",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31281/",
+      "topics": [
+        "ice-hybrid"
+      ],
+      "abstract": "We consider the influence of fluid rotation on the existence and stability of periodic traveling surface water waves by examining, both analytically and numerically, periodic traveling-wave solutions in the dispersion-generalized Ostrovsky equation. The existence and stability of asymptotically small-amplitude periodic traveling-wave solutions has been studied previously by other authors. In this ",
+      "score": 0.266912,
+      "citations": 0
+    },
+    {
+      "id": "2612.30365",
+      "title": "Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30365/",
+      "topics": [
+        "ice-hybrid",
+        "engine-control-ml"
+      ],
+      "abstract": "Simulation models of electric vehicle powertrains must be accurate enough for design and validation. They must also be fast enough for drive-cycle simulation, hardware-in-the-loop testing and digital twins. Surrogate models can meet both needs. Physical knowledge can enter a surrogate in three ways. It can enter as physical features or model structure. It can enter as residuals of the governing eq",
+      "score": 0.266455,
+      "citations": 0
+    },
+    {
+      "id": "2612.30562",
+      "title": "Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30562/",
+      "topics": [
         "engine-control-ml",
-        "thermodynamic-cycles"
+        "ice-hybrid"
       ],
-      "abstract": "Boiling is a prevalent phase-change process that plays a vital role in facilitating efficient heat transfer from a heating surface. While this heat transfer mechanism is generally effective, a rapid increase in surface temperature can lead to hydrodynamic instabilities, resulting in a boiling crisis. Previous studies have shown that surfactants often improve boiling performance and change the boil",
-      "score": 0.031583,
+      "abstract": "This work demonstrates broadband near-perfect microwave absorption in non-grounded dielectric metasurfaces through the topology-optimized spatial distribution of commercially available high-loss and low-loss thermoplastics. Through a progressive design approach, we demonstrate how additional spatial degrees of freedom enable control over the spectral positions and the radiative and dissipative dec",
+      "score": 0.266356,
       "citations": 0
     },
     {
-      "id": "2106.01376",
-      "title": "The nozzle shock in tidal disruption events",
-      "url": "/research-forge-propulsion-engines-site/papers/2106-01376/",
-      "topics": [
-        "rocket-jet-propulsion"
-      ],
-      "abstract": "Tidal disruption events (TDEs) occur when a star gets torn apart by the strong tidal forces of a supermassive black hole, which results in the formation of a debris stream that partly falls back towards the compact object. This gas moves along inclined orbital planes that intersect near pericenter, resulting in a so-called \"nozzle shock\". We perform the first dedicated study of this interaction, m",
-      "score": 0.03135,
-      "citations": 0
-    },
-    {
-      "id": "1209.1684",
-      "title": "Quantum Brayton cycle with coupled systems as working substance",
-      "url": "/research-forge-propulsion-engines-site/papers/1209-1684/",
+      "id": "2612.31165",
+      "title": "Globally Convergent Federated LQR for Heterogeneous Dynamics",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31165/",
       "topics": [
         "thermodynamic-cycles",
-        "ice-hybrid"
+        "engine-control-ml"
       ],
-      "abstract": "We explore the quantum version of Brayton cycle with a composite system as the working substance. The actual Brayton cycle consists of two adiabatic and two isobaric processes. Two pressures can be defined in our isobaric process, one corresponds to the external magnetic field (characterized by $F_x$) exerted on the system, while the other corresponds to the coupling constant between the subsystem",
-      "score": 0.030867,
+      "abstract": "We study the client drift issue in the federated LQR problem with heterogeneous dynamical systems. In federated learning, agents perform multiple updates on their local servers and periodically communicate with the central server for privacy and communication efficiency. However, these local updates induce client drift under heterogeneous dynamics, causing local iterates to move toward locally opt",
+      "score": 0.266224,
       "citations": 0
     },
     {
-      "id": "2409.10837",
-      "title": "Semi-analytical model of optothermal fluidics in a confinement",
-      "url": "/research-forge-propulsion-engines-site/papers/2409-10837/",
+      "id": "2612.30072",
+      "title": "Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30072/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "This paper develops sparsity-promoting model predictive control (MPC) for redistributive battery cell state-of-charge (SOC) balancing. Starting from a conventional minimum-time formulation, we introduce an $\\ell_1$-regularized objective to promote balancing commands with fewer active links. We show that the exact regularized MPC still achieves exact balancing in finite time. For the cell-to-stack ",
+      "score": 0.265845,
+      "citations": 0
+    },
+    {
+      "id": "2612.31283",
+      "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31283/",
+      "topics": [
+        "engine-control-ml",
+        "ice-hybrid"
+      ],
+      "abstract": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 cente",
+      "score": 0.265815,
+      "citations": 0
+    },
+    {
+      "id": "2612.30919",
+      "title": "Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30919/",
+      "topics": [
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "In this work, we model the spectrum of the weakly bound $^{162}$Dy$_2$ molecules in the presence of an external magnetic field. Their energies and multi-channel eigenfunctions are calculated using the Mapped Fourier Grid Hamiltonian method, well-suited for rovibrational levels of very large amplitude. The long-range Dy-Dy interactions are modeled using updated values of the anisotropic $C_6$ coeff",
+      "score": 0.265401,
+      "citations": 0
+    },
+    {
+      "id": "2612.31039",
+      "title": "A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31039/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "Power systems with a growing share of intermittent renewable generation need increasing amounts of flexibility. Heat pumps create such a resource: the thermal inertia of buildings allows the heat pump's consumption to be shifted in time without sacrificing comfort. This flexibility can be exploited on wholesale energy markets by actively managing a fleet's day-ahead and imbalance market positions.",
+      "score": 0.265078,
+      "citations": 0
+    },
+    {
+      "id": "2612.30472",
+      "title": "Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30472/",
+      "topics": [
+        "fuel-cells-hydrogen"
+      ],
+      "abstract": "Structured-light projection for endoscopic 3D metrology requires compact optics that can generate distinct illumination patterns within the limited space of a probe head. We present an all-refractive pattern generator based on an irregular lens array that operates without active electronic components at the distal end. The array comprises approximately 10,000 spherical facets whose positions and a",
+      "score": 0.264964,
+      "citations": 0
+    },
+    {
+      "id": "2612.29969",
+      "title": "MuDS-SCA: Multiclass Decision Support for Satellite Conjunction Avoidance Using Explainability-Focused Machine Learning",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29969/",
+      "topics": [
+        "engine-control-ml"
+      ],
+      "abstract": "With the continued deployment of mega-constellations, satellite operators are expected to receive significantly more Conjunction Data Messages. This has driven interest in machine learning models for predictive conjunction risk assessment to support advanced mitigation planning and provide time for conjunction screening. Existing ML approaches typically provide only probability of collision (Pc) p",
+      "score": 0.264177,
+      "citations": 0
+    },
+    {
+      "id": "2612.30498",
+      "title": "Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30498/",
       "topics": [
         "combustion-chemical-kinetics"
       ],
-      "abstract": "In this paper, we provide the semi-analytical solution of the temperature and flow fields of a fluid confined in a narrow space between two parallel plates. The temperature increase is triggered by photothermal effects of fluids and/or boundaries due to the absorption of a focused Gaussian beam irradiated perpendicular to the fluid film, and then the temperature variation induces the flow fields t",
-      "score": 0.027731,
+      "abstract": "We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC) theory and illustrate how CBO extensions of truncated methods like Moller-Plesset (MP) perturbation theory and different flavours of the random phase approximation (RPA) break this property. To this end, we concentrate on the spin-restricted CBO-CC approach with doubles excitations (CBO-RCCD) and identify all origin-d",
+      "score": 0.263942,
       "citations": 0
     },
     {
-      "id": "2005.00105",
-      "title": "Resolving duration and sequence of Na and continuum flashes during MBSL with time-correlated single photon counting",
-      "url": "/research-forge-propulsion-engines-site/papers/2005-00105/",
+      "id": "2612.30550",
+      "title": "Dispersion analysis of linearly well-balanced finite-volume schemes for the 2D rotating shallow water equations on the sphere",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30550/",
       "topics": [
         "turbomachinery"
       ],
-      "abstract": "Time-correlated single photon counting (TCSPC) was used for the first time for resolving a duration and a sequence of the flashes of Na and continuum during MBSL from argon gas saturated aqueous NaCl and SDS solutions. It was found that a bubble giving both kinds of the flashes emits them simultaneously with a negligible delay of about 0.5 ns for Na flash. The duration of Na flash was defined as 4",
-      "score": 0.026977,
+      "abstract": "Large-scale geophysical flows are primarily governed by geostrophic equilibrium, a balance between the Coriolis force and the pressure gradient. This balance underpins the geostrophic model, which provides an effective description of large-scale atmospheric and oceanic dynamics. This work extends a previous study, in which second- and third-order asymptotically well-balanced finite-volume schemes ",
+      "score": 0.263449,
       "citations": 0
     },
     {
-      "id": "2208.13887",
-      "title": "Investigation of A Biomass Gasification System Based on Energy and Exergy Analysis",
-      "url": "/research-forge-propulsion-engines-site/papers/2208-13887/",
-      "topics": [
-        "thermodynamic-cycles"
-      ],
-      "abstract": "Biomass gasification procedure is a very complex process and it is influenced by many physical and chemical factors such as biomass gasification temperature and gasifier type. Thermodynamic assessment methodology based on the energy and exergy analysis can be used to evaluate the system performance and environmental impacts. In this paper, thermodynamic analysis of the biomass gasification system ",
-      "score": 0.02521,
-      "citations": 0
-    },
-    {
-      "id": "2007.13201",
-      "title": "Going Beyond the Debye Length: Overcoming Charge Screening Limitations in Next-Generation Bioelectronic Sensors",
-      "url": "/research-forge-propulsion-engines-site/papers/2007-13201/",
-      "topics": [
-        "ice-hybrid"
-      ],
-      "abstract": "Electronic biosensors are a natural fit for field-deployable diagnostic devices, because they can be miniaturized, mass produced, and integrated with circuitry. Unfortunately, progress in the development of such platforms has been hindered by the fact that mobile ions present in biological samples screen charges from the target molecule, greatly reducing sensor sensitivity. Under physiological con",
-      "score": 0.024587,
-      "citations": 0
-    },
-    {
-      "id": "2302.01959",
-      "title": "Surface tension of bulky colloids, capillarity under gravity and the microscopic origin of the Kardar-Parisi-Zhang equation",
-      "url": "/research-forge-propulsion-engines-site/papers/2302-01959/",
-      "topics": [
-        "thermodynamic-cycles"
-      ],
-      "abstract": "Experimental measurements of the surface tension of colloidal interfaces have long been in conflict with computer simulations. In this work we show that the surface tension of colloids as measured by surface fluctuations picks up a gravity dependent contribution which removes the discrepancy. The presence of this term puts a strong constraint on the structure of the interface which allows one to i",
-      "score": 0.024564,
-      "citations": 0
-    },
-    {
-      "id": "2111.04057",
-      "title": "Ionic Transport and Selectivity of Electrokinetically-Actuated Non-Newtonian Flows within a pH-Regulated Rectangular Nanochannel",
-      "url": "/research-forge-propulsion-engines-site/papers/2111-04057/",
-      "topics": [
-        "turbomachinery"
-      ],
-      "abstract": "In the present study, the ionic transport and selectivity of electrokinetically-driven flow of power-law fluids in a long pH-regulated rectangular nanochannel are analyzed. The electrical potential and momentum equations are numerically solved through a finite difference procedure for a non-uniform grid. Non-linear Poisson-Boltzmann equation along with the association/dissociation reactions on the",
-      "score": 0.023812,
-      "citations": 0
-    },
-    {
-      "id": "2512.03990",
-      "title": "Applied Neural Network-Based Active Control for Vortex-Induced Vibrations Suppression in a Two-Degree-of-Freedom Cylinder",
-      "url": "/research-forge-propulsion-engines-site/papers/2512-03990/",
-      "topics": [
-        "engine-control-ml",
-        "ice-hybrid",
-        "thermodynamic-cycles"
-      ],
-      "abstract": "Vortex-Induced Vibrations (VIVs) of cylindrical structures present significant challenges in various engineering applications, including marine risers, tall buildings, and renewable energy systems. Hence, it is vital to control Vortex-Induced Vibrations of cylindrical structures. For this purpose, in this study a novel approach is introduced to VIV control, based on a model-based active control st",
-      "score": 0.023644,
-      "citations": 0
-    },
-    {
-      "id": "2010.08151",
-      "title": "Physics-based Machine Learning Discovered Nano-circuitry for Nonlinear Ion Transport in Nanoporous Electrodes",
-      "url": "/research-forge-propulsion-engines-site/papers/2010-08151/",
+      "id": "2612.29810",
+      "title": "Learning-Guided Formal Abstractions for Policy Synthesis in Stochastic Systems",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29810/",
       "topics": [
         "engine-control-ml"
       ],
-      "abstract": "Confined ion transport is involved in nanoporous ionic systems. However, it is challenging to mechanistically predict its electrical characteristics for rational system design and performance evaluation using electrical circuit model due to the gap between the circuit theory and the underlying physical chemistry. Here we demonstrate that machine learning can bridge this gap and produce physics-bas",
-      "score": 0.023118,
+      "abstract": "We study nonlinear stochastic control problems with reach-avoid objectives, modeled as Markov decision processes (MDPs) over continuous state-action spaces. Our goal is to compute a policy with a certified lower bound on its probability of satisfying a given reach-avoid objective. Formal abstraction methods provide such guarantees but often scale poorly, as discretizing the state-action space lead",
+      "score": 0.262798,
       "citations": 0
     },
     {
-      "id": "2001.04542",
-      "title": "Neutron imaging of liquid-liquid systems containing paramagnetic salt solutions",
-      "url": "/research-forge-propulsion-engines-site/papers/2001-04542/",
-      "topics": [
-        "heat-transfer"
-      ],
-      "abstract": "The method of neutron imaging was adopted to map the concentration evolution of aqueous paramagnetic Gd(NO3)3 solutions. Magnetic manipulation of the paramagnetic liquid within a miscible nonmagnetic liquid is possible by countering density-difference driven convection. The formation of salt fingers caused by double-diffusive convection in a liquid-liquid system of Gd(NO3)3 and Y(NO3)3 solutions c",
-      "score": 0.02254,
+      "id": "2612.29795",
+      "title": "Deep Splitting for the Filtering Equations of Regime-Switching Diffusions, with an Application to Power System State Estimation under Hidden Line Outages",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-29795/",
+      "topics": [],
+      "abstract": "Filtering a diffusion that is modulated by a hidden finite-state Markov chain and observed discretely in noise requires, between observations, the solution of a system of coupled Fokker--Planck equations, one per regime. The system has no closed form once the drift is nonlinear or the switching intensities depend on the state. This paper extends the deep splitting method to that system. The system",
+      "score": 0.0,
       "citations": 0
     },
     {
-      "id": "2301.00116",
-      "title": "Diffusion within pores fully revealed by magnetic resonance",
-      "url": "/research-forge-propulsion-engines-site/papers/2301-00116/",
-      "topics": [
-        "engine-control-ml"
-      ],
-      "abstract": "Probing the transport of fluids within confined domains is important in many areas including material science, catalysis, food science, and cell biology. The diffusion propagator fully characterizes the diffusion process, which is highly sensitive to the confining boundaries as well as the structure within enclosed pores. While magnetic resonance has been used extensively to observe various featur",
-      "score": 0.016064,
+      "id": "2612.30239",
+      "title": "Gaussian Process-based Robust Model Predictive Control with Uncertainty-aware Safe Exploration",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30239/",
+      "topics": [],
+      "abstract": "Gaussian process (GP) regression has shown it effectiveness in learning uncertainties of the dynamical system. Its combination with Model Predictive Control (MPC) achieves constrained optimal control under model probabilistic uncertainty. This paper develops epistemic uncertainty-aware safe exploration in GP-MPC framework to achieve constraint satisfactions. We use information-gain-ratio in the ob",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30521",
+      "title": "Quantum master equations for excitation energy transfer: the bath-state ansatz approach",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30521/",
+      "topics": [],
+      "abstract": "Quantum master equations are the standard tool for describing excitation energy transfer, providing both an efficient simulation strategy and an intuitive interpretative framework. Their derivation typically relies on the projection-operator technique, whose formalism allows only limited control over the approximations on the bath evolution. In this work, we develop an alternative approach, based ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30588",
+      "title": "Per-minute Model Predictive Control for Implicit Balancing with Battery Energy Storage Systems",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30588/",
+      "topics": [],
+      "abstract": "In bidding zones with a single imbalance price system, balance responsible parties may deviate from their nominated volumes to obtain a profitable out-of-balance position, which is commonly referred to as implicit balancing. To support such decisions within a settlement period, transmission system operators may publish live system updates. Focusing on the integration of per-minute system informati",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30728",
+      "title": "Building AI Agents for Nonstationary Environments in Finance and Beyond",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30728/",
+      "topics": [],
+      "abstract": "Many systems that learn to make a sequence of decisions by trial and error are built on the assumption that the world they act in does not change over time. Real data, such as stock market prices, routinely break this assumption. A common view is that a learner facing a changing world should update its beliefs as quickly as possible. We show that this view is incomplete: the right choice depends o",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30739",
+      "title": "General Boundary-Engineering Framework for the Synthesis of Resonant Open Cavities",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30739/",
+      "topics": [],
+      "abstract": "A general boundary-engineering framework for synthesizing resonant open cavities with tailored spectral and modal properties is introduced. Starting from generalized sheet transition conditions, the local surface parameters required to support prescribed resonant field distributions while suppressing coupling to the exterior are derived. Conversely, for prescribed homogeneous and isotropic surface",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30742",
+      "title": "Segmentation of Dislocation Cell Structures in 3D Dark-Field X-ray Microscopy Data",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30742/",
+      "topics": [],
+      "abstract": "Dark-field X-ray microscopy (DFXM) resolves dislocation cell structures inside bulk crystals, but extracting individual cells in three dimensions requires a reproducible segmentation. The established approach, thresholding a kernel average misorientation (KAM) map, can isolate a cell only when that cell retains a connected low-KAM interior away from its boundaries. We separate the two tasks that t",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30835",
+      "title": "A mazing swarm transports a payload to target using embodied and decentralized interactions",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30835/",
+      "topics": [],
+      "abstract": "Cooperative transport in complex environments prevails in ants, but remains difficult to implement in robotic swarms. Here we propose a decentralized approach where a swarm cooperatively transports a payload to a target in a complex maze. We show that combining mechanical interactions embodied in the robots' physical design with a distributed information-relaying-protocol between neighbors success",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.30932",
+      "title": "On the Time and Energy Optimality Trade-offs in Zero Vibration Input Shaping Design Problems",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-30932/",
+      "topics": [],
+      "abstract": "This paper addresses the inherent trade-off between time and energy/spectral optimality in the design of zero-vibration input shapers. Building upon frequency-weighted H2 optimal shaping, we show that the shaper length can be systematically exploited as a tuning parameter rather than being prescribed a priori. New theoretical results establish a strictly decreasing sequence of optimal quadratic co",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.31033",
+      "title": "The Cost of Equivalent Exchange Law: Complex, Hypercomplex and Dirac-Hestenes Spinors on Adaptive Multiwavelet Grids",
+      "url": "/research-forge-propulsion-engines-site/papers/2612-31033/",
+      "topics": [],
+      "abstract": "A Dirac spinor has eight real degrees of freedom at each point in space, but how many adaptive grids do we need to represent it? We extend the multiwavelet library MRCPP to store an orbital as two quaternions, one biquaternion or one Dirac--Hestenes spinor and compare these representations with four complex trees in a standard CompFunction. In Dirac--Coulomb calculations on one-, two- and four-ele",
+      "score": 0.0,
       "citations": 0
     }
   ],
@@ -402,33 +809,21 @@
   ],
   "prototypes": [
     {
-      "slug": "2610-21188",
-      "title": "Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles",
-      "url": "/research-forge-propulsion-engines-site/prototypes/2610-21188/",
+      "slug": "ntrs-19950042442",
+      "title": "Mathematical description of complex chemical kinetics and application to CFD modeling codes",
+      "url": "/research-forge-propulsion-engines-site/prototypes/ntrs-19950042442/",
       "status": "not_attempted"
     },
     {
-      "slug": "2609-17600",
-      "title": "Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor",
-      "url": "/research-forge-propulsion-engines-site/prototypes/2609-17600/",
+      "slug": "2612-30432",
+      "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
+      "url": "/research-forge-propulsion-engines-site/prototypes/2612-30432/",
       "status": "not_attempted"
     },
     {
-      "slug": "1208-4779",
-      "title": "Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures",
-      "url": "/research-forge-propulsion-engines-site/prototypes/1208-4779/",
-      "status": "failed"
-    },
-    {
-      "slug": "2408-07566",
-      "title": "Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys",
-      "url": "/research-forge-propulsion-engines-site/prototypes/2408-07566/",
-      "status": "failed"
-    },
-    {
-      "slug": "1708-05639",
-      "title": "Vortex rings from notched nozzles",
-      "url": "/research-forge-propulsion-engines-site/prototypes/1708-05639/",
+      "slug": "ntrs-19900016854",
+      "title": "Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2",
+      "url": "/research-forge-propulsion-engines-site/prototypes/ntrs-19900016854/",
       "status": "not_attempted"
     }
   ]

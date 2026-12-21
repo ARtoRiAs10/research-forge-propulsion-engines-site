@@ -5,39 +5,50 @@
       "id": "combustion-chemical-kinetics",
       "name": "Combustion & Chemical Kinetics",
       "description": "Reaction mechanisms, ignition, flames, emissions formation.",
-      "count": 7,
+      "count": 11,
       "paper_ids": [
-        "0808.2257",
-        "1110.1163",
-        "1208.4779",
-        "2305.03674",
-        "2409.10837",
-        "2609.17600",
-        "2610.21188"
+        "2612.30237",
+        "2612.30498",
+        "2612.30632",
+        "ntrs-19900016854",
+        "ntrs-19900063590",
+        "ntrs-19910012813",
+        "ntrs-19910021867",
+        "ntrs-19910061154",
+        "ntrs-19930066004",
+        "ntrs-19950042442",
+        "ntrs-20040053551"
       ]
     },
     {
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 2,
+      "count": 8,
       "paper_ids": [
-        "2005.00105",
-        "2111.04057"
+        "2612.30063",
+        "2612.30453",
+        "2612.30509",
+        "2612.30550",
+        "2612.30561",
+        "ntrs-19900063590",
+        "ntrs-19910012813",
+        "ntrs-19950042442"
       ]
     },
     {
       "id": "rocket-jet-propulsion",
       "name": "Rocket & Jet Propulsion",
       "description": "Nozzles, thrust chambers, air-breathing and rocket engines.",
-      "count": 6,
+      "count": 7,
       "paper_ids": [
-        "1208.4779",
-        "1708.05639",
-        "2011.14797",
-        "2106.01376",
-        "2208.13740",
-        "2609.17600"
+        "2612.29885",
+        "2612.30877",
+        "ntrs-19900016854",
+        "ntrs-19900063590",
+        "ntrs-19910021867",
+        "ntrs-19910061154",
+        "ntrs-19950042442"
       ]
     },
     {
@@ -46,82 +57,108 @@
       "description": "Ion and Hall thrusters, plasma propulsion, power processing.",
       "count": 3,
       "paper_ids": [
-        "2111.09251",
-        "2305.03674",
-        "2408.07566"
+        "2612.29918",
+        "2612.30017",
+        "2612.30459"
       ]
     },
     {
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 9,
+      "count": 17,
       "paper_ids": [
-        "1209.1684",
-        "1708.05639",
-        "2007.13201",
-        "2011.14797",
-        "2408.07566",
-        "2504.17261",
-        "2512.03990",
-        "2609.17600",
-        "2610.21188"
+        "2612.29949",
+        "2612.30063",
+        "2612.30123",
+        "2612.30365",
+        "2612.30411",
+        "2612.30431",
+        "2612.30484",
+        "2612.30562",
+        "2612.31025",
+        "2612.31099",
+        "2612.31281",
+        "2612.31283",
+        "2612.31304",
+        "ntrs-19900016854",
+        "ntrs-19910012813",
+        "ntrs-19910021867",
+        "ntrs-19950042442"
       ]
     },
     {
       "id": "thermodynamic-cycles",
       "name": "Thermodynamic Cycles",
       "description": "Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.",
-      "count": 8,
+      "count": 3,
       "paper_ids": [
-        "1209.1684",
-        "2208.13740",
-        "2208.13887",
-        "2302.01959",
-        "2406.02811",
-        "2408.07566",
-        "2504.17261",
-        "2512.03990"
+        "2612.29885",
+        "2612.30459",
+        "2612.31165"
       ]
     },
     {
       "id": "heat-transfer",
       "name": "Heat Transfer",
       "description": "Conduction, convection, radiation, cooling and thermal management.",
-      "count": 6,
+      "count": 1,
       "paper_ids": [
-        "1208.4779",
-        "2001.04542",
-        "2201.02676",
-        "2406.02811",
-        "2501.17058",
-        "2502.19315"
+        "ntrs-20040053551"
       ]
     },
     {
       "id": "fuel-cells-hydrogen",
       "name": "Fuel Cells & Hydrogen",
       "description": "Fuel cell systems, electrolysis, hydrogen storage and combustion.",
-      "count": 4,
+      "count": 7,
       "paper_ids": [
-        "1110.1163",
-        "2002.07058",
-        "2205.09437",
-        "2609.17600"
+        "2612.30060",
+        "2612.30432",
+        "2612.30472",
+        "2612.30491",
+        "2612.30919",
+        "2612.30921",
+        "2612.31292"
       ]
     },
     {
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 6,
+      "count": 31,
       "paper_ids": [
-        "2010.08151",
-        "2208.13740",
-        "2301.00116",
-        "2406.02811",
-        "2408.07566",
-        "2512.03990"
+        "2612.29767",
+        "2612.29779",
+        "2612.29810",
+        "2612.29814",
+        "2612.29885",
+        "2612.29969",
+        "2612.30055",
+        "2612.30063",
+        "2612.30072",
+        "2612.30242",
+        "2612.30258",
+        "2612.30365",
+        "2612.30416",
+        "2612.30432",
+        "2612.30484",
+        "2612.30491",
+        "2612.30533",
+        "2612.30561",
+        "2612.30562",
+        "2612.30632",
+        "2612.30704",
+        "2612.30883",
+        "2612.31025",
+        "2612.31039",
+        "2612.31137",
+        "2612.31142",
+        "2612.31165",
+        "2612.31180",
+        "2612.31283",
+        "ntrs-19900016854",
+        "ntrs-19910012813"
       ]
     }
   ]

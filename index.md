@@ -2,15 +2,15 @@
 
 > Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.
 
-Week: 2026-W52 · Papers: 30 · Prototypes: 5 · Topics: 9
+Week: 2026-W52 · Papers: 68 · Prototypes: 3 · Topics: 9
 
 ## Top picks
 
-- [1. Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles](/research-forge-propulsion-engines-site/papers/2610-21188/index.md) — score 0.147
-- [2. Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122
-- [3. A reaction mechanism for oxygen plasmas](/research-forge-propulsion-engines-site/papers/2305-03674/index.md) — score 0.092
-- [4. Transport of aerosols and nanoparticles through respirators and masks](/research-forge-propulsion-engines-site/papers/2208-13740/index.md) — score 0.071
-- [5. Ignition Delay Times of Kerosene (Jet-A)/Air Mixtures](/research-forge-propulsion-engines-site/papers/1208-4779/index.md) — score 0.069
+- [1. Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-propulsion-engines-site/papers/2612-30509/index.md) — score 0.374
+- [1. Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113
+- [2. Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.330
+- [2. Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
+- [3. Echo states, synchronization, and universality for continuous-time recurrent neural networks](/research-forge-propulsion-engines-site/papers/2612-30242/index.md) — score 0.320
 
 ## Pages
 

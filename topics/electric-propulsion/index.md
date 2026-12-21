@@ -2,6 +2,6 @@
 
 Ion and Hall thrusters, plasma propulsion, power processing.
 
-- [A fast solver for the pseudo-two-dimensional model of lithium-ion batteries](/research-forge-propulsion-engines-site/papers/2111-09251/index.md) — score 0.065
-- [A reaction mechanism for oxygen plasmas](/research-forge-propulsion-engines-site/papers/2305-03674/index.md) — score 0.092
-- [Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys](/research-forge-propulsion-engines-site/papers/2408-07566/index.md) — score 0.062
+- [A family of transcritical exact solutions for the 2D nonlinear shallow water equations: draining vortex inspired by a black hole](/research-forge-propulsion-engines-site/papers/2612-29918/index.md) — score 0.270
+- [Operational Experience with Synchrophasor-Based Oscillation Monitoring at RTE France](/research-forge-propulsion-engines-site/papers/2612-30017/index.md) — score 0.277
+- [Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding](/research-forge-propulsion-engines-site/papers/2612-30459/index.md) — score 0.268

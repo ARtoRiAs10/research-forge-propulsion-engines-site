@@ -2,12 +2,20 @@
 
 Internal combustion engines, hybrid and electrified powertrains.
 
-- [Quantum Brayton cycle with coupled systems as working substance](/research-forge-propulsion-engines-site/papers/1209-1684/index.md) — score 0.031
-- [Vortex rings from notched nozzles](/research-forge-propulsion-engines-site/papers/1708-05639/index.md) — score 0.036
-- [Going Beyond the Debye Length: Overcoming Charge Screening Limitations in Next-Generation Bioelectronic Sensors](/research-forge-propulsion-engines-site/papers/2007-13201/index.md) — score 0.025
-- [Cavitation bubble dynamics and sonochemiluminescence activity inside sonicated submerged flow tubes](/research-forge-propulsion-engines-site/papers/2011-14797/index.md) — score 0.042
-- [Optimization and Simulation of Startup Control for Space Nuclear Power Systems with Closed Brayton Cycle based on NuHeXSys](/research-forge-propulsion-engines-site/papers/2408-07566/index.md) — score 0.062
-- [Symbolic Representation for Any-to-Any Generative Tasks](/research-forge-propulsion-engines-site/papers/2504-17261/index.md) — score 0.033
-- [Applied Neural Network-Based Active Control for Vortex-Induced Vibrations Suppression in a Two-Degree-of-Freedom Cylinder](/research-forge-propulsion-engines-site/papers/2512-03990/index.md) — score 0.024
-- [Flame Bifurcation, Flashback Margins, and NOx Scaling in a Swirl-Stabilized Hydrogen Aero-Engine Combustor](/research-forge-propulsion-engines-site/papers/2609-17600/index.md) — score 0.122
-- [Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles](/research-forge-propulsion-engines-site/papers/2610-21188/index.md) — score 0.147
+- [Boundary integral equations for multivalued director fields: Immersed bodies in 2D liquid crystals and active nematics](/research-forge-propulsion-engines-site/papers/2612-29949/index.md) — score 0.274
+- [Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics](/research-forge-propulsion-engines-site/papers/2612-30063/index.md) — score 0.311
+- [Quantitative single-protein profiling with optical nanocavities](/research-forge-propulsion-engines-site/papers/2612-30123/index.md) — score 0.280
+- [Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level](/research-forge-propulsion-engines-site/papers/2612-30365/index.md) — score 0.266
+- [Electron scattering cross sections from acetonitrile (CH$_3$CN)](/research-forge-propulsion-engines-site/papers/2612-30411/index.md) — score 0.273
+- [Engineering Asymmetric Schottky Barriers for Enhanced Hole-Initiated Avalanche Photodetection in Submicron WSe$_2$ FETs](/research-forge-propulsion-engines-site/papers/2612-30431/index.md) — score 0.273
+- [Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation](/research-forge-propulsion-engines-site/papers/2612-30484/index.md) — score 0.281
+- [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](/research-forge-propulsion-engines-site/papers/2612-30562/index.md) — score 0.266
+- [Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview](/research-forge-propulsion-engines-site/papers/2612-31025/index.md) — score 0.281
+- [KPG193-cem: A Synthetic Korean Power Grid Test System for Capacity Expansion Modeling](/research-forge-propulsion-engines-site/papers/2612-31099/index.md) — score 0.285
+- [Bifurcation & Stability of Wave Trains in Dispersion Generalized Ostrovsky Equations](/research-forge-propulsion-engines-site/papers/2612-31281/index.md) — score 0.267
+- [Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](/research-forge-propulsion-engines-site/papers/2612-31283/index.md) — score 0.266
+- [Matsubara Quantum Instanton Theory](/research-forge-propulsion-engines-site/papers/2612-31304/index.md) — score 0.270
+- [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
+- [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
+- [Jet-A reaction mechanism study for combustion application](/research-forge-propulsion-engines-site/papers/ntrs-19910021867/index.md) — score 0.077
+- [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113
