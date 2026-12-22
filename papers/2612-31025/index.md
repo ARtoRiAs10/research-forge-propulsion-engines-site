@@ -4,7 +4,7 @@
 - Authors: Malte Krack, Tobias Weidemann, Johann Gross
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.2814
+- Rank: #42 · Score: 0.2778
 - Topics: ICE & Hybrid Powertrains, Engine Control & ML
 
 ## Abstract

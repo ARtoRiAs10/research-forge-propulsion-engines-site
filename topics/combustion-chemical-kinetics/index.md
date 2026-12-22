@@ -5,6 +5,7 @@ Reaction mechanisms, ignition, flames, emissions formation.
 - [A slump of yield-stress material on a vertically vibrating plate](/research-forge-propulsion-engines-site/papers/2612-30237/index.md) — score 0.268
 - [Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations](/research-forge-propulsion-engines-site/papers/2612-30498/index.md) — score 0.264
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-propulsion-engines-site/papers/2612-30632/index.md) — score 0.274
+- [Rheological Equivalence of Extensional and Arbitrary Flows](/research-forge-propulsion-engines-site/papers/2612-34522/index.md) — score 0.285
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II](/research-forge-propulsion-engines-site/papers/ntrs-19900063590/index.md) — score 0.096
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100

@@ -4,7 +4,7 @@
 - Authors: Heehun Sung, Sam C Scholten, Pavlina Sasheva, Igor Marinkovic, Warwick P Bowen
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #14 · Score: 0.2796
+- Rank: #49 · Score: 0.2760
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

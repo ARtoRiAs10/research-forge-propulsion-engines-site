@@ -4,7 +4,7 @@
 - Authors: Cameron Brady, Alen Binu Abraham, Aaron C. Laforge, Stefano M. Cavaletto, Emily Thierstein, Sandra Beauvarlet, John T. Walters, Kurtis Borne, Razib Obaid, Mathew Britton, Erik Isele, Jun Wang, Vyacheslav Leshchenko, Xiang Li, Amanda Shackelford, James P. Cryan, Sergio Diaz-Tendero, Taran Driver, Fernando Martin, Nora Berrah
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.2822
+- Rank: #38 · Score: 0.2785
 - Topics: Fuel Cells & Hydrogen
 
 ## Abstract

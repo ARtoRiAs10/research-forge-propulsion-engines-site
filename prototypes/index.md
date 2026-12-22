@@ -1,5 +1,6 @@
 # Prototypes — Propulsion & Engines
 
 - [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/prototypes/ntrs-19950042442/index.md) — template `mechanism_reduction` · status **not_attempted**
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/prototypes/2612-30432/index.md) — template `engine_map_surrogate` · status **not_attempted**
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/prototypes/ntrs-19900016854/index.md) — template `ignition_delay` · status **not_attempted**
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/prototypes/2612-30432/index.md) — template `engine_map_surrogate` · status **not_attempted**
+- [Measurement-Driven Configurable Load Power Profiles for AI Data Centers](/research-forge-propulsion-engines-site/prototypes/2612-34974/index.md) — template `cycle_calculator` · status **not_attempted**

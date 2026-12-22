@@ -2,10 +2,12 @@
 
 Fuel cell systems, electrolysis, hydrogen storage and combustion.
 
-- [Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30060/index.md) — score 0.282
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.330
+- [Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30060/index.md) — score 0.279
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.326
 - [Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology](/research-forge-propulsion-engines-site/papers/2612-30472/index.md) — score 0.265
 - [Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors](/research-forge-propulsion-engines-site/papers/2612-30491/index.md) — score 0.274
 - [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](/research-forge-propulsion-engines-site/papers/2612-30919/index.md) — score 0.265
 - [Probing van der Waals interactions with halo state spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30921/index.md) — score 0.268
 - [A comprehensive benchmark for water with foundation machine learned interatomic potentials](/research-forge-propulsion-engines-site/papers/2612-31292/index.md) — score 0.278
+- [Mixed Quantum-Classical Approach to Anharmonic Vibrational Frequencies](/research-forge-propulsion-engines-site/papers/2612-35109/index.md) — score 0.278
+- [Periodic Multiconfiguration Self-Consistent Field](/research-forge-propulsion-engines-site/papers/2612-35152/index.md) — score 0.287

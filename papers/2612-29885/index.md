@@ -4,7 +4,7 @@
 - Authors: Jayson R. Beekman, Ravee Sainia, Filipe R. do Amaral, Peter Jordan, Daniel Edgington-Mitchell, Petrônio A. S. Nogueira
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.2931
+- Rank: #21 · Score: 0.2894
 - Topics: Engine Control & ML, Rocket & Jet Propulsion, Thermodynamic Cycles
 
 ## Abstract

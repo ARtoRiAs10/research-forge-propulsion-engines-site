@@ -4,7 +4,7 @@
 - Authors: Francesco Flammini, Hangli Ge
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.2811
+- Rank: #45 · Score: 0.2774
 - Topics: Engine Control & ML, ICE & Hybrid Powertrains
 
 ## Abstract

@@ -5,11 +5,12 @@
       "id": "combustion-chemical-kinetics",
       "name": "Combustion & Chemical Kinetics",
       "description": "Reaction mechanisms, ignition, flames, emissions formation.",
-      "count": 11,
+      "count": 12,
       "paper_ids": [
         "2612.30237",
         "2612.30498",
         "2612.30632",
+        "2612.34522",
         "ntrs-19900016854",
         "ntrs-19900063590",
         "ntrs-19910012813",
@@ -24,13 +25,17 @@
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 8,
+      "count": 12,
       "paper_ids": [
         "2612.30063",
         "2612.30453",
         "2612.30509",
         "2612.30550",
         "2612.30561",
+        "2612.34567",
+        "2612.35152",
+        "2612.35251",
+        "2612.35506",
         "ntrs-19900063590",
         "ntrs-19910012813",
         "ntrs-19950042442"
@@ -40,10 +45,12 @@
       "id": "rocket-jet-propulsion",
       "name": "Rocket & Jet Propulsion",
       "description": "Nozzles, thrust chambers, air-breathing and rocket engines.",
-      "count": 7,
+      "count": 9,
       "paper_ids": [
         "2612.29885",
         "2612.30877",
+        "2612.34819",
+        "2612.35050",
         "ntrs-19900016854",
         "ntrs-19900063590",
         "ntrs-19910021867",
@@ -55,18 +62,21 @@
       "id": "electric-propulsion",
       "name": "Electric Propulsion",
       "description": "Ion and Hall thrusters, plasma propulsion, power processing.",
-      "count": 3,
+      "count": 6,
       "paper_ids": [
         "2612.29918",
         "2612.30017",
-        "2612.30459"
+        "2612.30459",
+        "2612.34250",
+        "2612.34974",
+        "2612.35451"
       ]
     },
     {
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 17,
+      "count": 33,
       "paper_ids": [
         "2612.29949",
         "2612.30063",
@@ -81,6 +91,22 @@
         "2612.31281",
         "2612.31283",
         "2612.31304",
+        "2612.34069",
+        "2612.34136",
+        "2612.34310",
+        "2612.34338",
+        "2612.34426",
+        "2612.34456",
+        "2612.34471",
+        "2612.34480",
+        "2612.34584",
+        "2612.34693",
+        "2612.34778",
+        "2612.34932",
+        "2612.34940",
+        "2612.35109",
+        "2612.35251",
+        "2612.35442",
         "ntrs-19900016854",
         "ntrs-19910012813",
         "ntrs-19910021867",
@@ -91,11 +117,17 @@
       "id": "thermodynamic-cycles",
       "name": "Thermodynamic Cycles",
       "description": "Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.",
-      "count": 3,
+      "count": 9,
       "paper_ids": [
         "2612.29885",
         "2612.30459",
-        "2612.31165"
+        "2612.31165",
+        "2612.34310",
+        "2612.34338",
+        "2612.35239",
+        "2612.35249",
+        "2612.35251",
+        "2612.35300"
       ]
     },
     {
@@ -111,7 +143,7 @@
       "id": "fuel-cells-hydrogen",
       "name": "Fuel Cells & Hydrogen",
       "description": "Fuel cell systems, electrolysis, hydrogen storage and combustion.",
-      "count": 7,
+      "count": 9,
       "paper_ids": [
         "2612.30060",
         "2612.30432",
@@ -119,14 +151,16 @@
         "2612.30491",
         "2612.30919",
         "2612.30921",
-        "2612.31292"
+        "2612.31292",
+        "2612.35109",
+        "2612.35152"
       ]
     },
     {
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 31,
+      "count": 45,
       "paper_ids": [
         "2612.29767",
         "2612.29779",
@@ -157,6 +191,20 @@
         "2612.31165",
         "2612.31180",
         "2612.31283",
+        "2612.34133",
+        "2612.34310",
+        "2612.34338",
+        "2612.34432",
+        "2612.34456",
+        "2612.34471",
+        "2612.34488",
+        "2612.34822",
+        "2612.34825",
+        "2612.34904",
+        "2612.34928",
+        "2612.34932",
+        "2612.35023",
+        "2612.35251",
         "ntrs-19900016854",
         "ntrs-19910012813"
       ]

@@ -4,7 +4,7 @@
 - Authors: Antonio Álvarez-López, Juan-Pablo Ortega, Florian Rossmannek
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3196
+- Rank: #11 · Score: 0.3160
 - Topics: Engine Control & ML
 
 ## Abstract

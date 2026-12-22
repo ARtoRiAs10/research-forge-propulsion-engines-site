@@ -4,7 +4,7 @@
 - Authors: Linus C. Erhard, Johannes Schörghuber, Liangzhao Huang, Yury Lysogorskiy, Aleix Comas-Vives, Ralf Drautz, Georg K. H. Madsen
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.3299
+- Rank: #6 · Score: 0.3262
 - Topics: Engine Control & ML, Fuel Cells & Hydrogen
 
 ## Abstract

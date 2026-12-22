@@ -4,115 +4,116 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "paper_ids": [
+        "2612.34338",
+        "2612.34778",
+        "2612.34825",
+        "2612.34133",
         "2612.30509",
         "2612.30432",
+        "2612.34426",
+        "2612.34822",
+        "2612.34819",
+        "2612.35506",
         "2612.30242",
+        "2612.34904",
         "2612.30704",
+        "2612.34567",
         "2612.31180",
+        "2612.34136",
         "2612.30063",
         "2612.30416",
+        "2612.35451",
+        "2612.34693",
         "2612.29885",
         "2612.29767",
+        "2612.35152",
+        "2612.34432",
+        "2612.34932",
+        "2612.34940",
+        "2612.34522",
+        "2612.35249",
+        "2612.35442",
+        "2612.34974",
+        "2612.35239",
+        "2612.34310",
+        "2612.34488",
+        "2612.34069",
+        "2612.34480",
         "2612.31099",
+        "2612.34471",
         "2612.30060",
+        "2612.34250",
+        "2612.34456",
+        "2612.34928",
         "2612.31025",
+        "2612.35109",
+        "2612.35300",
         "2612.30484",
+        "2612.35023",
+        "2612.35050",
+        "2612.34584",
         "2612.30123",
-        "2612.31292",
-        "2612.30017",
-        "2612.30561",
-        "2612.30258",
-        "2612.30883",
-        "2612.29814",
-        "2612.30632",
-        "2612.30533",
-        "2612.29949",
-        "2612.30491",
-        "2612.30431",
-        "2612.30411",
-        "2612.31142",
-        "2612.31137",
-        "2612.30453",
-        "2612.31304",
-        "2612.30055",
-        "2612.29918",
-        "2612.30877",
-        "2612.30237",
-        "2612.30459",
-        "2612.30921",
-        "2612.29779",
-        "2612.31281",
-        "2612.30365",
-        "2612.30562",
-        "2612.31165",
-        "2612.30072",
-        "2612.31283",
-        "2612.30919",
-        "2612.31039",
-        "2612.30472",
-        "2612.29969",
-        "2612.30498",
-        "2612.30550",
-        "2612.29810"
+        "2612.35251"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.30509",
+          "paper_id": "2612.34338",
           "rank": 1,
-          "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
-          "score": 0.374162,
+          "title": "Physics-informed and safe reinforcement learning for power and energy systems: A critical review",
+          "score": 0.437062,
           "topics": [
-            "turbomachinery"
-          ],
-          "one_line": "By making advanced computational methods easier to share and adapt, this approach could accelerate the exchange between theory and experiment and guide the design of new ultrafast molecular experiment"
-        },
-        {
-          "paper_id": "2612.30432",
-          "rank": 2,
-          "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
-          "score": 0.329872,
-          "topics": [
+            "ice-hybrid",
             "engine-control-ml",
-            "fuel-cells-hydrogen"
+            "thermodynamic-cycles"
           ],
-          "one_line": "In this work, we connect the graph atomic cluster expansion (GRACE) machine learning interatomic potential scheme with atom-condensed Kohn--Sham density functional theory approximated to second order "
+          "one_line": "Reinforcement learning (RL) is a machine-learning approach to sequential decision-making in which an agent improves its control policy through interaction with a dynamic environment."
         },
         {
-          "paper_id": "2612.30242",
+          "paper_id": "2612.34778",
+          "rank": 2,
+          "title": "On the Interaction of Tokens in a Dynamic Field",
+          "score": 0.432811,
+          "topics": [
+            "ice-hybrid"
+          ],
+          "one_line": "Reinterpreting attention as a many-body dynamical system inspired by Particle-Particle / Particle-Mesh (P3M) simulation, we introduce Potato (PFD-Net v2.0), a strictly causal $O(1)$-memory architectur"
+        },
+        {
+          "paper_id": "2612.34825",
           "rank": 3,
-          "title": "Echo states, synchronization, and universality for continuous-time recurrent neural networks",
-          "score": 0.319643,
+          "title": "Storage limits and the local identifiability of regional plans in receding-horizon control",
+          "score": 0.38295,
           "topics": [
             "engine-control-ml"
           ],
-          "one_line": "We study its attraction and regularity, characterize via backward observability conditions when $\\mathcal{M}$ admits a $\\mathcal{C}^1$ embedding into $\\mathbb{R}^{2n+1}$ by a sufficiently contracting "
+          "one_line": "Lastly, using a simple estimator, we show that identification need not make estimates reliable."
         }
       ],
       "rising_topics": [
         {
           "topic": "engine-control-ml",
-          "count": 29
+          "count": 24
         },
         {
           "topic": "ice-hybrid",
-          "count": 13
+          "count": 21
         },
         {
-          "topic": "fuel-cells-hydrogen",
+          "topic": "thermodynamic-cycles",
           "count": 7
         },
         {
           "topic": "turbomachinery",
-          "count": 5
+          "count": 6
         },
         {
-          "topic": "thermodynamic-cycles",
-          "count": 3
+          "topic": "fuel-cells-hydrogen",
+          "count": 4
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Agentic quantum chemistry for predicting ultrafast molecular observables; #2 Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration; #3 Echo states, synchronization, and universality for continuous-time recurrent neural networks. Active topics: engine-control-ml (29), ice-hybrid (13), fuel-cells-hydrogen (7), turbomachinery (5), thermodynamic-cycles (3).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Storage limits and the local identifiability of regional plans in receding-horizon control. Active topics: engine-control-ml (24), ice-hybrid (21), thermodynamic-cycles (7), turbomachinery (6), fuel-cells-hydrogen (4).",
       "issue_number": 1
     }
   ]
