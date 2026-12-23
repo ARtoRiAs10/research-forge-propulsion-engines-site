@@ -4,7 +4,7 @@
 - Authors: Eric Qu, Tobias Kreiman, Kelvin Lee, Atul Thakur, Yutong Bai, Aditi S. Krishnapriyan
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3021
+- Rank: #28 · Score: 0.2983
 - Topics: Electric Propulsion
 
 ## Abstract

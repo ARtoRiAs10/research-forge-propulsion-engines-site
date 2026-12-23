@@ -4,7 +4,7 @@
 - Authors: Etienne Buehrle, Mohamed Abou-Taleb, Ahmed Hafez, Burak Arslan, Michael Muehlebach, Buse Aktas
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.2870
+- Rank: #44 · Score: 0.2833
 - Topics: Engine Control & ML, ICE & Hybrid Powertrains
 
 ## Abstract

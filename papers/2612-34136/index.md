@@ -4,7 +4,7 @@
 - Authors: Wen Liu, Hendra I. Nurdin
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3074
+- Rank: #24 · Score: 0.3036
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

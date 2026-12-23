@@ -2,48 +2,57 @@
 
 Engine control, estimation, diagnostics and learned surrogates.
 
-- [New Grids Need New Computing to Maintain Reliability and Resiliency](/research-forge-propulsion-engines-site/papers/2612-29767/index.md) — score 0.289
+- [New Grids Need New Computing to Maintain Reliability and Resiliency](/research-forge-propulsion-engines-site/papers/2612-29767/index.md) — score 0.285
 - [Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation](/research-forge-propulsion-engines-site/papers/2612-29779/index.md) — score 0.267
 - [Learning-Guided Formal Abstractions for Policy Synthesis in Stochastic Systems](/research-forge-propulsion-engines-site/papers/2612-29810/index.md) — score 0.263
 - [Output Feedback Stabilization of Ginzburg-Landau Fields Coupled to a Nondiffusive Gain Reservoir](/research-forge-propulsion-engines-site/papers/2612-29814/index.md) — score 0.275
-- [The axisymmetry of subsonic elliptical-jet noise examined through a resolvent lens](/research-forge-propulsion-engines-site/papers/2612-29885/index.md) — score 0.289
+- [The axisymmetry of subsonic elliptical-jet noise examined through a resolvent lens](/research-forge-propulsion-engines-site/papers/2612-29885/index.md) — score 0.286
 - [MuDS-SCA: Multiclass Decision Support for Satellite Conjunction Avoidance Using Explainability-Focused Machine Learning](/research-forge-propulsion-engines-site/papers/2612-29969/index.md) — score 0.264
 - [Finite-Time Distributed Circumnavigation with Bearing-Based Control under Limited Target Information](/research-forge-propulsion-engines-site/papers/2612-30055/index.md) — score 0.270
-- [Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics](/research-forge-propulsion-engines-site/papers/2612-30063/index.md) — score 0.307
+- [Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics](/research-forge-propulsion-engines-site/papers/2612-30063/index.md) — score 0.303
 - [Sparsity-Promoting Redistributive Battery Cell Balancing via Model Predictive Control](/research-forge-propulsion-engines-site/papers/2612-30072/index.md) — score 0.266
-- [Echo states, synchronization, and universality for continuous-time recurrent neural networks](/research-forge-propulsion-engines-site/papers/2612-30242/index.md) — score 0.316
+- [Echo states, synchronization, and universality for continuous-time recurrent neural networks](/research-forge-propulsion-engines-site/papers/2612-30242/index.md) — score 0.312
 - [Code as Policies via Geometry-Conditioned Branching and Evolution](/research-forge-propulsion-engines-site/papers/2612-30258/index.md) — score 0.276
 - [Capabilities, Limitations and Validation of Physics-Informed Surrogate Models for Electric Vehicle Powertrains From Component to System Level](/research-forge-propulsion-engines-site/papers/2612-30365/index.md) — score 0.266
-- [Achieving picometric accuracy with the S-Dirac reconstruction method](/research-forge-propulsion-engines-site/papers/2612-30416/index.md) — score 0.306
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.326
+- [Achieving picometric accuracy with the S-Dirac reconstruction method](/research-forge-propulsion-engines-site/papers/2612-30416/index.md) — score 0.302
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.323
 - [Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation](/research-forge-propulsion-engines-site/papers/2612-30484/index.md) — score 0.277
 - [Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors](/research-forge-propulsion-engines-site/papers/2612-30491/index.md) — score 0.274
 - [A New Approach of State Parametrization for Data-Driven Output Feedback LQR](/research-forge-propulsion-engines-site/papers/2612-30533/index.md) — score 0.274
 - [Expansion Planning for Self-Reliant Multi-Energy Distribution Networks under Uncertain AI Control Residual Risk](/research-forge-propulsion-engines-site/papers/2612-30561/index.md) — score 0.277
 - [Topology-Optimized 3D-Printed Metasurfaces for Broadband Near-Perfect Absorption](/research-forge-propulsion-engines-site/papers/2612-30562/index.md) — score 0.266
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-propulsion-engines-site/papers/2612-30632/index.md) — score 0.274
-- [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](/research-forge-propulsion-engines-site/papers/2612-30704/index.md) — score 0.309
+- [Subfemtotesla Magnetometry with a Millimetre-Scale Levitated Ferromagnet at Room Temperature](/research-forge-propulsion-engines-site/papers/2612-30704/index.md) — score 0.305
 - [Formal Assurance Case Semantics](/research-forge-propulsion-engines-site/papers/2612-30883/index.md) — score 0.276
 - [Extended Period Motion Concept and Single Nonlinear Mode Theory: An overview](/research-forge-propulsion-engines-site/papers/2612-31025/index.md) — score 0.278
 - [A Residential Heat-Pump Virtual Power Plant: Scalable Flexibility Aggregation and Dispatch for Wholesale Markets](/research-forge-propulsion-engines-site/papers/2612-31039/index.md) — score 0.265
 - [Scaling N-1 Topology Control by Area Decomposition with a Bounded Interaction](/research-forge-propulsion-engines-site/papers/2612-31137/index.md) — score 0.271
 - [Evidence-Guided Scientific Agents for Molecular Photophysics](/research-forge-propulsion-engines-site/papers/2612-31142/index.md) — score 0.273
 - [Globally Convergent Federated LQR for Heterogeneous Dynamics](/research-forge-propulsion-engines-site/papers/2612-31165/index.md) — score 0.266
-- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-propulsion-engines-site/papers/2612-31180/index.md) — score 0.307
+- [Walking and Running on Yielding and Fluidizing Ground](/research-forge-propulsion-engines-site/papers/2612-31180/index.md) — score 0.304
 - [Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](/research-forge-propulsion-engines-site/papers/2612-31283/index.md) — score 0.266
-- [Pyhami: a Python package for differentiable rotational-vibrational Hamiltonians in arbitrary coordinates](/research-forge-propulsion-engines-site/papers/2612-34133/index.md) — score 0.378
+- [Pyhami: a Python package for differentiable rotational-vibrational Hamiltonians in arbitrary coordinates](/research-forge-propulsion-engines-site/papers/2612-34133/index.md) — score 0.374
 - [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](/research-forge-propulsion-engines-site/papers/2612-34310/index.md) — score 0.283
-- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.437
-- [Speed caps and damping against stop-and-go waves on a ring road: a min-plus algebra approach](/research-forge-propulsion-engines-site/papers/2612-34432/index.md) — score 0.287
+- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.433
+- [Speed caps and damping against stop-and-go waves on a ring road: a min-plus algebra approach](/research-forge-propulsion-engines-site/papers/2612-34432/index.md) — score 0.283
 - [Communication and Control Co-Design for Nonlinear Control-Non-Affine Wireless Systems with Limited Resources](/research-forge-propulsion-engines-site/papers/2612-34456/index.md) — score 0.278
 - [Uncertainty-Aware and Risk-Controlled Identification of Abnormal Parametric Changes in Space Launcher Electrical Valve Actuators](/research-forge-propulsion-engines-site/papers/2612-34471/index.md) — score 0.280
 - [What Can Be Built with Grid Foundation Models? Early Ideas from the GridFM Challenge](/research-forge-propulsion-engines-site/papers/2612-34488/index.md) — score 0.282
-- [Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions](/research-forge-propulsion-engines-site/papers/2612-34822/index.md) — score 0.318
-- [Storage limits and the local identifiability of regional plans in receding-horizon control](/research-forge-propulsion-engines-site/papers/2612-34825/index.md) — score 0.383
-- [Non-Asymptotic Convergence Under Mixing Data: Variants of Stochastic Gradient Descent and Methods in Time Series Analysis](/research-forge-propulsion-engines-site/papers/2612-34904/index.md) — score 0.312
+- [Scaling up auxiliary field quantum Monte Carlo based on coupled cluster trial wave functions](/research-forge-propulsion-engines-site/papers/2612-34822/index.md) — score 0.315
+- [Storage limits and the local identifiability of regional plans in receding-horizon control](/research-forge-propulsion-engines-site/papers/2612-34825/index.md) — score 0.379
+- [Non-Asymptotic Convergence Under Mixing Data: Variants of Stochastic Gradient Descent and Methods in Time Series Analysis](/research-forge-propulsion-engines-site/papers/2612-34904/index.md) — score 0.308
 - [A reduced-cost relativistic EA-EOM-CCSD(T)(a)* method based on projected state-specific frozen natural spinors](/research-forge-propulsion-engines-site/papers/2612-34928/index.md) — score 0.278
-- [Magnetization as a control variable: visual feedback manipulation of soft magnetic structures](/research-forge-propulsion-engines-site/papers/2612-34932/index.md) — score 0.287
+- [Magnetization as a control variable: visual feedback manipulation of soft magnetic structures](/research-forge-propulsion-engines-site/papers/2612-34932/index.md) — score 0.283
 - [On the Effect of Pixel Latency and Low-Pass Filtering in Event-Based Flow Visualization](/research-forge-propulsion-engines-site/papers/2612-35023/index.md) — score 0.277
 - [Space-Wave-to-Surface-Wave Coupling for Conformal Wave Transport: Part II - Physical Realization and Experimental Validation](/research-forge-propulsion-engines-site/papers/2612-35251/index.md) — score 0.276
+- [Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents](/research-forge-propulsion-engines-site/papers/2612-35882/index.md) — score 0.283
+- [The dip and the hump of the log-law indicator function: a universal inner structure of wall turbulence](/research-forge-propulsion-engines-site/papers/2612-35970/index.md) — score 0.321
+- [A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage](/research-forge-propulsion-engines-site/papers/2612-36325/index.md) — score 0.303
+- [Asymmetric Exponential Turnpike Behavior in Nonlinear Optimal Control through Localized Boundary Sensitivity](/research-forge-propulsion-engines-site/papers/2612-36531/index.md) — score 0.286
+- [Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles](/research-forge-propulsion-engines-site/papers/2612-36601/index.md) — score 0.293
+- [Retrospective Deep-Learning Analysis of Ammonia Kinetic Models Reveals a Convergent Kinetic Backbone](/research-forge-propulsion-engines-site/papers/2612-36789/index.md) — score 0.296
+- [Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators](/research-forge-propulsion-engines-site/papers/2612-36956/index.md) — score 0.314
+- [Reusing Stochastic Models: Path Experts, Their Interaction, and Competing Instantons](/research-forge-propulsion-engines-site/papers/2612-37301/index.md) — score 0.282
+- [Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft](/research-forge-propulsion-engines-site/papers/2612-37564/index.md) — score 0.285
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100

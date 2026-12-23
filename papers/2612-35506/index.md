@@ -4,7 +4,7 @@
 - Authors: Fabian Faulsitch, Jifeng Luo, Yuehaw Khoo
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3168
+- Rank: #17 · Score: 0.3131
 - Topics: Turbomachinery
 
 ## Abstract

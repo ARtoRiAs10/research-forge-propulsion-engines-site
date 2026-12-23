@@ -4,7 +4,7 @@
 - Authors: Erick J. Canales-Rodríguez, Thomas Yu, Jocelyn Philippe, Dominik Nickel, Juan Manuel Górriz, Tobias Kober, Tom Hilbert, Gian Franco Piredda
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.2918
+- Rank: #34 · Score: 0.2881
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

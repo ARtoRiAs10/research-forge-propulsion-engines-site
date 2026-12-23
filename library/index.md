@@ -2,7 +2,8 @@
 
 ## Datasets mentioned
 
-- MATH (14 papers)
+- MATH (19 papers)
+- MNIST (1 papers)
 
 ## Tool stack
 

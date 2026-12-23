@@ -4,7 +4,7 @@
 - Authors: Yuntao Dai
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4328
+- Rank: #2 · Score: 0.4290
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

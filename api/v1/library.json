@@ -4,7 +4,11 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 14
+        "count": 19
+      },
+      {
+        "name": "MNIST",
+        "count": 1
       }
     ],
     "tools": [

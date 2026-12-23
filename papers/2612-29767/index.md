@@ -4,7 +4,7 @@
 - Authors: Shrirang Abhyankar, Nai-Yuan Chiang, Nicholson Koukpaizan, Christopher Oehmen, Slaven Peles, Meghana Ramesh, Matthew Reynolds, Philip Roth, Ignas Satkauskas, Orestis Vasios, Jingyi Wang
 - Published: 2026-12-17 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.2887
+- Rank: #41 · Score: 0.2852
 - Topics: Engine Control & ML
 
 ## Abstract

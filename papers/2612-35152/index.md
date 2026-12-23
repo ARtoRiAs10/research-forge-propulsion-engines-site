@@ -4,7 +4,7 @@
 - Authors: Bhavnesh Jangid, Matthew R. Hermes, Laura Gagliardi
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.2874
+- Rank: #42 · Score: 0.2837
 - Topics: Turbomachinery, Fuel Cells & Hydrogen
 
 ## Abstract

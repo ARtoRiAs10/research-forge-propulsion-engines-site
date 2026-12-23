@@ -4,7 +4,7 @@
 - Authors: Ankit Mahajan, Benjamin X. Shi, Sandeep Sharma, David R. Reichman, Shiwei Zhang
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3183
+- Rank: #14 · Score: 0.3146
 - Topics: Engine Control & ML
 
 ## Abstract
