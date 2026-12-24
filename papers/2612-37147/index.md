@@ -4,7 +4,7 @@
 - Authors: Xuhui Li, Xiaowen Shan
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3242
+- Rank: #19 · Score: 0.3205
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

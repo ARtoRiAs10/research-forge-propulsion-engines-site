@@ -4,7 +4,7 @@
 - Authors: Christian Henry Paje, Juan Augusto Paredes Salazar, Ankit Goel
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3034
+- Rank: #41 · Score: 0.2998
 - Topics: Engine Control & ML, Turbomachinery, ICE & Hybrid Powertrains
 
 ## Abstract

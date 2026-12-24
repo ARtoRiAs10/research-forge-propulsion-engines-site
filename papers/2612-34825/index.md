@@ -4,7 +4,7 @@
 - Authors: Filipe Rodrigues
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3792
+- Rank: #7 · Score: 0.3755
 - Topics: Engine Control & ML
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yuanji Sheng, Kenan Tian, Dingjiang Long, Yuxuan Yao, Ruoyu Ding, Lei Wang, Peiran Yin, Pu Huang
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3055
+- Rank: #36 · Score: 0.3020
 - Topics: Engine Control & ML
 
 ## Abstract

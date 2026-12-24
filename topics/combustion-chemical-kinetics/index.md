@@ -6,8 +6,8 @@ Reaction mechanisms, ignition, flames, emissions formation.
 - [Origin-invariance in cavity Born-Oppenheimer coupled cluster theory with connections to perturbation theories and random phase approximations](/research-forge-propulsion-engines-site/papers/2612-30498/index.md) — score 0.264
 - [Physics-informed neural networks for Gibbs energy minimization: From single-phase, fixed-feed to multiphase equilibrium](/research-forge-propulsion-engines-site/papers/2612-30632/index.md) — score 0.274
 - [Rheological Equivalence of Extensional and Arbitrary Flows](/research-forge-propulsion-engines-site/papers/2612-34522/index.md) — score 0.285
-- [Retrospective Deep-Learning Analysis of Ammonia Kinetic Models Reveals a Convergent Kinetic Backbone](/research-forge-propulsion-engines-site/papers/2612-36789/index.md) — score 0.296
-- [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](/research-forge-propulsion-engines-site/papers/2612-37350/index.md) — score 0.304
+- [Retrospective Deep-Learning Analysis of Ammonia Kinetic Models Reveals a Convergent Kinetic Backbone](/research-forge-propulsion-engines-site/papers/2612-36789/index.md) — score 0.292
+- [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](/research-forge-propulsion-engines-site/papers/2612-37350/index.md) — score 0.300
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II](/research-forge-propulsion-engines-site/papers/ntrs-19900063590/index.md) — score 0.096
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100

@@ -446,6 +446,267 @@
       ]
     },
     {
+      "slug": "2612-34974",
+      "paper_id": "2612.34974",
+      "title": "Measurement-Driven Configurable Load Power Profiles for AI Data Centers",
+      "template": "cycle_calculator",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 4,
+      "readme": "# Measurement-Driven Configurable Load Power Profiles for AI Data Centers\n\n- **Paper:** [2612.34974](https://arxiv.org/abs/2612.34974v1)\n- **Prototype template:** `cycle_calculator` — Brayton/Rankine Cycle Calculator\n- **Generated:** 2026-12-22T14:31:51.278961+00:00\n\n## What\n\nAir-standard Brayton and steam Rankine cycle calculators checked against textbook isentropic relations and efficiencies.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the effectiveness and flexibility of the proposed method for dynamic response testing of data center power supply systems.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Air-standard analysis with constant specific heat ratio for Brayton.\n- Ideal gas / ideal steam tables approximations as implemented.\n- Isentropic turbine and compressor with specified isentropic efficiencies.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational thermodynamic model — not for engine design or certification.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Measurement-Driven Configurable Load Power Profiles for AI Data Centers\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.34974\n- URL: https://arxiv.org/abs/2612.34974v1\n- Version/date: 2026-12-21\n- Report date: 2026-12-22T14:31:53.124412+00:00\n- Prototype commit: a4ea44e\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the ef (https://arxiv.org/abs/2612.34974v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_brayton_ideal_textbook_efficiency | Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_brayton_below_carnot_and_improves_with_ratio | Efficiency increases with pressure ratio and stays below Carnot | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_brayton_irreversibilities_reduce_efficiency | Compressor/turbine inefficiencies lower efficiency below the ideal cycle | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_rankine_textbook_efficiency | Illustrative steam Rankine case gives ~38% efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_rankine_decreases_with_turbine_inefficiency | Turbine inefficiency reduces Rankine efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.21 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974\n- code_commit=a4ea44e\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
+      "report_json": {
+        "paper_id": "2612.34974",
+        "report_version": "1.0",
+        "paper_title": "Measurement-Driven Configurable Load Power Profiles for AI Data Centers",
+        "paper_url": "https://arxiv.org/abs/2612.34974v1",
+        "paper_version": "2026-12-21",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the effectiveness and flexibility of the proposed method for dynamic response testing of data center power",
+            "metric": "qualitative result",
+            "paper_value": "In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the ef",
+            "paper_source": "https://arxiv.org/abs/2612.34974v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.21,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_brayton_ideal_textbook_efficiency",
+            "what_it_checks": "Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_brayton_below_carnot_and_improves_with_ratio",
+            "what_it_checks": "Efficiency increases with pressure ratio and stays below Carnot",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_brayton_irreversibilities_reduce_efficiency",
+            "what_it_checks": "Compressor/turbine inefficiencies lower efficiency below the ideal cycle",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_rankine_textbook_efficiency",
+            "what_it_checks": "Illustrative steam Rankine case gives ~38% efficiency",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_rankine_decreases_with_turbine_inefficiency",
+            "what_it_checks": "Turbine inefficiency reduces Rankine efficiency",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+          "code_commit=a4ea44e",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-22T14:31:53.124412Z",
+        "code_commit": "a4ea44e",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.34974",
+        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_brayton_ideal_textbook_efficiency",
+            "passed": true,
+            "detail": "Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency"
+          },
+          {
+            "name": "test_brayton_below_carnot_and_improves_with_ratio",
+            "passed": true,
+            "detail": "Efficiency increases with pressure ratio and stays below Carnot"
+          },
+          {
+            "name": "test_brayton_irreversibilities_reduce_efficiency",
+            "passed": true,
+            "detail": "Compressor/turbine inefficiencies lower efficiency below the ideal cycle"
+          },
+          {
+            "name": "test_rankine_textbook_efficiency",
+            "passed": true,
+            "detail": "Illustrative steam Rankine case gives ~38% efficiency"
+          },
+          {
+            "name": "test_rankine_decreases_with_turbine_inefficiency",
+            "passed": true,
+            "detail": "Turbine inefficiency reduces Rankine efficiency"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.21,
+        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974/logs/validation.log",
+        "ran_at": "2026-12-22T14:31:53.128265Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Brayton and Rankine thermodynamic cycle calculators.\nEducational models only — not for engine design, safety analysis or certification.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\n\ndef brayton_efficiency(rp, gamma=1.4, t3_over_t1=5.0, eta_c=1.0, eta_t=1.0):\n    \"\"\"Air-standard Brayton thermal efficiency with compressor/turbine efficiencies.\"\"\"\n    if rp <= 1:\n        raise ValueError(\"pressure ratio must exceed 1\")\n    a = (gamma - 1.0) / gamma\n    T1 = 300.0\n    T3 = T1 * t3_over_t1\n    T2 = T1 * rp**a\n    T4 = T3 * (1.0 - eta_t * (1.0 - 1.0 / rp**a))\n    wc = (T2 - T1) / eta_c\n    wt = T3 - T4\n    qin = T3 - T2\n    if qin <= 0:\n        raise ValueError(\"heat addition must be positive; raise T3/T1 or lower rp\")\n    return (wt - wc) / qin\n\n\ndef carnot_efficiency(t_hot, t_cold):\n    return 1.0 - t_cold / t_hot\n\n\ndef rankine_efficiency(h1=173.9, h2s=200.9, h3=3340.0, h4s=2110.0, eta_p=1.0, eta_t=1.0):\n    \"\"\"Ideal Rankine efficiency from four illustrative enthalpies (kJ/kg).\n\n    Default values approximate a textbook 8 MPa / 480 C -> 8 kPa steam cycle.\n    \"\"\"\n    h2 = h1 + (h2s - h1) / eta_p\n    h4 = h3 - eta_t * (h3 - h4s)\n    w_turb = h3 - h4\n    w_pump = h2 - h1\n    q_in = h3 - h2\n    if q_in <= 0:\n        raise ValueError(\"invalid cycle enthalpies\")\n    return (w_turb - w_pump) / q_in\n\n\ndef brayton_work_ratio(rp, gamma=1.4, t3_over_t1=5.0):\n    \"\"\"Back-work ratio = compressor work / turbine work (ideal).\"\"\"\n    a = (gamma - 1.0) / gamma\n    t2 = rp**a\n    t4 = t3_over_t1 / rp**a\n    return (t2 - 1.0) / (t3_over_t1 - t4)\n",
+      "tests_code": "import math, sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_brayton_ideal_textbook_efficiency():\n    \"\"\"Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency\"\"\"\n    eta = method.brayton_efficiency(10.0, gamma=1.4)\n    expected = 1.0 - 10.0 ** (-0.4 / 1.4)\n    assert abs(eta - expected) < 1e-9\n    assert 0.48 < eta < 0.49\n\n\ndef test_brayton_below_carnot_and_improves_with_ratio():\n    \"\"\"Efficiency increases with pressure ratio and stays below Carnot\"\"\"\n    e5 = method.brayton_efficiency(5.0)\n    e15 = method.brayton_efficiency(15.0)\n    assert e15 > e5\n    assert e15 < method.carnot_efficiency(1500.0, 300.0)\n\n\ndef test_brayton_irreversibilities_reduce_efficiency():\n    \"\"\"Compressor/turbine inefficiencies lower efficiency below the ideal cycle\"\"\"\n    ideal = method.brayton_efficiency(10.0)\n    real = method.brayton_efficiency(10.0, eta_c=0.85, eta_t=0.9)\n    assert real < ideal\n\n\ndef test_rankine_textbook_efficiency():\n    \"\"\"Illustrative steam Rankine case gives ~38% efficiency\"\"\"\n    eta = method.rankine_efficiency()\n    assert 0.36 < eta < 0.40\n\n\ndef test_rankine_decreases_with_turbine_inefficiency():\n    \"\"\"Turbine inefficiency reduces Rankine efficiency\"\"\"\n    assert method.rankine_efficiency(eta_t=0.8) < method.rankine_efficiency(eta_t=1.0)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    eta_b = method.brayton_efficiency(10.0, gamma=1.4)\n    eta_r = method.rankine_efficiency()\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"brayton_thermal_efficiency\": {\"mean\": eta_b, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"thermal efficiency\", \"efficiency\", \"brayton efficiency\"], \"evidence\": \"results/measurements.json\"},\n               \"rankine_thermal_efficiency\": {\"mean\": eta_r, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"rankine efficiency\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"brayton_matches_analytic\", \"passed\": abs(eta_b - (1 - 10**(-0.4/1.4))) < 1e-9}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-37350",
       "paper_id": "2612.37350",
       "title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
@@ -1018,21 +1279,21 @@
       ]
     },
     {
-      "slug": "2612-34974",
-      "paper_id": "2612.34974",
-      "title": "Measurement-Driven Configurable Load Power Profiles for AI Data Centers",
-      "template": "cycle_calculator",
+      "slug": "2612-38806",
+      "paper_id": "2612.38806",
+      "title": "Field calibration of a multibody simulation model of a forwarder operating in rough terrain",
+      "template": "engine_map_surrogate",
       "status": "not_attempted",
-      "difficulty": 4,
+      "difficulty": 3,
       "potential": 4,
-      "readme": "# Measurement-Driven Configurable Load Power Profiles for AI Data Centers\n\n- **Paper:** [2612.34974](https://arxiv.org/abs/2612.34974v1)\n- **Prototype template:** `cycle_calculator` — Brayton/Rankine Cycle Calculator\n- **Generated:** 2026-12-22T14:31:51.278961+00:00\n\n## What\n\nAir-standard Brayton and steam Rankine cycle calculators checked against textbook isentropic relations and efficiencies.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the effectiveness and flexibility of the proposed method for dynamic response testing of data center power supply systems.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Air-standard analysis with constant specific heat ratio for Brayton.\n- Ideal gas / ideal steam tables approximations as implemented.\n- Isentropic turbine and compressor with specified isentropic efficiencies.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational thermodynamic model — not for engine design or certification.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Measurement-Driven Configurable Load Power Profiles for AI Data Centers\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.34974\n- URL: https://arxiv.org/abs/2612.34974v1\n- Version/date: 2026-12-21\n- Report date: 2026-12-22T14:31:53.124412+00:00\n- Prototype commit: a4ea44e\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the ef (https://arxiv.org/abs/2612.34974v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_brayton_ideal_textbook_efficiency | Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_brayton_below_carnot_and_improves_with_ratio | Efficiency increases with pressure ratio and stays below Carnot | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_brayton_irreversibilities_reduce_efficiency | Compressor/turbine inefficiencies lower efficiency below the ideal cycle | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_rankine_textbook_efficiency | Illustrative steam Rankine case gives ~38% efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_rankine_decreases_with_turbine_inefficiency | Turbine inefficiency reduces Rankine efficiency | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.21 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974\n- code_commit=a4ea44e\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
+      "readme": "# Field calibration of a multibody simulation model of a forwarder operating in rough terrain\n\n- **Paper:** [2612.38806](https://arxiv.org/abs/2612.38806v1)\n- **Prototype template:** `engine_map_surrogate` — Engine Map Surrogate\n- **Generated:** 2026-12-24T14:16:54.511403+00:00\n\n## What\n\nRegularized regression surrogate for torque/fuel-consumption maps, tested on held-out synthetic map points.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> At a comparable simulation budget, it achieves a lower validation loss than fitting all parameters simultaneously.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic engine map generated from a smooth analytic function.\n- Polynomial ridge surrogate; no emissions chemistry.\n- Steady-state operating points only.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational surrogate model — not for engine calibration or certification.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Field calibration of a multibody simulation model of a forwarder operating in rough terrain\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.38806\n- URL: https://arxiv.org/abs/2612.38806v1\n- Version/date: 2026-12-23\n- Report date: 2026-12-24T14:16:56.729624+00:00\n- Prototype commit: 160df21\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C3 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C4 [OUT OF SCOPE] reported value (s): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C5 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C6 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (%) | [PAPER] 9 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value (%) | [PAPER] 12 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C3 | reported value | [PAPER] 51 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C4 | reported value (s) | [PAPER] 9 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C5 | reported value (%) | [PAPER] 1.6 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C6 | reported value (%) | [PAPER] 2.8 (https://arxiv.org/abs/2612.38806v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_zero_fuel_gives_zero_torque | Limiting case: zero fuel produces zero torque in truth and surrogate | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_surrogate_fits_heldout_data | Surrogate explains held-out engine map variance (R^2 > 0.99) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_torque_peaks_at_mid_speed | True map is monotone increasing then decreasing in speed at fixed fuel | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.631 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806\n- code_commit=160df21\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
       "report_json": {
-        "paper_id": "2612.34974",
+        "paper_id": "2612.38806",
         "report_version": "1.0",
-        "paper_title": "Measurement-Driven Configurable Load Power Profiles for AI Data Centers",
-        "paper_url": "https://arxiv.org/abs/2612.34974v1",
-        "paper_version": "2026-12-21",
+        "paper_title": "Field calibration of a multibody simulation model of a forwarder operating in rough terrain",
+        "paper_url": "https://arxiv.org/abs/2612.38806v1",
+        "paper_version": "2026-12-23",
         "overall_verdict": "NOT ATTEMPTED",
         "confidence": "Medium",
         "confidence_reasons": [
@@ -1042,13 +1303,103 @@
         "claims": [
           {
             "id": "C1",
-            "text": "In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the effectiveness and flexibility of the proposed method for dynamic response testing of data center power",
-            "metric": "qualitative result",
-            "paper_value": "In the application cases, the generated power profiles are used as the power demand input to the electrical model of the grid-interfaced uninterruptible power supply (UPS) system, demonstrating the ef",
-            "paper_source": "https://arxiv.org/abs/2612.34974v1",
-            "conditions": "abstract only",
+            "text": "On held-out on- and off-road runs, the relative mean absolute errors are 9% in driving speed and 12% in fuel consumption rate.",
+            "metric": "reported value (%)",
+            "paper_value": "9",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
             "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "On held-out on- and off-road runs, the relative mean absolute errors are 9% in driving speed and 12% in fuel consumption rate.",
+            "metric": "reported value (%)",
+            "paper_value": "12",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C3",
+            "text": "Across the 51 min 9 s validation set, the net relative errors in the corresponding totals are 1.6% and 2.8%, respectively.",
+            "metric": "reported value",
+            "paper_value": "51",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C4",
+            "text": "Across the 51 min 9 s validation set, the net relative errors in the corresponding totals are 1.6% and 2.8%, respectively.",
+            "metric": "reported value (s)",
+            "paper_value": "9",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C5",
+            "text": "Across the 51 min 9 s validation set, the net relative errors in the corresponding totals are 1.6% and 2.8%, respectively.",
+            "metric": "reported value (%)",
+            "paper_value": "1.6",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C6",
+            "text": "Across the 51 min 9 s validation set, the net relative errors in the corresponding totals are 1.6% and 2.8%, respectively.",
+            "metric": "reported value (%)",
+            "paper_value": "2.8",
+            "paper_source": "https://arxiv.org/abs/2612.38806v1",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
             "tolerance_rule": "",
             "measured_mean": null,
             "measured_std": null,
@@ -1077,15 +1428,15 @@
             4
           ],
           "dataset_versions": {},
-          "total_runtime_s": 1.21,
+          "total_runtime_s": 1.631,
           "cost_usd": 0.0,
           "lock_file_hash": "",
           "container_image": ""
         },
         "tests": [
           {
-            "name": "test_brayton_ideal_textbook_efficiency",
-            "what_it_checks": "Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency",
+            "name": "test_zero_fuel_gives_zero_torque",
+            "what_it_checks": "Limiting case: zero fuel produces zero torque in truth and surrogate",
             "status": "PASS",
             "command": "PYTHONPATH=src python -m pytest tests -q",
             "evidence_paths": [
@@ -1094,8 +1445,8 @@
             ]
           },
           {
-            "name": "test_brayton_below_carnot_and_improves_with_ratio",
-            "what_it_checks": "Efficiency increases with pressure ratio and stays below Carnot",
+            "name": "test_surrogate_fits_heldout_data",
+            "what_it_checks": "Surrogate explains held-out engine map variance (R^2 > 0.99)",
             "status": "PASS",
             "command": "PYTHONPATH=src python -m pytest tests -q",
             "evidence_paths": [
@@ -1104,28 +1455,8 @@
             ]
           },
           {
-            "name": "test_brayton_irreversibilities_reduce_efficiency",
-            "what_it_checks": "Compressor/turbine inefficiencies lower efficiency below the ideal cycle",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_rankine_textbook_efficiency",
-            "what_it_checks": "Illustrative steam Rankine case gives ~38% efficiency",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_rankine_decreases_with_turbine_inefficiency",
-            "what_it_checks": "Turbine inefficiency reduces Rankine efficiency",
+            "name": "test_torque_peaks_at_mid_speed",
+            "what_it_checks": "True map is monotone increasing then decreasing in speed at fixed fuel",
             "status": "PASS",
             "command": "PYTHONPATH=src python -m pytest tests -q",
             "evidence_paths": [
@@ -1151,7 +1482,7 @@
           "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
         ],
         "how_to_reproduce": [
-          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806",
           "PYTHONPATH=src python -m pytest tests -q",
           "PYTHONPATH=src python benchmark.py --out results/measurements.json"
         ],
@@ -1168,46 +1499,36 @@
           "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
         ],
         "provenance": [
-          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
-          "code_commit=a4ea44e",
+          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806",
+          "code_commit=160df21",
           "generated_by=research-forge reproduction auditor",
           "llm_provider=mock (no cost)"
         ],
         "excluded": false,
         "exclusion_reason": "",
-        "generated_at": "2026-12-22T14:31:53.124412Z",
-        "code_commit": "a4ea44e",
+        "generated_at": "2026-12-24T14:16:56.729624Z",
+        "code_commit": "160df21",
         "generator_version": "research-forge-reproduction/1.0"
       },
       "validation": {
-        "paper_id": "2612.34974",
-        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+        "paper_id": "2612.38806",
+        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806",
         "status": "not_attempted",
         "checks": [
           {
-            "name": "test_brayton_ideal_textbook_efficiency",
+            "name": "test_zero_fuel_gives_zero_torque",
             "passed": true,
-            "detail": "Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency"
+            "detail": "Limiting case: zero fuel produces zero torque in truth and surrogate"
           },
           {
-            "name": "test_brayton_below_carnot_and_improves_with_ratio",
+            "name": "test_surrogate_fits_heldout_data",
             "passed": true,
-            "detail": "Efficiency increases with pressure ratio and stays below Carnot"
+            "detail": "Surrogate explains held-out engine map variance (R^2 > 0.99)"
           },
           {
-            "name": "test_brayton_irreversibilities_reduce_efficiency",
+            "name": "test_torque_peaks_at_mid_speed",
             "passed": true,
-            "detail": "Compressor/turbine inefficiencies lower efficiency below the ideal cycle"
-          },
-          {
-            "name": "test_rankine_textbook_efficiency",
-            "passed": true,
-            "detail": "Illustrative steam Rankine case gives ~38% efficiency"
-          },
-          {
-            "name": "test_rankine_decreases_with_turbine_inefficiency",
-            "passed": true,
-            "detail": "Turbine inefficiency reduces Rankine efficiency"
+            "detail": "True map is monotone increasing then decreasing in speed at fixed fuel"
           },
           {
             "name": "determinism_check",
@@ -1252,13 +1573,18 @@
         ],
         "matched": [],
         "not_matched": [
-          "C1: NOT ATTEMPTED"
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED",
+          "C3: NOT ATTEMPTED",
+          "C4: NOT ATTEMPTED",
+          "C5: NOT ATTEMPTED",
+          "C6: NOT ATTEMPTED"
         ],
         "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
         "seed": 0,
-        "duration_seconds": 1.21,
-        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974/logs/validation.log",
-        "ran_at": "2026-12-22T14:31:53.128265Z"
+        "duration_seconds": 1.631,
+        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806/logs/validation.log",
+        "ran_at": "2026-12-24T14:16:56.733409Z"
       },
       "files": [
         "README.md",
@@ -1268,12 +1594,12 @@
         "src/method.py",
         "tests/test_method.py"
       ],
-      "implementation_code": "\"\"\"Brayton and Rankine thermodynamic cycle calculators.\nEducational models only — not for engine design, safety analysis or certification.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\n\ndef brayton_efficiency(rp, gamma=1.4, t3_over_t1=5.0, eta_c=1.0, eta_t=1.0):\n    \"\"\"Air-standard Brayton thermal efficiency with compressor/turbine efficiencies.\"\"\"\n    if rp <= 1:\n        raise ValueError(\"pressure ratio must exceed 1\")\n    a = (gamma - 1.0) / gamma\n    T1 = 300.0\n    T3 = T1 * t3_over_t1\n    T2 = T1 * rp**a\n    T4 = T3 * (1.0 - eta_t * (1.0 - 1.0 / rp**a))\n    wc = (T2 - T1) / eta_c\n    wt = T3 - T4\n    qin = T3 - T2\n    if qin <= 0:\n        raise ValueError(\"heat addition must be positive; raise T3/T1 or lower rp\")\n    return (wt - wc) / qin\n\n\ndef carnot_efficiency(t_hot, t_cold):\n    return 1.0 - t_cold / t_hot\n\n\ndef rankine_efficiency(h1=173.9, h2s=200.9, h3=3340.0, h4s=2110.0, eta_p=1.0, eta_t=1.0):\n    \"\"\"Ideal Rankine efficiency from four illustrative enthalpies (kJ/kg).\n\n    Default values approximate a textbook 8 MPa / 480 C -> 8 kPa steam cycle.\n    \"\"\"\n    h2 = h1 + (h2s - h1) / eta_p\n    h4 = h3 - eta_t * (h3 - h4s)\n    w_turb = h3 - h4\n    w_pump = h2 - h1\n    q_in = h3 - h2\n    if q_in <= 0:\n        raise ValueError(\"invalid cycle enthalpies\")\n    return (w_turb - w_pump) / q_in\n\n\ndef brayton_work_ratio(rp, gamma=1.4, t3_over_t1=5.0):\n    \"\"\"Back-work ratio = compressor work / turbine work (ideal).\"\"\"\n    a = (gamma - 1.0) / gamma\n    t2 = rp**a\n    t4 = t3_over_t1 / rp**a\n    return (t2 - 1.0) / (t3_over_t1 - t4)\n",
-      "tests_code": "import math, sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_brayton_ideal_textbook_efficiency():\n    \"\"\"Ideal Brayton at pressure ratio 10 and gamma 1.4 gives ~48.2% efficiency\"\"\"\n    eta = method.brayton_efficiency(10.0, gamma=1.4)\n    expected = 1.0 - 10.0 ** (-0.4 / 1.4)\n    assert abs(eta - expected) < 1e-9\n    assert 0.48 < eta < 0.49\n\n\ndef test_brayton_below_carnot_and_improves_with_ratio():\n    \"\"\"Efficiency increases with pressure ratio and stays below Carnot\"\"\"\n    e5 = method.brayton_efficiency(5.0)\n    e15 = method.brayton_efficiency(15.0)\n    assert e15 > e5\n    assert e15 < method.carnot_efficiency(1500.0, 300.0)\n\n\ndef test_brayton_irreversibilities_reduce_efficiency():\n    \"\"\"Compressor/turbine inefficiencies lower efficiency below the ideal cycle\"\"\"\n    ideal = method.brayton_efficiency(10.0)\n    real = method.brayton_efficiency(10.0, eta_c=0.85, eta_t=0.9)\n    assert real < ideal\n\n\ndef test_rankine_textbook_efficiency():\n    \"\"\"Illustrative steam Rankine case gives ~38% efficiency\"\"\"\n    eta = method.rankine_efficiency()\n    assert 0.36 < eta < 0.40\n\n\ndef test_rankine_decreases_with_turbine_inefficiency():\n    \"\"\"Turbine inefficiency reduces Rankine efficiency\"\"\"\n    assert method.rankine_efficiency(eta_t=0.8) < method.rankine_efficiency(eta_t=1.0)\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    eta_b = method.brayton_efficiency(10.0, gamma=1.4)\n    eta_r = method.rankine_efficiency()\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"brayton_thermal_efficiency\": {\"mean\": eta_b, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"thermal efficiency\", \"efficiency\", \"brayton efficiency\"], \"evidence\": \"results/measurements.json\"},\n               \"rankine_thermal_efficiency\": {\"mean\": eta_r, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"rankine efficiency\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"brayton_matches_analytic\", \"passed\": abs(eta_b - (1 - 10**(-0.4/1.4))) < 1e-9}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "implementation_code": "\"\"\"Polynomial ridge surrogate for a synthetic engine torque/fuel map.\nEducational surrogate model — not for engine calibration or certification.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef true_torque(speed, fuel):\n    \"\"\"Synthetic smooth engine map: torque grows with fuel, peaks mid-speed.\"\"\"\n    return fuel * (1.8 * speed - 1.2 * speed * speed) * 0.5\n\n\ndef features(speed, fuel):\n    speed = np.asarray(speed, dtype=float)\n    fuel = np.asarray(fuel, dtype=float)\n    return np.column_stack([fuel, fuel * speed, fuel * speed * speed])\n\n\ndef fit_ridge(speed, fuel, torque, lam=1e-8):\n    X = features(speed, fuel)\n    y = np.asarray(torque, dtype=float)\n    return np.linalg.solve(X.T @ X + lam * np.eye(X.shape[1]), X.T @ y)\n\n\ndef predict(coeffs, speed, fuel):\n    return features(speed, fuel) @ np.asarray(coeffs, dtype=float)\n\n\ndef make_data(n=80, seed=0):\n    rng = np.random.default_rng(seed)\n    speed = rng.uniform(0.1, 1.2, n)\n    fuel = rng.uniform(0.0, 1.0, n)\n    return speed, fuel, true_torque(speed, fuel)\n\n\ndef r_squared(y_true, y_pred):\n    y_true = np.asarray(y_true, dtype=float)\n    y_pred = np.asarray(y_pred, dtype=float)\n    ss_res = float(np.sum((y_true - y_pred) ** 2))\n    ss_tot = float(np.sum((y_true - np.mean(y_true)) ** 2))\n    return 1.0 - ss_res / max(ss_tot, 1e-12)\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_zero_fuel_gives_zero_torque():\n    \"\"\"Limiting case: zero fuel produces zero torque in truth and surrogate\"\"\"\n    s, f, t = method.make_data()\n    coeffs = method.fit_ridge(s, f, t)\n    pred = method.predict(coeffs, np.array([0.5, 0.9]), np.array([0.0, 0.0]))\n    assert np.allclose(pred, 0.0, atol=1e-9)\n    assert np.allclose(method.true_torque(np.array([0.5, 0.9]), np.array([0.0, 0.0])), 0.0)\n\n\ndef test_surrogate_fits_heldout_data():\n    \"\"\"Surrogate explains held-out engine map variance (R^2 > 0.99)\"\"\"\n    s, f, t = method.make_data(n=120, seed=0)\n    coeffs = method.fit_ridge(s[:80], f[:80], t[:80])\n    pred = method.predict(coeffs, s[80:], f[80:])\n    assert method.r_squared(t[80:], pred) > 0.99\n\n\ndef test_torque_peaks_at_mid_speed():\n    \"\"\"True map is monotone increasing then decreasing in speed at fixed fuel\"\"\"\n    speeds = np.linspace(0.05, 1.2, 40)\n    vals = method.true_torque(speeds, np.ones_like(speeds))\n    assert vals.max() > vals[0] and vals.max() > vals[-1]\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    s, f, t = method.make_data(n=120, seed=0)\n    coeffs = method.fit_ridge(s[:80], f[:80], t[:80])\n    pred = method.predict(coeffs, s[80:], f[80:])\n    r2 = method.r_squared(t[80:], pred)\n    rmse = float(np.sqrt(np.mean((pred - t[80:]) ** 2)))\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"heldout_r2\": {\"mean\": r2, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"r2\", \"r^2\", \"accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"heldout_rmse\": {\"mean\": rmse, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"rmse\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"heldout_r2_above_0.99\", \"passed\": r2 > 0.99}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
-        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-34974",
+        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-38806",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

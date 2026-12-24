@@ -4,40 +4,41 @@
 
 Weekly screened research for the Propulsion & Engines domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-propulsion-engines-site/api/v1/index.json`.
 
-Counts: 188 papers, 9 topics, 6 prototypes, 5 repositories, 1 issue(s).
+Counts: 248 papers, 9 topics, 7 prototypes, 10 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-propulsion-engines-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 What is the best density functional for adsorption? Assessment on CADS36. Active topics: engine-control-ml (24), ice-hybrid (18), turbomachinery (8), fuel-cells-hydrogen (7), thermodynamic-cycles (4).
+- [Weekly Letter — 2026-W52](/research-forge-propulsion-engines-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances. Active topics: engine-control-ml (25), ice-hybrid (19), fuel-cells-hydrogen (8), turbomachinery (6), thermodynamic-cycles (4).
 
 ## Topics
 
 - [Combustion & Chemical Kinetics](/research-forge-propulsion-engines-site/topics/combustion-chemical-kinetics/index.md): 14 papers. Reaction mechanisms, ignition, flames, emissions formation.
-- [Turbomachinery](/research-forge-propulsion-engines-site/topics/turbomachinery/index.md): 15 papers. Turbines, compressors, fans and blade aerodynamics.
-- [Rocket & Jet Propulsion](/research-forge-propulsion-engines-site/topics/rocket-jet-propulsion/index.md): 9 papers. Nozzles, thrust chambers, air-breathing and rocket engines.
-- [Electric Propulsion](/research-forge-propulsion-engines-site/topics/electric-propulsion/index.md): 8 papers. Ion and Hall thrusters, plasma propulsion, power processing.
-- [ICE & Hybrid Powertrains](/research-forge-propulsion-engines-site/topics/ice-hybrid/index.md): 44 papers. Internal combustion engines, hybrid and electrified powertrains.
-- [Thermodynamic Cycles](/research-forge-propulsion-engines-site/topics/thermodynamic-cycles/index.md): 11 papers. Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.
+- [Turbomachinery](/research-forge-propulsion-engines-site/topics/turbomachinery/index.md): 16 papers. Turbines, compressors, fans and blade aerodynamics.
+- [Rocket & Jet Propulsion](/research-forge-propulsion-engines-site/topics/rocket-jet-propulsion/index.md): 10 papers. Nozzles, thrust chambers, air-breathing and rocket engines.
+- [Electric Propulsion](/research-forge-propulsion-engines-site/topics/electric-propulsion/index.md): 9 papers. Ion and Hall thrusters, plasma propulsion, power processing.
+- [ICE & Hybrid Powertrains](/research-forge-propulsion-engines-site/topics/ice-hybrid/index.md): 51 papers. Internal combustion engines, hybrid and electrified powertrains.
+- [Thermodynamic Cycles](/research-forge-propulsion-engines-site/topics/thermodynamic-cycles/index.md): 13 papers. Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.
 - [Heat Transfer](/research-forge-propulsion-engines-site/topics/heat-transfer/index.md): 3 papers. Conduction, convection, radiation, cooling and thermal management.
-- [Fuel Cells & Hydrogen](/research-forge-propulsion-engines-site/topics/fuel-cells-hydrogen/index.md): 14 papers. Fuel cell systems, electrolysis, hydrogen storage and combustion.
-- [Engine Control & ML](/research-forge-propulsion-engines-site/topics/engine-control-ml/index.md): 54 papers. Engine control, estimation, diagnostics and learned surrogates.
+- [Fuel Cells & Hydrogen](/research-forge-propulsion-engines-site/topics/fuel-cells-hydrogen/index.md): 17 papers. Fuel cell systems, electrolysis, hydrogen storage and combustion.
+- [Engine Control & ML](/research-forge-propulsion-engines-site/topics/engine-control-ml/index.md): 63 papers. Engine control, estimation, diagnostics and learned surrogates.
 
 ## Top papers
 
-- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.433, 0 citations
+- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.430, 0 citations
 - [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113, 0 citations
-- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.429, 0 citations
+- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.425, 0 citations
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100, 0 citations
-- [What is the best density functional for adsorption? Assessment on CADS36](/research-forge-propulsion-engines-site/papers/2612-37047/index.md) — score 0.381, 0 citations
+- [Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances](/research-forge-propulsion-engines-site/papers/2612-38786/index.md) — score 0.396, 0 citations
 
 ## Prototypes
 
 - [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/prototypes/ntrs-19950042442/index.md): template `mechanism_reduction`, status not_attempted
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/prototypes/ntrs-19900016854/index.md): template `ignition_delay`, status not_attempted
 - [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/prototypes/2612-30432/index.md): template `engine_map_surrogate`, status not_attempted
+- [Measurement-Driven Configurable Load Power Profiles for AI Data Centers](/research-forge-propulsion-engines-site/prototypes/2612-34974/index.md): template `cycle_calculator`, status not_attempted
 - [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](/research-forge-propulsion-engines-site/prototypes/2612-37350/index.md): template `ignition_delay`, status not_attempted
 - [A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage](/research-forge-propulsion-engines-site/prototypes/2612-36325/index.md): template `engine_map_surrogate`, status not_attempted
-- [Measurement-Driven Configurable Load Power Profiles for AI Data Centers](/research-forge-propulsion-engines-site/prototypes/2612-34974/index.md): template `cycle_calculator`, status not_attempted
+- [Field calibration of a multibody simulation model of a forwarder operating in rough terrain](/research-forge-propulsion-engines-site/prototypes/2612-38806/index.md): template `engine_map_surrogate`, status not_attempted
 
 ## Pages
 
