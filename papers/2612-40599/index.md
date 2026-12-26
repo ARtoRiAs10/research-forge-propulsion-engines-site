@@ -1,0 +1,16 @@
+# Distributed Guidance for the Coordination of Fixed-Wing Drones on Elliptic Paths
+
+- Paper: [2612.40599](https://arxiv.org/abs/2612.40599v1)
+- Authors: Diego Vela Calcerrada, Jesus Bautista Villar, Jose Hinojosa Hidalgo, Hector Garcia de Marina
+- Published: 2026-12-24 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+This paper addresses the distributed coordination of fixed-wing drones flying at constant, and possibly heterogeneous, speeds along elliptic paths. Because such platforms cruise at a speed fixed by their aerodynamics in order to be energy efficient, the parametric velocity along the path---the quantity all agents must share for a formation to be invariant---cannot be regulated by acting on the speed itself. We regulate it instead by deforming the tracked path: an agent running ahead of its neighbors is commanded to a larger radius, or to a larger semi-axis, and therefore flies a longer lap, so that coordination is achieved through heading control alone. This is realized within the Inverse-Kinematics Guiding Vector Field framework, injecting the consensus law as a behavior that reshapes the reference. We propose three actuation mechanisms---direct regulation of the parametric velocity, radius modulation, and scaling of one or both semi-axes of an ellipse---together with two saturated consensus laws on the circle, formulated respectively on the Lie group and on its algebra, which trade computational cost against the size of the region of attraction on circular references and against freedom from undesired equilibria on elliptic ones. For heterogeneous speeds, the resulting steady-state formation error is characterized in closed form and shown to be either compensable by feedforward or exploitable, so that the vector of cruise speeds parametrizes a family of attainable formations. Outdoor flight experiments with a team of fixed-wing drones validate the approach.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

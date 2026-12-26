@@ -4,7 +4,7 @@
 - Authors: Cyril Guedj
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #44 · Score: 0.2986
+- Rank: #44 · Score: 0.2952
 - Topics: Engine Control & ML
 
 ## Abstract

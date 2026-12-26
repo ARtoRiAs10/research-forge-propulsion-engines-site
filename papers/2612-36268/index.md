@@ -4,7 +4,7 @@
 - Authors: Haiyu Meng, Jingming Wang, Huanhuan Yang, Zhengting Wu, Jianfeng Chen, Cheng-Wei Qiu, Yee Sin Ang
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3142
+- Rank: #33 · Score: 0.3069
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

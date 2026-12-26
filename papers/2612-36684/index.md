@@ -4,7 +4,7 @@
 - Authors: Huaizhou Jin, Yanqiu Zou, Gediminas Niaura, Patrycja Kielb, Vincenzo Amendola, Karol Kołątaj, Guillermo Pedro Acuna, Jerome Wenger, Nicolo Maccaferri, Roman Krahne, Remo Proietti Zaccaria, Shangzhong Jin, Martynas Talaikis, Denis Garoli
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #48 · Score: 0.2887
+- Rank: #48 · Score: 0.2850
 - Topics: Electric Propulsion
 
 ## Abstract

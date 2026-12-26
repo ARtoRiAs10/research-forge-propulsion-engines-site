@@ -215,6 +215,565 @@
       ]
     },
     {
+      "slug": "2612-40273",
+      "paper_id": "2612.40273",
+      "title": "Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients",
+      "template": "nozzle_flow",
+      "status": "failed",
+      "difficulty": 3,
+      "potential": 5,
+      "readme": "# Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients\n\n- **Paper:** [2612.40273](https://arxiv.org/abs/2612.40273v1)\n- **Prototype template:** `nozzle_flow` — Nozzle Flow Solver\n- **Generated:** 2026-12-26T13:36:48.233342+00:00\n\n## What\n\nQuasi-1D isentropic nozzle flow using area-velocity and mass-flow relations with choking detection.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\\mathit{Ma}_{\\mathrm{in}}=1.58$ and $5.86$.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Calorically perfect gas with constant gamma.\n- Isentropic, quasi-one-dimensional, steady flow.\n- No boundary-layer, chemistry or two-phase effects.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational nozzle model — not for engine design or certification.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients\n\n## 0. Summary\n\nOverall verdict: NOT REPRODUCED; confidence: Medium. 5 verification tests ran (not reproduced: 3). Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.40273\n- URL: https://arxiv.org/abs/2612.40273v1\n- Version/date: 2026-12-24\n- Report date: 2026-12-26T13:36:49.884882+00:00\n- Prototype commit: 0b4232e\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [IN SCOPE] reported value: matched to prototype measurement\n- C2 [IN SCOPE] reported value: matched to prototype measurement\n- C3 [IN SCOPE] reported value: matched to prototype measurement\n- C4 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 1.58 (https://arxiv.org/abs/2612.40273v1) | [MEASURED] 2.94018 ± 0 (1 runs) | deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty) | 86.09% | NOT REPRODUCED | results/measurements.json |\n| C2 | reported value | [PAPER] 5.86 (https://arxiv.org/abs/2612.40273v1) | [MEASURED] 2.94018 ± 0 (1 runs) | deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty) | -49.83% | NOT REPRODUCED | results/measurements.json |\n| C3 | reported value | [PAPER] 32.3 (https://arxiv.org/abs/2612.40273v1) | [MEASURED] 2.94018 ± 0 (1 runs) | deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty) | -90.9% | NOT REPRODUCED | results/measurements.json |\n| C4 | reported value | [PAPER] 13.1 (https://arxiv.org/abs/2612.40273v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_area_ratio_one_at_mach_one | Throat is sonic: A/A* = 1 at Mach 1 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_choked_pressure_ratio_textbook | Choked static-to-stagnation pressure ratio for gamma=1.4 is ~0.5283 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_mach_inverse_roundtrip_both_branches | Area-ratio inversion recovers subsonic and supersonic Mach numbers | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_temperature_ratio_at_mach_one | At Mach 1, T/T0 = 2/(gamma+1) = 0.8333 for gamma=1.4 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- C1 (NOT REPRODUCED): Outside pre-declared tolerance.. Candidate causes: (1) toy prototype does not implement the full-scale benchmark; (2) paper reports empirical metrics on data/compute not available here; (3) abstract-level extraction may omit details. None were tuned toward the target.\n- C2 (NOT REPRODUCED): Outside pre-declared tolerance.. Candidate causes: (1) toy prototype does not implement the full-scale benchmark; (2) paper reports empirical metrics on data/compute not available here; (3) abstract-level extraction may omit details. None were tuned toward the target.\n- C3 (NOT REPRODUCED): Outside pre-declared tolerance.. Candidate causes: (1) toy prototype does not implement the full-scale benchmark; (2) paper reports empirical metrics on data/compute not available here; (3) abstract-level extraction may omit details. None were tuned toward the target.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.03 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273\n- code_commit=0b4232e\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
+      "report_json": {
+        "paper_id": "2612.40273",
+        "report_version": "1.0",
+        "paper_title": "Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients",
+        "paper_url": "https://arxiv.org/abs/2612.40273v1",
+        "paper_version": "2026-12-24",
+        "overall_verdict": "NOT REPRODUCED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT REPRODUCED; confidence: Medium. 5 verification tests ran (not reproduced: 3). Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\\mathit{Ma}_{\\mathrm{in}}=1.58$ and $5.86$.",
+            "metric": "reported value",
+            "paper_value": "1.58",
+            "paper_source": "https://arxiv.org/abs/2612.40273v1",
+            "conditions": "dataset=MATH",
+            "in_scope": true,
+            "out_of_scope_reason": "",
+            "tolerance_rule": "deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty)",
+            "measured_mean": 2.9401791693125503,
+            "measured_std": 0.0,
+            "n_runs": 1,
+            "delta": 0.860873,
+            "verdict": "NOT REPRODUCED",
+            "evidence_paths": [
+              "results/measurements.json"
+            ],
+            "notes": "Outside pre-declared tolerance."
+          },
+          {
+            "id": "C2",
+            "text": "Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\\mathit{Ma}_{\\mathrm{in}}=1.58$ and $5.86$.",
+            "metric": "reported value",
+            "paper_value": "5.86",
+            "paper_source": "https://arxiv.org/abs/2612.40273v1",
+            "conditions": "dataset=MATH",
+            "in_scope": true,
+            "out_of_scope_reason": "",
+            "tolerance_rule": "deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty)",
+            "measured_mean": 2.9401791693125503,
+            "measured_std": 0.0,
+            "n_runs": 1,
+            "delta": -0.498263,
+            "verdict": "NOT REPRODUCED",
+            "evidence_paths": [
+              "results/measurements.json"
+            ],
+            "notes": "Outside pre-declared tolerance."
+          },
+          {
+            "id": "C3",
+            "text": "At comparable kinematic pressure-gradient strengths, the lower-Mach-number layer thickens downstream, whereas the higher-Mach-number layer contracts by $32.3\\%$, with the sonic line moving towards the",
+            "metric": "reported value",
+            "paper_value": "32.3",
+            "paper_source": "https://arxiv.org/abs/2612.40273v1",
+            "conditions": "dataset=MATH",
+            "in_scope": true,
+            "out_of_scope_reason": "",
+            "tolerance_rule": "deterministic/analytic: relative error <= 1e-6 (paper gives no uncertainty)",
+            "measured_mean": 2.9401791693125503,
+            "measured_std": 0.0,
+            "n_runs": 1,
+            "delta": -0.908973,
+            "verdict": "NOT REPRODUCED",
+            "evidence_paths": [
+              "results/measurements.json"
+            ],
+            "notes": "Outside pre-declared tolerance."
+          },
+          {
+            "id": "C4",
+            "text": "At the wall, the skin-friction coefficient rises by $13.1\\%$ as the wall-to-edge density ratio increases, while a compressible Renard--Deck decomposition shows that turbulent production, increasingly ",
+            "metric": "reported value",
+            "paper_value": "13.1",
+            "paper_source": "https://arxiv.org/abs/2612.40273v1",
+            "conditions": "dataset=MATH",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.03,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_area_ratio_one_at_mach_one",
+            "what_it_checks": "Throat is sonic: A/A* = 1 at Mach 1",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_choked_pressure_ratio_textbook",
+            "what_it_checks": "Choked static-to-stagnation pressure ratio for gamma=1.4 is ~0.5283",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_mach_inverse_roundtrip_both_branches",
+            "what_it_checks": "Area-ratio inversion recovers subsonic and supersonic Mach numbers",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_temperature_ratio_at_mach_one",
+            "what_it_checks": "At Mach 1, T/T0 = 2/(gamma+1) = 0.8333 for gamma=1.4",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273",
+          "code_commit=0b4232e",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-26T13:36:49.884882Z",
+        "code_commit": "0b4232e",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.40273",
+        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273",
+        "status": "failed",
+        "checks": [
+          {
+            "name": "test_area_ratio_one_at_mach_one",
+            "passed": true,
+            "detail": "Throat is sonic: A/A* = 1 at Mach 1"
+          },
+          {
+            "name": "test_choked_pressure_ratio_textbook",
+            "passed": true,
+            "detail": "Choked static-to-stagnation pressure ratio for gamma=1.4 is ~0.5283"
+          },
+          {
+            "name": "test_mach_inverse_roundtrip_both_branches",
+            "passed": true,
+            "detail": "Area-ratio inversion recovers subsonic and supersonic Mach numbers"
+          },
+          {
+            "name": "test_temperature_ratio_at_mach_one",
+            "passed": true,
+            "detail": "At Mach 1, T/T0 = 2/(gamma+1) = 0.8333 for gamma=1.4"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT REPRODUCED",
+          "C2: NOT REPRODUCED",
+          "C3: NOT REPRODUCED",
+          "C4: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT REPRODUCED; confidence: Medium. 5 verification tests ran (not reproduced: 3). Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.03,
+        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273/logs/validation.log",
+        "ran_at": "2026-12-26T13:36:49.889025Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Quasi-1D isentropic nozzle flow with area-velocity and choking relations.\nEducational model only — not for engine design or certification.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\n\ndef isentropic_t_t0(mach, gamma=1.4):\n    return 1.0 / (1.0 + 0.5 * (gamma - 1.0) * mach * mach)\n\n\ndef isentropic_p_p0(mach, gamma=1.4):\n    return isentropic_t_t0(mach, gamma) ** (gamma / (gamma - 1.0))\n\n\ndef area_ratio(mach, gamma=1.4):\n    \"\"\"A/A* from Mach number.\"\"\"\n    if mach <= 0:\n        raise ValueError(\"Mach must be positive\")\n    term = (2.0 / (gamma + 1.0)) * (1.0 + 0.5 * (gamma - 1.0) * mach * mach)\n    return (1.0 / mach) * term ** ((gamma + 1.0) / (2.0 * (gamma - 1.0)))\n\n\ndef mach_from_area_ratio(ar, gamma=1.4, supersonic=False):\n    \"\"\"Invert A/A* by bisection on the chosen branch.\"\"\"\n    if ar < 1.0:\n        raise ValueError(\"area ratio must be >= 1\")\n    lo, hi = (1.0, 50.0) if supersonic else (1e-4, 1.0)\n    for _ in range(200):\n        mid = 0.5 * (lo + hi)\n        val = area_ratio(mid, gamma)\n        if abs(val - ar) < 1e-12:\n            return mid\n        if supersonic:\n            if val < ar:\n                lo = mid\n            else:\n                hi = mid\n        else:\n            if val < ar:\n                hi = mid\n            else:\n                lo = mid\n    return 0.5 * (lo + hi)\n\n\ndef mass_flow_parameter(mach, gamma=1.4):\n    \"\"\"mdot*sqrt(R*T0)/(A*P0) (dimensionless).\"\"\"\n    return math.sqrt(gamma) * mach * (1.0 + 0.5 * (gamma - 1.0) * mach * mach) ** (\n        -(gamma + 1.0) / (2.0 * (gamma - 1.0))\n    )\n\n\ndef choked_pressure_ratio(gamma=1.4):\n    return (2.0 / (gamma + 1.0)) ** (gamma / (gamma - 1.0))\n",
+      "tests_code": "import math, sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_area_ratio_one_at_mach_one():\n    \"\"\"Throat is sonic: A/A* = 1 at Mach 1\"\"\"\n    assert abs(method.area_ratio(1.0) - 1.0) < 1e-12\n\n\ndef test_choked_pressure_ratio_textbook():\n    \"\"\"Choked static-to-stagnation pressure ratio for gamma=1.4 is ~0.5283\"\"\"\n    pr = method.choked_pressure_ratio(1.4)\n    assert abs(pr - 0.5282817877) < 1e-6\n\n\ndef test_mach_inverse_roundtrip_both_branches():\n    \"\"\"Area-ratio inversion recovers subsonic and supersonic Mach numbers\"\"\"\n    ar = 4.0\n    m_sub = method.mach_from_area_ratio(ar, supersonic=False)\n    m_sup = method.mach_from_area_ratio(ar, supersonic=True)\n    assert m_sub < 1.0 < m_sup\n    assert abs(method.area_ratio(m_sub) - ar) < 1e-8\n    assert abs(method.area_ratio(m_sup) - ar) < 1e-8\n\n\ndef test_temperature_ratio_at_mach_one():\n    \"\"\"At Mach 1, T/T0 = 2/(gamma+1) = 0.8333 for gamma=1.4\"\"\"\n    assert abs(method.isentropic_t_t0(1.0) - 2.0 / 2.4) < 1e-12\n    assert method.isentropic_p_p0(1.0) < 1.0\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    m_exit = method.mach_from_area_ratio(4.0, supersonic=True)\n    pr = method.choked_pressure_ratio()\n    mfp = method.mass_flow_parameter(1.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"exit_mach_area_ratio_4\": {\"mean\": m_exit, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"exit mach\", \"mach number\", \"mach\"], \"evidence\": \"results/measurements.json\"},\n               \"choked_pressure_ratio\": {\"mean\": pr, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"pressure ratio\"], \"evidence\": \"results/measurements.json\"},\n               \"mass_flow_parameter_choked\": {\"mean\": mfp, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"choked_pressure_ratio_matches_textbook\", \"passed\": abs(pr - 0.52828) < 1e-4}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40273",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-40084",
+      "paper_id": "2612.40084",
+      "title": "A massive MIMO-based CSI Dataset for Wireless UE Tracking",
+      "template": "engine_map_surrogate",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 5,
+      "readme": "# A massive MIMO-based CSI Dataset for Wireless UE Tracking\n\n- **Paper:** [2612.40084](https://arxiv.org/abs/2612.40084v1)\n- **Prototype template:** `engine_map_surrogate` — Engine Map Surrogate\n- **Generated:** 2026-12-26T13:36:49.896154+00:00\n\n## What\n\nRegularized regression surrogate for torque/fuel-consumption maps, tested on held-out synthetic map points.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Recent advances in machine learning have increased the demand for realistic and accurately labeled CSI datasets that enable the development and benchmarking of data-driven tracking algorithms.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic engine map generated from a smooth analytic function.\n- Polynomial ridge surrogate; no emissions chemistry.\n- Steady-state operating points only.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational surrogate model — not for engine calibration or certification.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: A massive MIMO-based CSI Dataset for Wireless UE Tracking\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.40084\n- URL: https://arxiv.org/abs/2612.40084v1\n- Version/date: 2026-12-23\n- Report date: 2026-12-26T13:36:50.783205+00:00\n- Prototype commit: 0b4232e\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 64 (https://arxiv.org/abs/2612.40084v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 45 (https://arxiv.org/abs/2612.40084v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_zero_fuel_gives_zero_torque | Limiting case: zero fuel produces zero torque in truth and surrogate | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_surrogate_fits_heldout_data | Surrogate explains held-out engine map variance (R^2 > 0.99) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_torque_peaks_at_mid_speed | True map is monotone increasing then decreasing in speed at fixed fuel | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.875 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084\n- code_commit=0b4232e\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
+      "report_json": {
+        "paper_id": "2612.40084",
+        "report_version": "1.0",
+        "paper_title": "A massive MIMO-based CSI Dataset for Wireless UE Tracking",
+        "paper_url": "https://arxiv.org/abs/2612.40084v1",
+        "paper_version": "2026-12-23",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "This paper presents a new massive MIMO CSI dataset for User Equipment (UE) tracking collected using the 64-antenna KU Leuven massive MIMO testbed and a motion-capture system providing accurate ground-",
+            "metric": "reported value",
+            "paper_value": "64",
+            "paper_source": "https://arxiv.org/abs/2612.40084v1",
+            "conditions": "dataset=CSI, The",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "In total, the dataset contains over 45 minutes of synchronized CSI and position measurements.",
+            "metric": "reported value",
+            "paper_value": "45",
+            "paper_source": "https://arxiv.org/abs/2612.40084v1",
+            "conditions": "dataset=CSI, The",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.875,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_zero_fuel_gives_zero_torque",
+            "what_it_checks": "Limiting case: zero fuel produces zero torque in truth and surrogate",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_surrogate_fits_heldout_data",
+            "what_it_checks": "Surrogate explains held-out engine map variance (R^2 > 0.99)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_torque_peaks_at_mid_speed",
+            "what_it_checks": "True map is monotone increasing then decreasing in speed at fixed fuel",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084",
+          "code_commit=0b4232e",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-26T13:36:50.783205Z",
+        "code_commit": "0b4232e",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.40084",
+        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_zero_fuel_gives_zero_torque",
+            "passed": true,
+            "detail": "Limiting case: zero fuel produces zero torque in truth and surrogate"
+          },
+          {
+            "name": "test_surrogate_fits_heldout_data",
+            "passed": true,
+            "detail": "Surrogate explains held-out engine map variance (R^2 > 0.99)"
+          },
+          {
+            "name": "test_torque_peaks_at_mid_speed",
+            "passed": true,
+            "detail": "True map is monotone increasing then decreasing in speed at fixed fuel"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.875,
+        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084/logs/validation.log",
+        "ran_at": "2026-12-26T13:36:50.786467Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Polynomial ridge surrogate for a synthetic engine torque/fuel map.\nEducational surrogate model — not for engine calibration or certification.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef true_torque(speed, fuel):\n    \"\"\"Synthetic smooth engine map: torque grows with fuel, peaks mid-speed.\"\"\"\n    return fuel * (1.8 * speed - 1.2 * speed * speed) * 0.5\n\n\ndef features(speed, fuel):\n    speed = np.asarray(speed, dtype=float)\n    fuel = np.asarray(fuel, dtype=float)\n    return np.column_stack([fuel, fuel * speed, fuel * speed * speed])\n\n\ndef fit_ridge(speed, fuel, torque, lam=1e-8):\n    X = features(speed, fuel)\n    y = np.asarray(torque, dtype=float)\n    return np.linalg.solve(X.T @ X + lam * np.eye(X.shape[1]), X.T @ y)\n\n\ndef predict(coeffs, speed, fuel):\n    return features(speed, fuel) @ np.asarray(coeffs, dtype=float)\n\n\ndef make_data(n=80, seed=0):\n    rng = np.random.default_rng(seed)\n    speed = rng.uniform(0.1, 1.2, n)\n    fuel = rng.uniform(0.0, 1.0, n)\n    return speed, fuel, true_torque(speed, fuel)\n\n\ndef r_squared(y_true, y_pred):\n    y_true = np.asarray(y_true, dtype=float)\n    y_pred = np.asarray(y_pred, dtype=float)\n    ss_res = float(np.sum((y_true - y_pred) ** 2))\n    ss_tot = float(np.sum((y_true - np.mean(y_true)) ** 2))\n    return 1.0 - ss_res / max(ss_tot, 1e-12)\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_zero_fuel_gives_zero_torque():\n    \"\"\"Limiting case: zero fuel produces zero torque in truth and surrogate\"\"\"\n    s, f, t = method.make_data()\n    coeffs = method.fit_ridge(s, f, t)\n    pred = method.predict(coeffs, np.array([0.5, 0.9]), np.array([0.0, 0.0]))\n    assert np.allclose(pred, 0.0, atol=1e-9)\n    assert np.allclose(method.true_torque(np.array([0.5, 0.9]), np.array([0.0, 0.0])), 0.0)\n\n\ndef test_surrogate_fits_heldout_data():\n    \"\"\"Surrogate explains held-out engine map variance (R^2 > 0.99)\"\"\"\n    s, f, t = method.make_data(n=120, seed=0)\n    coeffs = method.fit_ridge(s[:80], f[:80], t[:80])\n    pred = method.predict(coeffs, s[80:], f[80:])\n    assert method.r_squared(t[80:], pred) > 0.99\n\n\ndef test_torque_peaks_at_mid_speed():\n    \"\"\"True map is monotone increasing then decreasing in speed at fixed fuel\"\"\"\n    speeds = np.linspace(0.05, 1.2, 40)\n    vals = method.true_torque(speeds, np.ones_like(speeds))\n    assert vals.max() > vals[0] and vals.max() > vals[-1]\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    s, f, t = method.make_data(n=120, seed=0)\n    coeffs = method.fit_ridge(s[:80], f[:80], t[:80])\n    pred = method.predict(coeffs, s[80:], f[80:])\n    r2 = method.r_squared(t[80:], pred)\n    rmse = float(np.sqrt(np.mean((pred - t[80:]) ** 2)))\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"heldout_r2\": {\"mean\": r2, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"r2\", \"r^2\", \"accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"heldout_rmse\": {\"mean\": rmse, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"rmse\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"heldout_r2_above_0.99\", \"passed\": r2 > 0.99}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-40084",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-30432",
       "paper_id": "2612.30432",
       "title": "Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration",
@@ -707,252 +1266,6 @@
       ]
     },
     {
-      "slug": "2612-37350",
-      "paper_id": "2612.37350",
-      "title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
-      "template": "ignition_delay",
-      "status": "not_attempted",
-      "difficulty": 4,
-      "potential": 3,
-      "readme": "# Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise\n\n- **Paper:** [2612.37350](https://arxiv.org/abs/2612.37350v1)\n- **Prototype template:** `ignition_delay` — Combustion Ignition-Delay Predictor\n- **Generated:** 2026-12-23T14:13:58.353940+00:00\n\n## What\n\nArrhenius ignition-delay predictor validated against limiting cases (monotonic in temperature, pressure scaling).\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> We show that the left-hand side of the APE-4 formulation biases this analysis.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Global single-step Arrhenius correlation with illustrative constants.\n- Homogeneous constant-volume reactor.\n- No low-temperature chemistry or heat-loss effects.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational ignition-delay correlation — not for safety analysis or energetic-material design.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
-      "report_md": "# Reproduction Report: Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37350\n- URL: https://arxiv.org/abs/2612.37350v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:13:59.446416+00:00\n- Prototype commit: 3228ef2\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] We show that the left-hand side of the APE-4 formulation biases this analysis. (https://arxiv.org/abs/2612.37350v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_delay_decreases_with_temperature | Ignition delay decreases monotonically as temperature rises | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_pressure_scaling_exponent | Doubling pressure at n=1 halves the ignition delay | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_positive_finite_and_arrhenius_slope | Delay is positive/finite and recovers the prescribed activation energy | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_invalid_inputs_raise | Non-positive temperature/pressure are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.665 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350\n- code_commit=3228ef2\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
-      "report_json": {
-        "paper_id": "2612.37350",
-        "report_version": "1.0",
-        "paper_title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
-        "paper_url": "https://arxiv.org/abs/2612.37350v1",
-        "paper_version": "2026-12-22",
-        "overall_verdict": "NOT ATTEMPTED",
-        "confidence": "Medium",
-        "confidence_reasons": [
-          "One or more paper claims are out of scope for the toy/property-level prototype."
-        ],
-        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "claims": [
-          {
-            "id": "C1",
-            "text": "We show that the left-hand side of the APE-4 formulation biases this analysis.",
-            "metric": "qualitative result",
-            "paper_value": "We show that the left-hand side of the APE-4 formulation biases this analysis.",
-            "paper_source": "https://arxiv.org/abs/2612.37350v1",
-            "conditions": "abstract only",
-            "in_scope": false,
-            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
-            "tolerance_rule": "",
-            "measured_mean": null,
-            "measured_std": null,
-            "n_runs": 0,
-            "delta": null,
-            "verdict": "NOT ATTEMPTED",
-            "evidence_paths": [],
-            "notes": ""
-          }
-        ],
-        "deviations": [],
-        "environment": {
-          "os": "Linux 7.0.0-1024-azure",
-          "python": "3.12.16",
-          "packages": {
-            "numpy": "2.5.5",
-            "pytest": "9.2.0",
-            "pydantic": "2.14.4"
-          },
-          "hardware": "x86_64; CPUs=4",
-          "seeds": [
-            0,
-            1,
-            2,
-            3,
-            4
-          ],
-          "dataset_versions": {},
-          "total_runtime_s": 0.665,
-          "cost_usd": 0.0,
-          "lock_file_hash": "",
-          "container_image": ""
-        },
-        "tests": [
-          {
-            "name": "test_delay_decreases_with_temperature",
-            "what_it_checks": "Ignition delay decreases monotonically as temperature rises",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_pressure_scaling_exponent",
-            "what_it_checks": "Doubling pressure at n=1 halves the ignition delay",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_positive_finite_and_arrhenius_slope",
-            "what_it_checks": "Delay is positive/finite and recovers the prescribed activation energy",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "test_invalid_inputs_raise",
-            "what_it_checks": "Non-positive temperature/pressure are rejected",
-            "status": "PASS",
-            "command": "PYTHONPATH=src python -m pytest tests -q",
-            "evidence_paths": [
-              "logs/junit.xml",
-              "logs/validation.log"
-            ]
-          },
-          {
-            "name": "determinism_check",
-            "what_it_checks": "Same seed and inputs produce identical measurements",
-            "status": "PASS",
-            "command": "python benchmark.py --out results/measurements.repeat.json",
-            "evidence_paths": [
-              "logs/validation.log",
-              "results/measurements.json"
-            ]
-          }
-        ],
-        "missing_inputs": [
-          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
-          "Official reference code was not executed.",
-          "NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
-          "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
-        ],
-        "how_to_reproduce": [
-          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
-          "PYTHONPATH=src python -m pytest tests -q",
-          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-        ],
-        "reproduction_commands_verified": true,
-        "limitations": [
-          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
-          "The paper's full datasets, compute budget and proprietary details were not available.",
-          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
-          "Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
-          "Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
-        ],
-        "application_notes": [
-          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
-          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
-        ],
-        "provenance": [
-          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
-          "code_commit=3228ef2",
-          "generated_by=research-forge reproduction auditor",
-          "llm_provider=mock (no cost)"
-        ],
-        "excluded": false,
-        "exclusion_reason": "",
-        "generated_at": "2026-12-23T14:13:59.446416Z",
-        "code_commit": "3228ef2",
-        "generator_version": "research-forge-reproduction/1.0"
-      },
-      "validation": {
-        "paper_id": "2612.37350",
-        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
-        "status": "not_attempted",
-        "checks": [
-          {
-            "name": "test_delay_decreases_with_temperature",
-            "passed": true,
-            "detail": "Ignition delay decreases monotonically as temperature rises"
-          },
-          {
-            "name": "test_pressure_scaling_exponent",
-            "passed": true,
-            "detail": "Doubling pressure at n=1 halves the ignition delay"
-          },
-          {
-            "name": "test_positive_finite_and_arrhenius_slope",
-            "passed": true,
-            "detail": "Delay is positive/finite and recovers the prescribed activation energy"
-          },
-          {
-            "name": "test_invalid_inputs_raise",
-            "passed": true,
-            "detail": "Non-positive temperature/pressure are rejected"
-          },
-          {
-            "name": "determinism_check",
-            "passed": true,
-            "detail": "Same seed and inputs produce identical measurements"
-          },
-          {
-            "name": "audit:evidence_paths_exist",
-            "passed": true,
-            "detail": "all evidence paths exist"
-          },
-          {
-            "name": "audit:verdict_consistency",
-            "passed": true,
-            "detail": "verdicts consistent with tolerance rules"
-          },
-          {
-            "name": "audit:no_promotional_language",
-            "passed": true,
-            "detail": "none found"
-          },
-          {
-            "name": "audit:markdown_from_json",
-            "passed": true,
-            "detail": "required sections present and claim values match JSON"
-          },
-          {
-            "name": "audit:reproduce_commands_status_stated",
-            "passed": true,
-            "detail": "stated"
-          },
-          {
-            "name": "audit:no_self_report_of_tuning",
-            "passed": true,
-            "detail": "tuning (if any) is logged and downgraded"
-          },
-          {
-            "name": "audit:sidecar_schema",
-            "passed": true,
-            "detail": "sidecar JSON validates against schema"
-          }
-        ],
-        "matched": [],
-        "not_matched": [
-          "C1: NOT ATTEMPTED"
-        ],
-        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
-        "seed": 0,
-        "duration_seconds": 0.665,
-        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350/logs/validation.log",
-        "ran_at": "2026-12-23T14:13:59.449034Z"
-      },
-      "files": [
-        "README.md",
-        "benchmark.py",
-        "demo.ipynb",
-        "requirements.txt",
-        "src/method.py",
-        "tests/test_method.py"
-      ],
-      "implementation_code": "\"\"\"Global single-step Arrhenius ignition-delay correlation.\nEducational correlation — not for safety analysis or energetic-material design.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\nR_GAS = 8.314\n\n\ndef ignition_delay(T, p_bar=10.0, A=1e-5, Ea=120000.0, n=1.0):\n    \"\"\"Return ignition delay in seconds: tau = A * p^-n * exp(Ea/(R*T)).\"\"\"\n    if T <= 0 or p_bar <= 0:\n        raise ValueError(\"temperature and pressure must be positive\")\n    return A * (p_bar ** -n) * math.exp(Ea / (R_GAS * T))\n\n\ndef ignition_delay_ms(T, p_bar=10.0, **kwargs):\n    return 1000.0 * ignition_delay(T, p_bar, **kwargs)\n\n\ndef apparent_activation_temperature(T1, T2, tau1, tau2):\n    \"\"\"Arrhenius slope: Ea/R = ln(tau1/tau2) / (1/T1 - 1/T2).\"\"\"\n    return math.log(tau1 / tau2) / (1.0 / T1 - 1.0 / T2)\n",
-      "tests_code": "import math, sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_delay_decreases_with_temperature():\n    \"\"\"Ignition delay decreases monotonically as temperature rises\"\"\"\n    values = [method.ignition_delay(T) for T in (900.0, 1100.0, 1300.0, 1600.0)]\n    assert all(a > b for a, b in zip(values, values[1:]))\n\n\ndef test_pressure_scaling_exponent():\n    \"\"\"Doubling pressure at n=1 halves the ignition delay\"\"\"\n    ratio = method.ignition_delay(1200.0, p_bar=20.0) / method.ignition_delay(1200.0, p_bar=10.0)\n    assert abs(ratio - 0.5) < 1e-12\n\n\ndef test_positive_finite_and_arrhenius_slope():\n    \"\"\"Delay is positive/finite and recovers the prescribed activation energy\"\"\"\n    t1, t2 = 1000.0, 1300.0\n    tau1, tau2 = method.ignition_delay(t1), method.ignition_delay(t2)\n    assert tau1 > 0 and math.isfinite(tau1)\n    slope = method.apparent_activation_temperature(t1, t2, tau1, tau2)\n    assert abs(slope - 120000.0 / method.R_GAS) < 1e-6\n\n\ndef test_invalid_inputs_raise():\n    \"\"\"Non-positive temperature/pressure are rejected\"\"\"\n    for args in ((0.0, 10.0), (1000.0, 0.0)):\n        try:\n            method.ignition_delay(*args)\n            assert False, \"expected ValueError\"\n        except ValueError:\n            pass\n",
-      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    tau = method.ignition_delay_ms(1200.0, p_bar=10.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"ignition_delay_ms_1200K_10bar\": {\"mean\": tau, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"ignition delay\", \"ignition delay time\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"delay_positive_finite\", \"passed\": tau > 0}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
-      "requirements": "numpy>=2.0\npytest>=8.0\n",
-      "run_commands": [
-        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
-        "PYTHONPATH=src python -m pytest tests -q",
-        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
-      ]
-    },
-    {
       "slug": "2612-36325",
       "paper_id": "2612.36325",
       "title": "A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage",
@@ -1274,6 +1587,252 @@
       "requirements": "numpy>=2.0\npytest>=8.0\n",
       "run_commands": [
         "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-36325",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2612-37350",
+      "paper_id": "2612.37350",
+      "title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
+      "template": "ignition_delay",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 3,
+      "readme": "# Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise\n\n- **Paper:** [2612.37350](https://arxiv.org/abs/2612.37350v1)\n- **Prototype template:** `ignition_delay` — Combustion Ignition-Delay Predictor\n- **Generated:** 2026-12-23T14:13:58.353940+00:00\n\n## What\n\nArrhenius ignition-delay predictor validated against limiting cases (monotonic in temperature, pressure scaling).\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> We show that the left-hand side of the APE-4 formulation biases this analysis.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Global single-step Arrhenius correlation with illustrative constants.\n- Homogeneous constant-volume reactor.\n- No low-temperature chemistry or heat-loss effects.\n\n\n## Tool stack (domain)\n\nCantera, CoolProp, OpenFOAM, SciPy, PyTorch, pyomo\n\n## Notices\n\n- No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n- Educational ignition-delay correlation — not for safety analysis or energetic-material design.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.37350\n- URL: https://arxiv.org/abs/2612.37350v1\n- Version/date: 2026-12-22\n- Report date: 2026-12-23T14:13:59.446416+00:00\n- Prototype commit: 3228ef2\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] We show that the left-hand side of the APE-4 formulation biases this analysis. (https://arxiv.org/abs/2612.37350v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_delay_decreases_with_temperature | Ignition delay decreases monotonically as temperature rises | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_pressure_scaling_exponent | Doubling pressure at n=1 halves the ignition delay | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_positive_finite_and_arrhenius_slope | Delay is positive/finite and recovers the prescribed activation energy | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_invalid_inputs_raise | Non-positive temperature/pressure are rejected | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.665 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350\n- code_commit=3228ef2\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.\n- Missing input: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification.\n",
+      "report_json": {
+        "paper_id": "2612.37350",
+        "report_version": "1.0",
+        "paper_title": "Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise",
+        "paper_url": "https://arxiv.org/abs/2612.37350v1",
+        "paper_version": "2026-12-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "We show that the left-hand side of the APE-4 formulation biases this analysis.",
+            "metric": "qualitative result",
+            "paper_value": "We show that the left-hand side of the APE-4 formulation biases this analysis.",
+            "paper_source": "https://arxiv.org/abs/2612.37350v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.665,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_delay_decreases_with_temperature",
+            "what_it_checks": "Ignition delay decreases monotonically as temperature rises",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_pressure_scaling_exponent",
+            "what_it_checks": "Doubling pressure at n=1 halves the ignition delay",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_positive_finite_and_arrhenius_slope",
+            "what_it_checks": "Delay is positive/finite and recovers the prescribed activation energy",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_invalid_inputs_raise",
+            "what_it_checks": "Non-positive temperature/pressure are rejected",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: No instructions for weapons or energetic-material synthesis. Prototypes are educational models only.",
+          "Domain notice: NOTICE: Educational thermodynamic/kinetic models — not for engine design, safety analysis, or certification."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
+          "code_commit=3228ef2",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-23T14:13:59.446416Z",
+        "code_commit": "3228ef2",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.37350",
+        "prototype_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_delay_decreases_with_temperature",
+            "passed": true,
+            "detail": "Ignition delay decreases monotonically as temperature rises"
+          },
+          {
+            "name": "test_pressure_scaling_exponent",
+            "passed": true,
+            "detail": "Doubling pressure at n=1 halves the ignition delay"
+          },
+          {
+            "name": "test_positive_finite_and_arrhenius_slope",
+            "passed": true,
+            "detail": "Delay is positive/finite and recovers the prescribed activation energy"
+          },
+          {
+            "name": "test_invalid_inputs_raise",
+            "passed": true,
+            "detail": "Non-positive temperature/pressure are rejected"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.665,
+        "log_path": "/home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350/logs/validation.log",
+        "ran_at": "2026-12-23T14:13:59.449034Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Global single-step Arrhenius ignition-delay correlation.\nEducational correlation — not for safety analysis or energetic-material design.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\nR_GAS = 8.314\n\n\ndef ignition_delay(T, p_bar=10.0, A=1e-5, Ea=120000.0, n=1.0):\n    \"\"\"Return ignition delay in seconds: tau = A * p^-n * exp(Ea/(R*T)).\"\"\"\n    if T <= 0 or p_bar <= 0:\n        raise ValueError(\"temperature and pressure must be positive\")\n    return A * (p_bar ** -n) * math.exp(Ea / (R_GAS * T))\n\n\ndef ignition_delay_ms(T, p_bar=10.0, **kwargs):\n    return 1000.0 * ignition_delay(T, p_bar, **kwargs)\n\n\ndef apparent_activation_temperature(T1, T2, tau1, tau2):\n    \"\"\"Arrhenius slope: Ea/R = ln(tau1/tau2) / (1/T1 - 1/T2).\"\"\"\n    return math.log(tau1 / tau2) / (1.0 / T1 - 1.0 / T2)\n",
+      "tests_code": "import math, sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_delay_decreases_with_temperature():\n    \"\"\"Ignition delay decreases monotonically as temperature rises\"\"\"\n    values = [method.ignition_delay(T) for T in (900.0, 1100.0, 1300.0, 1600.0)]\n    assert all(a > b for a, b in zip(values, values[1:]))\n\n\ndef test_pressure_scaling_exponent():\n    \"\"\"Doubling pressure at n=1 halves the ignition delay\"\"\"\n    ratio = method.ignition_delay(1200.0, p_bar=20.0) / method.ignition_delay(1200.0, p_bar=10.0)\n    assert abs(ratio - 0.5) < 1e-12\n\n\ndef test_positive_finite_and_arrhenius_slope():\n    \"\"\"Delay is positive/finite and recovers the prescribed activation energy\"\"\"\n    t1, t2 = 1000.0, 1300.0\n    tau1, tau2 = method.ignition_delay(t1), method.ignition_delay(t2)\n    assert tau1 > 0 and math.isfinite(tau1)\n    slope = method.apparent_activation_temperature(t1, t2, tau1, tau2)\n    assert abs(slope - 120000.0 / method.R_GAS) < 1e-6\n\n\ndef test_invalid_inputs_raise():\n    \"\"\"Non-positive temperature/pressure are rejected\"\"\"\n    for args in ((0.0, 10.0), (1000.0, 0.0)):\n        try:\n            method.ignition_delay(*args)\n            assert False, \"expected ValueError\"\n        except ValueError:\n            pass\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    tau = method.ignition_delay_ms(1200.0, p_bar=10.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"ignition_delay_ms_1200K_10bar\": {\"mean\": tau, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"ignition delay\", \"ignition delay time\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"delay_positive_finite\", \"passed\": tau > 0}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-propulsion-engines-site/research-forge-propulsion-engines-site/source/prototypes/2612-37350",
         "PYTHONPATH=src python -m pytest tests -q",
         "PYTHONPATH=src python benchmark.py --out results/measurements.json"
       ]

@@ -4,7 +4,7 @@
 - Authors: Shumeng Yan, Jia Wang, Simone L. Longato, Haitao Wang, Xiujian Sun, Xin Chen, Xigen Li, Peirong Yu, Yingying Lin, Kevin J. Chen, Matteo Meneghini, Qian Sun, Hiroshi Amano
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3118
+- Rank: #36 · Score: 0.3045
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

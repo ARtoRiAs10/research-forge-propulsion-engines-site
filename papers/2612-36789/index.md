@@ -4,7 +4,7 @@
 - Authors: Yuntian Zhou, Pengxiao Lin, Zhiwei Wang, Zhi-Qin John Xu, Tianhan Zhang, Zheng Chen
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #46 · Score: 0.2922
+- Rank: #46 · Score: 0.2885
 - Topics: Combustion & Chemical Kinetics, Engine Control & ML, Fuel Cells & Hydrogen
 
 ## Abstract

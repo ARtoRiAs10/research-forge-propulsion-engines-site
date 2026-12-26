@@ -4,7 +4,7 @@
 - Authors: Borja Pedro-Beltran, Zin Shahin, Sohel Herff, Matthias Meinke, Dominik Krug, Wolfgang Schröder
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.3003
+- Rank: #48 · Score: 0.2929
 - Topics: Combustion & Chemical Kinetics, Fuel Cells & Hydrogen
 
 ## Abstract

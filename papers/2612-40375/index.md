@@ -1,0 +1,16 @@
+# Physics and applications of single-shot emission zone reconstruction in organic light-emitting diodes
+
+- Paper: [2612.40375](https://arxiv.org/abs/2612.40375v1)
+- Authors: Jinwon Jun, Kwangmo Yang, Ingyu Woo, Jaesang Lee
+- Published: 2026-12-24 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+In organic light-emitting diodes (OLEDs), the emission zone (EZ)--the spatial distribution of radiatively recombining excitons--governs efficiency, emission spectrum, and operational stability, yet identifying it within the multilayer cavity structure remains challenging. The sensing-layer method is invasive, laborious, and demanding for top-emitting and tandem OLEDs--important display architectures. Spectral decomposition avoids sensing layers, but multi-angle implementations require complex measurements, and single-spectrum implementations, demonstrated for specific stacks, leave general validity conditions undefined. Here, we identify when such reconstruction remains valid and build on it to present Single-Shot Spectral Decomposition (S3D). S3D tunes only the thickness of a charge transport layer (CTL), keeping its material unchanged, to let cavity interference encode exciton position in the emission spectrum. This is enabled by the injection-limited EZ invariance principle: when interfacial injection barriers are > 0.2 eV, the EZ remains nearly unchanged even when the CTL is thickened beyond 200 nm. Tikhonov-regularized inversion then recovers the EZ from the single spectrum without assuming a predefined shape. We cross-validate S3D against the sensing-layer method in blue thermally activated delayed fluorescent OLEDs and demonstrate it in top-emitting, tandem, red phosphorescent, and narrowband OLEDs. S3D offers a non-invasive platform for mapping excited states in microcavity electroluminescent devices.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

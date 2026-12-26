@@ -4,7 +4,7 @@
 - Authors: Arvid Fälldin, Sofi Nordström, Andreas Grönlund, Mikael Lundbäck, Håkan Grahn, Morgan Rossander, Erik Wallin, Viktor Wiberg, Tommy Löfstedt, Martin Servin
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #49 · Score: 0.2883
+- Rank: #49 · Score: 0.2845
 - Topics: Engine Control & ML
 
 ## Abstract

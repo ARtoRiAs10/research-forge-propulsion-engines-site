@@ -4,13 +4,15 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "paper_ids": [
         "2612.34338",
         "2612.34778",
         "2612.38786",
         "2612.39707",
+        "2612.40079",
         "2612.37047",
+        "2612.40395",
         "2612.38566",
         "2612.34825",
         "2612.38734",
@@ -18,15 +20,21 @@
         "2612.39749",
         "2612.30509",
         "2612.39644",
+        "2612.41369",
         "2612.39368",
+        "2612.40455",
+        "2612.40273",
         "2612.37703",
+        "2612.40084",
         "2612.38832",
         "2612.39044",
+        "2612.40459",
+        "2612.39873",
         "2612.38744",
         "2612.39362",
         "2612.37147",
-        "2612.38855",
         "2612.30432",
+        "2612.38855",
         "2612.38909",
         "2612.38385",
         "2612.35970",
@@ -42,27 +50,19 @@
         "2612.39663",
         "2612.34904",
         "2612.30704",
+        "2612.40096",
         "2612.34567",
-        "2612.37350",
         "2612.31180",
-        "2612.34136",
+        "2612.37350",
         "2612.30063",
-        "2612.36325",
-        "2612.39471",
-        "2612.30416",
-        "2612.35451",
-        "2612.36789",
-        "2612.36601",
-        "2612.36684",
-        "2612.38806",
-        "2612.37450"
+        "2612.34136"
       ],
       "top_picks": [
         {
           "paper_id": "2612.34338",
           "rank": 1,
           "title": "Physics-informed and safe reinforcement learning for power and energy systems: A critical review",
-          "score": 0.429593,
+          "score": 0.422352,
           "topics": [
             "ice-hybrid",
             "engine-control-ml",
@@ -74,7 +74,7 @@
           "paper_id": "2612.34778",
           "rank": 2,
           "title": "On the Interaction of Tokens in a Dynamic Field",
-          "score": 0.425343,
+          "score": 0.418101,
           "topics": [
             "ice-hybrid"
           ],
@@ -84,7 +84,7 @@
           "paper_id": "2612.38786",
           "rank": 3,
           "title": "Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances",
-          "score": 0.395972,
+          "score": 0.388504,
           "topics": [
             "engine-control-ml"
           ],
@@ -94,15 +94,15 @@
       "rising_topics": [
         {
           "topic": "engine-control-ml",
-          "count": 25
+          "count": 24
         },
         {
           "topic": "ice-hybrid",
-          "count": 19
+          "count": 17
         },
         {
           "topic": "fuel-cells-hydrogen",
-          "count": 8
+          "count": 7
         },
         {
           "topic": "turbomachinery",
@@ -110,10 +110,10 @@
         },
         {
           "topic": "thermodynamic-cycles",
-          "count": 4
+          "count": 3
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances. Active topics: engine-control-ml (25), ice-hybrid (19), fuel-cells-hydrogen (8), turbomachinery (6), thermodynamic-cycles (4).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances. Active topics: engine-control-ml (24), ice-hybrid (17), fuel-cells-hydrogen (7), turbomachinery (6), thermodynamic-cycles (3).",
       "issue_number": 1
     }
   ]

@@ -4,7 +4,7 @@
 - Authors: Yuping Zheng
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3043
+- Rank: #43 · Score: 0.2971
 - Topics: Engine Control & ML
 
 ## Abstract

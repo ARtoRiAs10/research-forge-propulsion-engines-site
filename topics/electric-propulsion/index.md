@@ -7,7 +7,8 @@ Ion and Hall thrusters, plasma propulsion, power processing.
 - [Open-Circuit Voltage Profiles of the Organic Cathode Material Poly(1,4-anthraquinone) Induced by Na, Mg, and Ca Binding](/research-forge-propulsion-engines-site/papers/2612-30459/index.md) — score 0.268
 - [Quantum and inertial origins of isotope fractionation in ion channels](/research-forge-propulsion-engines-site/papers/2612-34250/index.md) — score 0.278
 - [Measurement-Driven Configurable Load Power Profiles for AI Data Centers](/research-forge-propulsion-engines-site/papers/2612-34974/index.md) — score 0.283
-- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-propulsion-engines-site/papers/2612-35451/index.md) — score 0.295
-- [Enhanced Spectroscopies in the Ultraviolet Spectral Range: Materials, Mechanisms and Applications](/research-forge-propulsion-engines-site/papers/2612-36684/index.md) — score 0.289
+- [$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale](/research-forge-propulsion-engines-site/papers/2612-35451/index.md) — score 0.291
+- [Enhanced Spectroscopies in the Ultraviolet Spectral Range: Materials, Mechanisms and Applications](/research-forge-propulsion-engines-site/papers/2612-36684/index.md) — score 0.285
 - [Data-Driven Sizing and Network Feasibility of Electric Regional Aircraft](/research-forge-propulsion-engines-site/papers/2612-37420/index.md) — score 0.291
-- [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-propulsion-engines-site/papers/2612-38734/index.md) — score 0.371
+- [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-propulsion-engines-site/papers/2612-38734/index.md) — score 0.363
+- [Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning](/research-forge-propulsion-engines-site/papers/2612-40455/index.md) — score 0.323

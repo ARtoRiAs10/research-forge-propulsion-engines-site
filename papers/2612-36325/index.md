@@ -4,7 +4,7 @@
 - Authors: Samita Rani Pani, Pallav Kumar Bera
 - Published: 2026-12-22 · Venue: Electric Power Systems Research, December 2026, 114781
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.2994
+- Rank: #42 · Score: 0.2957
 - Topics: Engine Control & ML, ICE & Hybrid Powertrains
 
 ## Abstract

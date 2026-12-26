@@ -4,7 +4,7 @@
 - Authors: Chuan Zhong, Winnie N. Ye, Frédéric Grillot, Frank H. Peters, Alina Karabchevsky, Nicolás Abadía
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3195
+- Rank: #29 · Score: 0.3120
 - Topics: Rocket & Jet Propulsion
 
 ## Abstract

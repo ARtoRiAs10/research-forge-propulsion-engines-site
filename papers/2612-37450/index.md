@@ -4,7 +4,7 @@
 - Authors: Biswajit Maji, Rahul Pandit
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #50 · Score: 0.2875
+- Rank: #50 · Score: 0.2838
 - Topics: Turbomachinery
 
 ## Abstract

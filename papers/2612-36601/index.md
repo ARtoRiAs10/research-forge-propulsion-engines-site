@@ -4,7 +4,7 @@
 - Authors: Hikaru Hoshino, Katsuki Iwai, Katsuya Shigematsu, Eiko Furutani
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #47 · Score: 0.2890
+- Rank: #47 · Score: 0.2853
 - Topics: Fuel Cells & Hydrogen, Engine Control & ML, ICE & Hybrid Powertrains, Thermodynamic Cycles
 
 ## Abstract

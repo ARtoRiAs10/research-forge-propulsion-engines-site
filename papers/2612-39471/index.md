@@ -4,7 +4,7 @@
 - Authors: Andrea Mattioni, Jake Iles-Smith, Ahsan Nazir, Nicholas F. Chilton
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.2994
+- Rank: #43 · Score: 0.2956
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

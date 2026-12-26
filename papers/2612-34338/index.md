@@ -4,7 +4,7 @@
 - Authors: Eduardo J. Salazar, Josh Eichman, Mario Martín, Mauro Jurado, Ali Agga, Dimitrios Lagos, Maite Etxandi-Santolaya, Khaled Laadjal
 - Published: 2026-12-21 · Venue: Renewable and Sustainable Energy Reviews 247 (2027) 117787
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4296
+- Rank: #1 · Score: 0.4224
 - Topics: ICE & Hybrid Powertrains, Engine Control & ML, Thermodynamic Cycles
 
 ## Abstract
