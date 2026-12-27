@@ -4,7 +4,7 @@
 - Authors: Xingjian Gao, Xing Ji
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3175
+- Rank: #21 · Score: 0.3139
 - Topics: Thermodynamic Cycles, Turbomachinery
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Muhammad Fazlur Rahman, Kemas Zakaria, Joost Ellerbroek, Jacco Hoekstra
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3743
+- Rank: #4 · Score: 0.3707
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Huy Hoang Le, Guang Lin, Kim-Anh Nguyen
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3885
+- Rank: #3 · Score: 0.3849
 - Topics: Engine Control & ML
 
 ## Abstract

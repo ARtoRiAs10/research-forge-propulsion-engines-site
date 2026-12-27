@@ -4,7 +4,7 @@
 - Authors: Vijay Vaiyadurai, Shrihari Sankarasubramanian
 - Published: 2026-12-23 · Venue: Anal. Chem. 98, no. 4 (2026) 2692-2700
 - Citations: 2 (0 influential)
-- Rank: #14 · Score: 0.3452
+- Rank: #14 · Score: 0.3416
 - Topics: Fuel Cells & Hydrogen
 
 ## Abstract

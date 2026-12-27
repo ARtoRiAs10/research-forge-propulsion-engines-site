@@ -4,7 +4,7 @@
 - Authors: Davide Mitoli, Jefferson Maul, Alessandro Erba
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #46 · Score: 0.2937
+- Rank: #46 · Score: 0.2902
 - Topics: Turbomachinery
 
 ## Abstract

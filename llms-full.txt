@@ -100,13 +100,13 @@ Simplified chemical kinetic reaction mechanisms for the combustion of Jet A fuel
 
 Summary: Initially 40 reacting species and 118 elementary chemical reactions were chosen based on the literature review of previous works.
 
-## WiFetch: Progressive Wireless Data Access for Interactive AI
-URL: https://arxiv.org/abs/2612.40395v1
-Page: /papers/2612-40395/index.md
+## Surface participation of superconducting circuits from two capacitance calculations
+URL: https://arxiv.org/abs/2612.38566v1
+Page: /papers/2612-38566/index.md
 
-As artificial intelligence (AI) models become more capable, interactive AI is emerging as a way to deliver services at the wireless edge. To respond promptly when observations from mobile devices arrive at different times, the edge server can use progressive inference to process early inputs while later ones are still in transit. However, wireless schedulers that prioritize transfers by data size and link rate cannot determine which additional inputs a task needs, when they must arrive to leave time for inference, or when the server should answer with the inputs at hand. Drawing on the write operation in remote direct memory access, we propose WiFetch, a progressive wireless data access framework that lets the server select and authorize individual transfers as tasks progress. To decide whether to fetch complementary inputs and when to deliver them, WiFetch weighs their expected contribution to a timely correct answer against their airtime and memory costs, accounting for the computation that remains before the deadline. In end-to-end simulations, WiFetch achieves higher mean weighted utility of timely correct answers than the evaluated baselines at every tested load under both memory budgets. We further implement a receiver-authorized protocol for existing network stacks to deploy WiFetch on an edge server for multi-view question answering. In live inference experiments, WiFetch achieves 2.7% higher mean weighted utility than the best-performing baseline on a controlled uplink. On a three-device Wi-Fi testbed, it achieves 4.5% higher mean weighted utility with 24.7% less image payload than the same baseline.
+The contribution of a thin dielectric layer to loss in a superconducting circuit is proportional to its surface participation, the fraction of electric energy stored in the layer. Direct evaluation typically requires resolving nanometer-scale features in millimeter-scale circuits. We instead infer surface participation from the sensitivity of capacitance to small displacements of the metal edges. This sensitivity and the electric energy stored near the edges depend on the same integral of the squared edge-field amplitude. We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer. The one remaining length, an inner cutoff set by the edge profile, is calibrated once for each interface and fabrication process. For six complete qubit layouts, the predicted metal-substrate participations agree with boundary-element calculations to within 4%. Together, the two finite-element calculations take about a minute. A learned capacitance model reduces this time to about a second, with participation estimates within 10% of boundary-element values for six rectangular-pad layouts. The same sensitivity predicts frequency shifts due to over-etching, allowing layouts of equal capacitance to be compared in terms of surface participation and etch tolerance.
 
-Summary: In end-to-end simulations, WiFetch achieves higher mean weighted utility of timely correct answers than the evaluated baselines at every tested load under both memory budgets.
+Summary: We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer.
 
 ## Numerical simulation of Jet-A combustion approximated by improved propane chemical kinetics
 URL: https://ntrs.nasa.gov/citations/19910061154
@@ -116,13 +116,13 @@ Through the effort devoted to the chemical kinetics for propane air combustion, 
 
 Summary: The full mechanism consists of 131 reactions.
 
-## Surface participation of superconducting circuits from two capacitance calculations
-URL: https://arxiv.org/abs/2612.38566v1
-Page: /papers/2612-38566/index.md
+## WiFetch: Progressive Wireless Data Access for Interactive AI
+URL: https://arxiv.org/abs/2612.40395v1
+Page: /papers/2612-40395/index.md
 
-The contribution of a thin dielectric layer to loss in a superconducting circuit is proportional to its surface participation, the fraction of electric energy stored in the layer. Direct evaluation typically requires resolving nanometer-scale features in millimeter-scale circuits. We instead infer surface participation from the sensitivity of capacitance to small displacements of the metal edges. This sensitivity and the electric energy stored near the edges depend on the same integral of the squared edge-field amplitude. We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer. The one remaining length, an inner cutoff set by the edge profile, is calibrated once for each interface and fabrication process. For six complete qubit layouts, the predicted metal-substrate participations agree with boundary-element calculations to within 4%. Together, the two finite-element calculations take about a minute. A learned capacitance model reduces this time to about a second, with participation estimates within 10% of boundary-element values for six rectangular-pad layouts. The same sensitivity predicts frequency shifts due to over-etching, allowing layouts of equal capacitance to be compared in terms of surface participation and etch tolerance.
+As artificial intelligence (AI) models become more capable, interactive AI is emerging as a way to deliver services at the wireless edge. To respond promptly when observations from mobile devices arrive at different times, the edge server can use progressive inference to process early inputs while later ones are still in transit. However, wireless schedulers that prioritize transfers by data size and link rate cannot determine which additional inputs a task needs, when they must arrive to leave time for inference, or when the server should answer with the inputs at hand. Drawing on the write operation in remote direct memory access, we propose WiFetch, a progressive wireless data access framework that lets the server select and authorize individual transfers as tasks progress. To decide whether to fetch complementary inputs and when to deliver them, WiFetch weighs their expected contribution to a timely correct answer against their airtime and memory costs, accounting for the computation that remains before the deadline. In end-to-end simulations, WiFetch achieves higher mean weighted utility of timely correct answers than the evaluated baselines at every tested load under both memory budgets. We further implement a receiver-authorized protocol for existing network stacks to deploy WiFetch on an edge server for multi-view question answering. In live inference experiments, WiFetch achieves 2.7% higher mean weighted utility than the best-performing baseline on a controlled uplink. On a three-device Wi-Fi testbed, it achieves 4.5% higher mean weighted utility with 24.7% less image payload than the same baseline.
 
-Summary: We obtain the sensitivity from two capacitance calculations by expanding and contracting the metal pattern by about 1 micrometer.
+Summary: In end-to-end simulations, WiFetch achieves higher mean weighted utility of timely correct answers than the evaluated baselines at every tested load under both memory budgets.
 
 ## The promising chemical kinetics for the simulation of propane-air combustion with KIVA-II code
 URL: https://ntrs.nasa.gov/citations/19930066004
@@ -748,13 +748,13 @@ Simulation models of electric vehicle powertrains must be accurate enough for de
 
 Summary: This paper is a critical review of 485 studies published from 2017 to 2026.
 
-## Compressed coupled-cluster representation for antisymmetric functions
-URL: https://arxiv.org/abs/2612.35506v1
-Page: /papers/2612-35506/index.md
+## Echo states, synchronization, and universality for continuous-time recurrent neural networks
+URL: https://arxiv.org/abs/2612.30242v1
+Page: /papers/2612-30242/index.md
 
-Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order coefficients. We instead formulate parameter selection as a weighted nonlinear least-squares problem that incorporates higher-order coefficient information. Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively. Numerical experiments demonstrate reductions in the weighted coefficient error relative to interpolation and quantify the dependence of the approximation accuracy on the sampling ratio and tensor rank. We further illustrate the method through repeated projection onto the compressed approximation class during imaginary-time evolution.
+In reservoir computing, the echo state property (ESP) requires the state of a discrete-time state-space system to be uniquely determined by its input history. We formulate a continuous-time counterpart as the existence of a unique bounded past solution for each bounded continuous input, and show that a uniform bound on these solutions ensures continuity of the input-to-state map in the compact-open topology (i.e., fading memory), without requiring contraction. Under dissipativity, this notion of ESP is equivalent to pullback attraction, which strengthens to uniform pullback and forward attraction on compact history spaces. For inputs generated by an observed flow on a compact smooth $n$-manifold $\mathcal{M}$, the input-to-state map induces a generalized synchronization (GS) map. We study its attraction and regularity, characterize via backward observability conditions when $\mathcal{M}$ admits a $\mathcal{C}^1$ embedding into $\mathbb{R}^{2n+1}$ by a sufficiently contracting continuous-time recurrent neural network (CTRNN), and derive quantitative state-reconstruction bounds. For flows with finitely many equilibria, each with simple spectrum, we establish a Kalman-type criterion under which fixed linear reservoirs embed $\mathcal M$ for generic observations, implying generic existence of CTRNN embeddings. Finally, we prove that CTRNNs with affine readouts, any globally Lipschitz non-affine activation, and any prescribed contraction rate uniformly approximate every fading-memory filter on compact history~spaces.
 
-Summary: Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively.
+Summary: We study its attraction and regularity, characterize via backward observability conditions when $\mathcal{M}$ admits a $\mathcal{C}^1$ embedding into $\mathbb{R}^{2n+1}$ by a sufficiently contracting continuous-time recurrent neural network (CTRNN), and derive quantitative state-reconstruction bounds.
 
 ## Critical cycle periods for work extraction from a Brownian gyrator under entropy constraints
 URL: https://arxiv.org/abs/2612.36089v1
@@ -780,13 +780,13 @@ This work demonstrates broadband near-perfect microwave absorption in non-ground
 
 Summary: The optimized structures outperform homogeneous slabs of equivalent thickness despite containing less lossy material, while retaining the possibility of out-of-band transmission.
 
-## Echo states, synchronization, and universality for continuous-time recurrent neural networks
-URL: https://arxiv.org/abs/2612.30242v1
-Page: /papers/2612-30242/index.md
+## Compressed coupled-cluster representation for antisymmetric functions
+URL: https://arxiv.org/abs/2612.35506v1
+Page: /papers/2612-35506/index.md
 
-In reservoir computing, the echo state property (ESP) requires the state of a discrete-time state-space system to be uniquely determined by its input history. We formulate a continuous-time counterpart as the existence of a unique bounded past solution for each bounded continuous input, and show that a uniform bound on these solutions ensures continuity of the input-to-state map in the compact-open topology (i.e., fading memory), without requiring contraction. Under dissipativity, this notion of ESP is equivalent to pullback attraction, which strengthens to uniform pullback and forward attraction on compact history spaces. For inputs generated by an observed flow on a compact smooth $n$-manifold $\mathcal{M}$, the input-to-state map induces a generalized synchronization (GS) map. We study its attraction and regularity, characterize via backward observability conditions when $\mathcal{M}$ admits a $\mathcal{C}^1$ embedding into $\mathbb{R}^{2n+1}$ by a sufficiently contracting continuous-time recurrent neural network (CTRNN), and derive quantitative state-reconstruction bounds. For flows with finitely many equilibria, each with simple spectrum, we establish a Kalman-type criterion under which fixed linear reservoirs embed $\mathcal M$ for generic observations, implying generic existence of CTRNN embeddings. Finally, we prove that CTRNNs with affine readouts, any globally Lipschitz non-affine activation, and any prescribed contraction rate uniformly approximate every fading-memory filter on compact history~spaces.
+Constructing compact representations of high-dimensional functions is a central problem in applied mathematics. We study the approximation of antisymmetric functions arising in quantum many-body problems using the coupled-cluster exponential ansatz. Truncating this parametrization defines a nonlinear approximation class, within which cluster analysis selects parameters by interpolating low-order coefficients. We instead formulate parameter selection as a weighted nonlinear least-squares problem that incorporates higher-order coefficient information. Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively. Numerical experiments demonstrate reductions in the weighted coefficient error relative to interpolation and quantify the dependence of the approximation accuracy on the sampling ratio and tensor rank. We further illustrate the method through repeated projection onto the compressed approximation class during imaginary-time evolution.
 
-Summary: We study its attraction and regularity, characterize via backward observability conditions when $\mathcal{M}$ admits a $\mathcal{C}^1$ embedding into $\mathbb{R}^{2n+1}$ by a sufficiently contracting continuous-time recurrent neural network (CTRNN), and derive quantitative state-reconstruction bounds.
+Summary: Randomized sampling and low-rank tensor factorization reduce the number of residuals and the dimension of the parameter space for large systems, respectively.
 
 ## New Grids Need New Computing to Maintain Reliability and Resiliency
 URL: https://arxiv.org/abs/2612.29767v1
@@ -812,14 +812,6 @@ We study the client drift issue in the federated LQR problem with heterogeneous 
 
 Summary: To our knowledge, these are the first global convergence results that address client drift in federated LQR.
 
-## Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits
-URL: https://arxiv.org/abs/2612.39663v1
-Page: /papers/2612-39663/index.md
-
-Cyclic loads from hyperscale data centers training large language models can excite torsional oscillations that accumulate fatigue on generator shafts. To take appropriate monitoring and mitigation actions, utilities need efficient methods to identify the units most exposed to load-induced power fluctuations. Screening metrics proposed in prior work (e.g., unit interaction factor and current-gain-based load sharing) were developed for closed-loop subsynchronous interactions or assume radial connections, and can underestimate the impact on generators in meshed networks. This paper proposes the power fluctuation distribution metric (PFDM), a closed-form estimate of the share of a load's active-power swing absorbed by synchronous generators in a meshed network. PFDM can be computed from a solved planning case using standard functions available in most commercial positive-sequence simulation platforms, which makes it practical for utility use. Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
-
-Summary: Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
-
 ## A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage
 URL: https://arxiv.org/abs/2612.36325v1
 Page: /papers/2612-36325/index.md
@@ -827,6 +819,14 @@ Page: /papers/2612-36325/index.md
 Large-scale probabilistic adequacy studies, particularly chronological simulations, are computationally costly, which motivates machine-learning surrogates that predict loss-of-load hours (LOLH), loss-of-load expectation (LOLE) and expected energy not supplied (EENS) rapidly. This paper trains gradient-boosted surrogates on 10000 stochastically generated scenarios sampled around the adequacy standard, each combining a 32-unit conventional fleet, a Weibull-distributed wind resource and a battery energy storage system (BESS). Every scenario is evaluated with the capacity outage probability table (COPT) without storage and under three load-based dispatch rules (greedy, risk-aware, daily foresight), and its wind features are kept parametrically consistent with the COPT; 4000 further scenarios are simulated chronologically under outage-aware dispatch, which discharges the battery only into realised shortfalls. On 2000 independent test scenarios, XGBoost reaches a coefficient of determination of 0.990-0.995 and a median error of 5-8%, and classifies compliance with the 3 h/yr and 0.1 day/yr standards with a balanced accuracy of 97-99%; on 1000 chronological test scenarios it reaches 0.977-0.982 and 15-17%. LightGBM performs equally well, and CatBoost reduces the error by a further 8-10%. Near the standard, the same 50-600 MW battery reduces LOLH by 4%, 21%, 44% and 71% under the four rules, and its features carry 1-18% of the SHapley Additive exPlanations (SHAP) attribution, consistent with exact COPT sensitivities. The models also perform well under different wind conditions, but retraining is needed when the generator fleet or load pattern changes significantly. Overall, this study provides a fast and accurate method for assessing power system reliability and shows the importance of battery operating strategies in systems with high wind power.
 
 Summary: This paper trains gradient-boosted surrogates on 10000 stochastically generated scenarios sampled around the adequacy standard, each combining a 32-unit conventional fleet, a Weibull-distributed wind resource and a battery energy storage system (BESS).
+
+## Screening Generator Exposure to Oscillating Data Center Loads: A Power Fluctuation Distribution Metric and Its Validity Limits
+URL: https://arxiv.org/abs/2612.39663v1
+Page: /papers/2612-39663/index.md
+
+Cyclic loads from hyperscale data centers training large language models can excite torsional oscillations that accumulate fatigue on generator shafts. To take appropriate monitoring and mitigation actions, utilities need efficient methods to identify the units most exposed to load-induced power fluctuations. Screening metrics proposed in prior work (e.g., unit interaction factor and current-gain-based load sharing) were developed for closed-loop subsynchronous interactions or assume radial connections, and can underestimate the impact on generators in meshed networks. This paper proposes the power fluctuation distribution metric (PFDM), a closed-form estimate of the share of a load's active-power swing absorbed by synchronous generators in a meshed network. PFDM can be computed from a solved planning case using standard functions available in most commercial positive-sequence simulation platforms, which makes it practical for utility use. Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
+
+Summary: Validation against phasor-domain and EMT simulations on the IEEE 39-bus and WECC 240-bus systems shows that PFDM identifies generators most affected by oscillating data center loads and accurately predicts each unit's share of the power swing.
 
 ## Periodic Multiconfiguration Self-Consistent Field
 URL: https://arxiv.org/abs/2612.35152v1
@@ -852,14 +852,6 @@ This paper develops sparsity-promoting model predictive control (MPC) for redist
 
 Summary: Starting from a conventional minimum-time formulation, we introduce an $\ell_1$-regularized objective to promote balancing commands with fewer active links.
 
-## Non-Asymptotic Convergence Under Mixing Data: Variants of Stochastic Gradient Descent and Methods in Time Series Analysis
-URL: https://arxiv.org/abs/2612.34904v1
-Page: /papers/2612-34904/index.md
-
-Statistical learning has achieved remarkable empirical success in the era of data-driven applications; however, the underlying mathematical theory under realistic, finite-sample assumptions remains incomplete. This thesis establishes non-asymptotic convergence guarantees for several widely applied algorithms and methods for learning from time-correlated data under generalized, more realistic conditions.
-
-Summary: Statistical learning has achieved remarkable empirical success in the era of data-driven applications; however, the underlying mathematical theory under realistic, finite-sample assumptions remains incomplete.
-
 ## Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins
 URL: https://arxiv.org/abs/2612.39471v1
 Page: /papers/2612-39471/index.md
@@ -867,6 +859,14 @@ Page: /papers/2612-39471/index.md
 Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires higher-order open quantum system formulations. Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions. This approach reduces traditionally intractable multi-dimensional integrals to efficient tensor contractions, enabling the first ab initio TCL4 simulation of a realistic multi-level molecular spin coupled to thousands of vibrational modes. Our model recovers the competition between one- and two-phonon spin dynamics without ad hoc regularisations, and predicts ground-state dephasing rates that are substantially slower and exhibit a different temperature dependence than previous estimates based on extensions of Fermi's golden rule. Furthermore, we demonstrate that population-coherence mixing occurs exclusively on ultrafast timescales, rigorously justifying the use of population-only models for the metastable dynamics of single-molecule magnets.
 
 Summary: Here, we present a time-convolutionless fourth-order (TCL4) quantum master equation implemented via a Padé expansion of the bath correlation functions.
+
+## Non-Asymptotic Convergence Under Mixing Data: Variants of Stochastic Gradient Descent and Methods in Time Series Analysis
+URL: https://arxiv.org/abs/2612.34904v1
+Page: /papers/2612-34904/index.md
+
+Statistical learning has achieved remarkable empirical success in the era of data-driven applications; however, the underlying mathematical theory under realistic, finite-sample assumptions remains incomplete. This thesis establishes non-asymptotic convergence guarantees for several widely applied algorithms and methods for learning from time-correlated data under generalized, more realistic conditions.
+
+Summary: Statistical learning has achieved remarkable empirical success in the era of data-driven applications; however, the underlying mathematical theory under realistic, finite-sample assumptions remains incomplete.
 
 ## Speed caps and damping against stop-and-go waves on a ring road: a min-plus algebra approach
 URL: https://arxiv.org/abs/2612.34432v1
@@ -932,14 +932,6 @@ In this work, we model the spectrum of the weakly bound $^{162}$Dy$_2$ molecules
 
 Summary: In this work, we model the spectrum of the weakly bound $^{162}$Dy$_2$ molecules in the presence of an external magnetic field.
 
-## Monotonicity in Sensor Scheduling for Remote State Estimation over Hidden Markov Channels
-URL: https://arxiv.org/abs/2612.40096v1
-Page: /papers/2612-40096/index.md
-
-This study considers sensor scheduling for remote state estimation over an unreliable channel with a hidden Markovian mode. A scheduler selects actions based on the time elapsed since the last successful transmission (holding time), observed through acknowledgment feedback from a remote estimator, to balance estimation performance and action cost. While structural monotonicity has been established in various settings with observable channel modes, standard monotonicity arguments fail under partial observability because the holding-time transition kernel violates total positivity of order two. In this paper, we restore the order-preserving property of the transition kernel by introducing a novel technique called state-space folding. This enables us to prove that the value function is increasing in the holding time and in the belief with respect to the monotone likelihood ratio (MLR) order. Furthermore, in an optimal stopping formulation, we prove that the stopping region is an MLR upper set that expands with the holding time. Leveraging this structure, we develop a computationally efficient policy design algorithm that optimizes a low-dimensional family of structured policies via simultaneous perturbation stochastic approximation. Numerical examples demonstrate near-optimal performance with nearly constant training time as the number of channel modes increases and greater robustness to hyperparameters than unstructured policies.
-
-Summary: Numerical examples demonstrate near-optimal performance with nearly constant training time as the number of channel modes increases and greater robustness to hyperparameters than unstructured policies.
-
 ## $χ_0$: Empirical Laws Guide Atomistic Modeling at Scale
 URL: https://arxiv.org/abs/2612.35451v1
 Page: /papers/2612-35451/index.md
@@ -947,6 +939,14 @@ Page: /papers/2612-35451/index.md
 Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .
 
 Summary: We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale.
+
+## Monotonicity in Sensor Scheduling for Remote State Estimation over Hidden Markov Channels
+URL: https://arxiv.org/abs/2612.40096v1
+Page: /papers/2612-40096/index.md
+
+This study considers sensor scheduling for remote state estimation over an unreliable channel with a hidden Markovian mode. A scheduler selects actions based on the time elapsed since the last successful transmission (holding time), observed through acknowledgment feedback from a remote estimator, to balance estimation performance and action cost. While structural monotonicity has been established in various settings with observable channel modes, standard monotonicity arguments fail under partial observability because the holding-time transition kernel violates total positivity of order two. In this paper, we restore the order-preserving property of the transition kernel by introducing a novel technique called state-space folding. This enables us to prove that the value function is increasing in the holding time and in the belief with respect to the monotone likelihood ratio (MLR) order. Furthermore, in an optimal stopping formulation, we prove that the stopping region is an MLR upper set that expands with the holding time. Leveraging this structure, we develop a computationally efficient policy design algorithm that optimizes a low-dimensional family of structured policies via simultaneous perturbation stochastic approximation. Numerical examples demonstrate near-optimal performance with nearly constant training time as the number of channel modes increases and greater robustness to hyperparameters than unstructured policies.
+
+Summary: Numerical examples demonstrate near-optimal performance with nearly constant training time as the number of channel modes increases and greater robustness to hyperparameters than unstructured policies.
 
 ## Are thermals getting stronger? Insights from soaring data in a warming France
 URL: https://arxiv.org/abs/2612.36589v1
@@ -1052,13 +1052,13 @@ With the continued deployment of mega-constellations, satellite operators are ex
 
 Summary: This paper presents a multiclass decision support framework for satellite conjunction avoidance (MuDS-SCA) that formulates conjunction risk assessment, jointly modeling 1) risk profile using Pc together with geometric features and 2) tracking quality profile.
 
-## Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise
-URL: https://arxiv.org/abs/2612.37350v1
-Page: /papers/2612-37350/index.md
+## Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics
+URL: https://arxiv.org/abs/2612.30063v1
+Page: /papers/2612-30063/index.md
 
-The acoustic perturbation equations (APE) can be used to analyze the contribution of the individual sources of a flame to the radiated noise. We show that the left-hand side of the APE-4 formulation biases this analysis. Across a flame front, the APE-4 operator enforces continuity of the mass flux and the ratio of the pressure to the mean density, whereas the physical jump conditions require continuity of the volume flux and the pressure. Therefore, a single pressure source radiates as a source of mass at the local mean density and not as a volume source. The physical jump conditions enter the APE-4 formulation only through two source terms, such that single terms cannot be interpreted separately. We replace the left-hand side of the APE-4 formulation by the classical variable-density acoustic operator, whose jump conditions are those of a contact surface. We call this formulation APE-VD (variable density). We derive its exact sources such that the complete set reproduces the pressure field of the reacting flow. The mean flow in the operator renders the equations unstable at a density front, since sound crossing the front generates vorticity, which the mean flow converts back into sound. Leaving it out of the operator removes this instability. For a lean hydrogen-air slit flame, the APE-VD formulation with the dilatation source alone reproduces the far field of a direct numerical simulation within a fraction of a decibel, whereas the APE-4 formulation with the same source overpredicts these levels by several decibels at low frequencies.
+Helicopter airframes are subjected to periodic rotor-induced loads that excite structural vibrations and can degrade performance, structural integrity, and passenger comfort. Suppressing these vibrations is challenging because structural dynamics can be complex and uncertain, limiting the effectiveness of controllers that rely on accurate mathematical models. Motivated by these challenges, this paper develops a soft-supported beam surrogate model for investigating adaptive vibration suppression in helicopter-like flexible structures. A lumped-parameter model is developed to capture the flexible structural dynamics of the beam, with localized spring-damper elements providing compliant boundary conditions. Dynamic Mode Adaptive Control (DMAC) is investigated to suppress harmonic vibrations by combining online system identification with feedback controller synthesis using measured displacement and velocity data, without requiring knowledge of the beam dynamics for controller synthesis. Numerical simulations demonstrate vibration attenuation under harmonic excitation, including cases in which the disturbance frequency differs from the frequency incorporated in the controller's internal model. Monte Carlo simulations further investigate the sensitivity of closed-loop performance to variations in structural parameters and damping coefficients. These results demonstrate the potential of DMAC for adaptive vibration suppression in flexible structures with uncertain dynamics.
 
-Summary: We show that the left-hand side of the APE-4 formulation biases this analysis.
+Summary: These results demonstrate the potential of DMAC for adaptive vibration suppression in flexible structures with uncertain dynamics.
 
 ## Enhanced Spectroscopies in the Ultraviolet Spectral Range: Materials, Mechanisms and Applications
 URL: https://arxiv.org/abs/2612.36684v1
@@ -1092,13 +1092,13 @@ We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC)
 
 Summary: A connection between CBO-RMP2/-RMP3 and origin-invariant linearized CBO-RCCD (CBO-LinRCCD) indicates that origin-dependence in CBO-RMPn models can be interpreted as truncation artefact, which becomes weaker at higher orders of perturbation theory and vanishes entirely in the infinite-order CBO-LinRCCD limit.
 
-## Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics
-URL: https://arxiv.org/abs/2612.30063v1
-Page: /papers/2612-30063/index.md
+## Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise
+URL: https://arxiv.org/abs/2612.37350v1
+Page: /papers/2612-37350/index.md
 
-Helicopter airframes are subjected to periodic rotor-induced loads that excite structural vibrations and can degrade performance, structural integrity, and passenger comfort. Suppressing these vibrations is challenging because structural dynamics can be complex and uncertain, limiting the effectiveness of controllers that rely on accurate mathematical models. Motivated by these challenges, this paper develops a soft-supported beam surrogate model for investigating adaptive vibration suppression in helicopter-like flexible structures. A lumped-parameter model is developed to capture the flexible structural dynamics of the beam, with localized spring-damper elements providing compliant boundary conditions. Dynamic Mode Adaptive Control (DMAC) is investigated to suppress harmonic vibrations by combining online system identification with feedback controller synthesis using measured displacement and velocity data, without requiring knowledge of the beam dynamics for controller synthesis. Numerical simulations demonstrate vibration attenuation under harmonic excitation, including cases in which the disturbance frequency differs from the frequency incorporated in the controller's internal model. Monte Carlo simulations further investigate the sensitivity of closed-loop performance to variations in structural parameters and damping coefficients. These results demonstrate the potential of DMAC for adaptive vibration suppression in flexible structures with uncertain dynamics.
+The acoustic perturbation equations (APE) can be used to analyze the contribution of the individual sources of a flame to the radiated noise. We show that the left-hand side of the APE-4 formulation biases this analysis. Across a flame front, the APE-4 operator enforces continuity of the mass flux and the ratio of the pressure to the mean density, whereas the physical jump conditions require continuity of the volume flux and the pressure. Therefore, a single pressure source radiates as a source of mass at the local mean density and not as a volume source. The physical jump conditions enter the APE-4 formulation only through two source terms, such that single terms cannot be interpreted separately. We replace the left-hand side of the APE-4 formulation by the classical variable-density acoustic operator, whose jump conditions are those of a contact surface. We call this formulation APE-VD (variable density). We derive its exact sources such that the complete set reproduces the pressure field of the reacting flow. The mean flow in the operator renders the equations unstable at a density front, since sound crossing the front generates vorticity, which the mean flow converts back into sound. Leaving it out of the operator removes this instability. For a lean hydrogen-air slit flame, the APE-VD formulation with the dilatation source alone reproduces the far field of a direct numerical simulation within a fraction of a decibel, whereas the APE-4 formulation with the same source overpredicts these levels by several decibels at low frequencies.
 
-Summary: These results demonstrate the potential of DMAC for adaptive vibration suppression in flexible structures with uncertain dynamics.
+Summary: We show that the left-hand side of the APE-4 formulation biases this analysis.
 
 ## Field calibration of a multibody simulation model of a forwarder operating in rough terrain
 URL: https://arxiv.org/abs/2612.38806v1

@@ -4,7 +4,7 @@
 - Authors: Emre Sahinoglu, Zhanyuan Cai, Shahin Shahrampour
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3102
+- Rank: #31 · Score: 0.3065
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract
