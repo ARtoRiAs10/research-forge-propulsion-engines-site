@@ -1,21 +1,21 @@
 {
   "domain": "propulsion-engines",
-  "generated_at": "2026-12-27T13:45:59.374396+00:00",
-  "updated": "2026-12-27",
-  "week": "2026-W52",
+  "generated_at": "2026-12-28T17:03:43.975221+00:00",
+  "updated": "2026-12-28",
+  "week": "2026-W53",
   "counts": {
     "papers": 307,
     "topics": 9,
     "prototypes": 9,
-    "issues": 1,
+    "issues": 2,
     "repos": 12
   },
   "last_update": {
     "domain": "propulsion-engines",
     "cadence": "daily",
-    "week": "2026-W52",
-    "run_id": "propulsion-engines-2026-W52-20261227T134556-5710a4",
-    "started_at": "2026-12-27T13:45:56.623290+00:00",
+    "week": "2026-W53",
+    "run_id": "propulsion-engines-2026-W53-20261228T170329-9f5c09",
+    "started_at": "2026-12-28T17:03:29.836864+00:00",
     "finished_at": null,
     "since": null,
     "papers_new": 0,

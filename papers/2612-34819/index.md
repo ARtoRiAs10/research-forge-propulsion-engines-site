@@ -4,7 +4,7 @@
 - Authors: Cyril Guedj
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.2991
+- Rank: #39 · Score: 0.2956
 - Topics: Rocket & Jet Propulsion
 
 ## Abstract

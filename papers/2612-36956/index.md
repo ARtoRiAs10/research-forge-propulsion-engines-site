@@ -4,7 +4,7 @@
 - Authors: Anferney Walther, Matěj Hejda, Thomas Van Vaerenbergh, Fabian Böhm
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.2995
+- Rank: #38 · Score: 0.2960
 - Topics: Engine Control & ML
 
 ## Abstract

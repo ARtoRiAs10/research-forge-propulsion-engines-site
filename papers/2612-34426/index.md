@@ -4,7 +4,7 @@
 - Authors: Pengcheng Luo, Bowen Zhang
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3014
+- Rank: #35 · Score: 0.2979
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

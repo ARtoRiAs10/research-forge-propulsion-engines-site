@@ -4,11 +4,11 @@
 
 Weekly screened research for the Propulsion & Engines domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-propulsion-engines-site/api/v1/index.json`.
 
-Counts: 307 papers, 9 topics, 9 prototypes, 12 repositories, 1 issue(s).
+Counts: 307 papers, 9 topics, 9 prototypes, 12 repositories, 2 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-propulsion-engines-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances. Active topics: engine-control-ml (24), ice-hybrid (17), fuel-cells-hydrogen (7), turbomachinery (6), thermodynamic-cycles (3).
+- [Weekly Letter — 2026-W53](/research-forge-propulsion-engines-site/issues/2026-W53/index.md): Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 Physics-informed and safe reinforcement learning for power and energy systems: A critical review; #2 On the Interaction of Tokens in a Dynamic Field; #3 Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances. Active topics: engine-control-ml (24), ice-hybrid (17), fuel-cells-hydrogen (7), turbomachinery (6), thermodynamic-cycles (3).
 
 ## Topics
 
@@ -24,11 +24,11 @@ Counts: 307 papers, 9 topics, 9 prototypes, 12 repositories, 1 issue(s).
 
 ## Top papers
 
-- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.419, 0 citations
+- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.415, 0 citations
 - [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113, 0 citations
-- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.415, 0 citations
+- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.411, 0 citations
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100, 0 citations
-- [Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances](/research-forge-propulsion-engines-site/papers/2612-38786/index.md) — score 0.385, 0 citations
+- [Structure-Preserving Graph Neural Operators for Dynamic State Estimation and Rare-Event Stability Assessment Under Heavy-Tailed Disturbances](/research-forge-propulsion-engines-site/papers/2612-38786/index.md) — score 0.381, 0 citations
 
 ## Prototypes
 
