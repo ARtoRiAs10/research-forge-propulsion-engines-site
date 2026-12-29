@@ -5,7 +5,7 @@
       "id": "combustion-chemical-kinetics",
       "name": "Combustion & Chemical Kinetics",
       "description": "Reaction mechanisms, ignition, flames, emissions formation.",
-      "count": 16,
+      "count": 17,
       "paper_ids": [
         "2612.30237",
         "2612.30498",
@@ -15,6 +15,7 @@
         "2612.37350",
         "2612.40096",
         "2612.41369",
+        "2612.44749",
         "ntrs-19900016854",
         "ntrs-19900063590",
         "ntrs-19910012813",
@@ -29,7 +30,7 @@
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 17,
+      "count": 18,
       "paper_ids": [
         "2612.30063",
         "2612.30453",
@@ -45,6 +46,7 @@
         "2612.37450",
         "2612.38832",
         "2612.40079",
+        "2612.44133",
         "ntrs-19900063590",
         "ntrs-19910012813",
         "ntrs-19950042442"
@@ -54,13 +56,14 @@
       "id": "rocket-jet-propulsion",
       "name": "Rocket & Jet Propulsion",
       "description": "Nozzles, thrust chambers, air-breathing and rocket engines.",
-      "count": 10,
+      "count": 11,
       "paper_ids": [
         "2612.29885",
         "2612.30877",
         "2612.34819",
         "2612.35050",
         "2612.38855",
+        "2612.44749",
         "ntrs-19900016854",
         "ntrs-19900063590",
         "ntrs-19910021867",
@@ -90,7 +93,7 @@
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 52,
+      "count": 55,
       "paper_ids": [
         "2612.29949",
         "2612.30063",
@@ -140,6 +143,9 @@
         "2612.39471",
         "2612.39707",
         "2612.40273",
+        "2612.44133",
+        "2612.44647",
+        "2612.44749",
         "ntrs-19900016854",
         "ntrs-19910012813",
         "ntrs-19910021867",
@@ -150,7 +156,7 @@
       "id": "thermodynamic-cycles",
       "name": "Thermodynamic Cycles",
       "description": "Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.",
-      "count": 13,
+      "count": 14,
       "paper_ids": [
         "2612.29885",
         "2612.30459",
@@ -164,18 +170,21 @@
         "2612.36089",
         "2612.36601",
         "2612.38744",
-        "2612.38832"
+        "2612.38832",
+        "2612.45032"
       ]
     },
     {
       "id": "heat-transfer",
       "name": "Heat Transfer",
       "description": "Conduction, convection, radiation, cooling and thermal management.",
-      "count": 4,
+      "count": 6,
       "paper_ids": [
         "2612.36589",
         "2612.37625",
         "2612.39873",
+        "2612.43983",
+        "2612.44749",
         "ntrs-20040053551"
       ]
     },
@@ -183,7 +192,7 @@
       "id": "fuel-cells-hydrogen",
       "name": "Fuel Cells & Hydrogen",
       "description": "Fuel cell systems, electrolysis, hydrogen storage and combustion.",
-      "count": 18,
+      "count": 19,
       "paper_ids": [
         "2612.30060",
         "2612.30432",
@@ -202,14 +211,15 @@
         "2612.38744",
         "2612.39362",
         "2612.39644",
-        "2612.41369"
+        "2612.41369",
+        "2612.44818"
       ]
     },
     {
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 67,
+      "count": 73,
       "paper_ids": [
         "2612.29767",
         "2612.29779",
@@ -276,6 +286,12 @@
         "2612.40084",
         "2612.40395",
         "2612.40459",
+        "2612.43954",
+        "2612.44647",
+        "2612.44690",
+        "2612.44804",
+        "2612.44872",
+        "2612.44893",
         "ntrs-19900016854",
         "ntrs-19910012813"
       ]

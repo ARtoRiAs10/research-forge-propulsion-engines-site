@@ -1,0 +1,16 @@
+# Agentic AI in System-on-Chip Design and Verification: A Survey
+
+- Paper: [2612.44367](https://arxiv.org/abs/2612.44367v1)
+- Authors: Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang, Christophe Bobda
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic design automation (EDA) tools, read the results, and revise their own output. This survey reviews agentic AI across the SoC lifecycle: register-transfer level (RTL) generation, functional and formal verification, flow automation, design space exploration, physical and analog design, and security verification. We organize the literature along three axes: the degree of autonomy, the agent organization, and the oracle, meaning the tool or model that decides whether an output is acceptable. We argue that the oracle is the most informative of the three. A simple probabilistic model shows why: additional iterations raise the chance that an agent returns an answer, but only a stronger oracle raises the chance that a returned answer is correct. We then examine the security of the agents themselves, including prompt injection, poisoned models, and misuse, and the hardware and runtime support needed to execute agents on SoC platforms. A comparison of reported results shows that systems exceeding 95% on module-level benchmarks coexist with pass rates of at most 34% reported for state-of-the-art models on a broader industrial-style suite. We close with open problems in oracle independence, repository-scale design, evaluation, and secure tool access.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

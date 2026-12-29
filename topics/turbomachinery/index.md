@@ -4,7 +4,7 @@ Turbines, compressors, fans and blade aerodynamics.
 
 - [Adaptive Vibration Suppression in a Soft-Supported Beam Model of Helicopter Airframe Dynamics](/research-forge-propulsion-engines-site/papers/2612-30063/index.md) — score 0.286
 - [Ensemble-based optimisation of wall actuation promoting transition in a flat-plate boundary layer](/research-forge-propulsion-engines-site/papers/2612-30453/index.md) — score 0.271
-- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-propulsion-engines-site/papers/2612-30509/index.md) — score 0.350
+- [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-propulsion-engines-site/papers/2612-30509/index.md) — score 0.346
 - [Dispersion analysis of linearly well-balanced finite-volume schemes for the 2D rotating shallow water equations on the sphere](/research-forge-propulsion-engines-site/papers/2612-30550/index.md) — score 0.263
 - [Expansion Planning for Self-Reliant Multi-Energy Distribution Networks under Uncertain AI Control Residual Risk](/research-forge-propulsion-engines-site/papers/2612-30561/index.md) — score 0.277
 - [Multiphonon Infrared Spectra of Solids from a Perturbative Treatment of Local Anharmonicity](/research-forge-propulsion-engines-site/papers/2612-34567/index.md) — score 0.287
@@ -14,8 +14,9 @@ Turbines, compressors, fans and blade aerodynamics.
 - [Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents](/research-forge-propulsion-engines-site/papers/2612-35882/index.md) — score 0.283
 - [Spatial and Seasonal Variability in the Dispersal of Microplastics and Larger Plastic Debris in Lake Ontario](/research-forge-propulsion-engines-site/papers/2612-36071/index.md) — score 0.283
 - [From confined active rotors to vortex tripoles, self-rotating droplets with edge currents, and gyromers](/research-forge-propulsion-engines-site/papers/2612-37450/index.md) — score 0.284
-- [A three-dimensional gas-kinetic scheme for hypersonic flows in thermochemical nonequilibrium](/research-forge-propulsion-engines-site/papers/2612-38832/index.md) — score 0.310
-- [PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels](/research-forge-propulsion-engines-site/papers/2612-40079/index.md) — score 0.365
+- [A three-dimensional gas-kinetic scheme for hypersonic flows in thermochemical nonequilibrium](/research-forge-propulsion-engines-site/papers/2612-38832/index.md) — score 0.307
+- [PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels](/research-forge-propulsion-engines-site/papers/2612-40079/index.md) — score 0.361
+- [A mathematical framework for improving first-year electricity delivery during onshore wind repowering](/research-forge-propulsion-engines-site/papers/2612-44133/index.md) — score 0.334
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-II](/research-forge-propulsion-engines-site/papers/ntrs-19900063590/index.md) — score 0.096
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
 - [Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113

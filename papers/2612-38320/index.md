@@ -4,7 +4,7 @@
 - Authors: Jiayu Yang, C. J. Xin, Donald Witt, Tong Ge, Matthew Yeh, Shengyuan Lu, Nicholas Townsend, Chang Jin, Yunxiang Song, Letícia S. Magalhães, Andrea Cordaro, Xinrui Zhu, Jack H. Lichtman, Arthur McClelland, Amirhassan Shams-Ansari, Michael G. Raymer, Brian J. Smith, Neil Sinclair, Marko Lončar
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.2980
+- Rank: #45 · Score: 0.2945
 - Topics: ICE & Hybrid Powertrains, Engine Control & ML
 
 ## Abstract

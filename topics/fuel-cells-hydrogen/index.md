@@ -3,7 +3,7 @@
 Fuel cell systems, electrolysis, hydrogen storage and combustion.
 
 - [Tracking Competing Pathways in Ultrafast Isomerization of a Molecular Cation with Time-Resolved X-ray Spectroscopy](/research-forge-propulsion-engines-site/papers/2612-30060/index.md) — score 0.279
-- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.305
+- [Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration](/research-forge-propulsion-engines-site/papers/2612-30432/index.md) — score 0.302
 - [Design, fabrication and stereo correspondence evaluation of an all-refractive irregular lens array for endoscopic 3D metrology](/research-forge-propulsion-engines-site/papers/2612-30472/index.md) — score 0.265
 - [Inventory-Recovery-Aware Refueling Coordination of Fuel-Cell Heavy Goods Vehicles in Capacity-Constrained Hydrogen Corridors](/research-forge-propulsion-engines-site/papers/2612-30491/index.md) — score 0.274
 - [Modeling Halo-states and broad Feshbach resonances in ultracold dysprosium gases](/research-forge-propulsion-engines-site/papers/2612-30919/index.md) — score 0.265
@@ -15,8 +15,9 @@ Fuel cell systems, electrolysis, hydrogen storage and combustion.
 - [Retrospective Deep-Learning Analysis of Ammonia Kinetic Models Reveals a Convergent Kinetic Backbone](/research-forge-propulsion-engines-site/papers/2612-36789/index.md) — score 0.288
 - [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](/research-forge-propulsion-engines-site/papers/2612-37350/index.md) — score 0.286
 - [Measurement of elastohydrodynamic adhesion in normal lubrication](/research-forge-propulsion-engines-site/papers/2612-37401/index.md) — score 0.283
-- [Economised open path integrals for nuclear momentum distributions](/research-forge-propulsion-engines-site/papers/2612-37703/index.md) — score 0.313
-- [Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure](/research-forge-propulsion-engines-site/papers/2612-38744/index.md) — score 0.308
-- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-propulsion-engines-site/papers/2612-39362/index.md) — score 0.307
-- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-propulsion-engines-site/papers/2612-39644/index.md) — score 0.338
-- [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-propulsion-engines-site/papers/2612-41369/index.md) — score 0.330
+- [Economised open path integrals for nuclear momentum distributions](/research-forge-propulsion-engines-site/papers/2612-37703/index.md) — score 0.310
+- [Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure](/research-forge-propulsion-engines-site/papers/2612-38744/index.md) — score 0.304
+- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-propulsion-engines-site/papers/2612-39362/index.md) — score 0.303
+- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-propulsion-engines-site/papers/2612-39644/index.md) — score 0.334
+- [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-propulsion-engines-site/papers/2612-41369/index.md) — score 0.326
+- [Nuclear-scale metric captures multiscale bonding and spin-selective core-hole relaxation in many-electron wavefunctions](/research-forge-propulsion-engines-site/papers/2612-44818/index.md) — score 0.311
