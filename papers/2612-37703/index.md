@@ -4,7 +4,7 @@
 - Authors: Hengtai Zheng, David Manolopoulos, Michele Ceriotti
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3099
+- Rank: #31 · Score: 0.3064
 - Topics: ICE & Hybrid Powertrains, Fuel Cells & Hydrogen
 
 ## Abstract

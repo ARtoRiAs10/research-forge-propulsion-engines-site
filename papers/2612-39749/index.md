@@ -4,7 +4,7 @@
 - Authors: Shang Li, Muheng Li, Mohan Jiang, Dequan Wang, Wenlong Mou
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3491
+- Rank: #14 · Score: 0.3456
 - Topics: Engine Control & ML
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Fawei He, Zikang Yao
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #16 · Score: 0.3340
+- Rank: #17 · Score: 0.3303
 - Topics: Turbomachinery, ICE & Hybrid Powertrains
 
 ## Abstract

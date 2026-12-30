@@ -4,7 +4,7 @@
 - Authors: Haoyu Ding, Peng Zhang
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.2988
+- Rank: #49 · Score: 0.2950
 - Topics: Rocket & Jet Propulsion, ICE & Hybrid Powertrains, Heat Transfer, Combustion & Chemical Kinetics
 
 ## Abstract

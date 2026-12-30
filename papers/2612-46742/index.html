@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>High-Resolution Estimation of Optical Spectra from Short-Time RT-TDDFT Data Using SVD-ESPRIT · Research Forge — Propulsion &amp; Engines</title>
+  <meta name="description" content="High-Resolution Estimation of Optical Spectra from Short-Time RT-TDDFT Data Using SVD-ESPRIT — In real-time time-dependent density functional theory (RT-TDDFT), the resolution of optical spectra obtained by the Fourier transform (FT) is limited by the fi…">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-propulsion-engines-site">
+  <link rel="stylesheet" href="/research-forge-propulsion-engines-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-propulsion-engines-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-propulsion-engines-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-propulsion-engines-site/papers/2612-46742/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-propulsion-engines-site/" aria-label="Research Forge — Propulsion &amp; Engines home">
+      <img class="mark" src="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" alt="" width="28" height="28">
+      <span>Research Forge — Propulsion &amp; Engines</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a><a href="/research-forge-propulsion-engines-site/library/">Library</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-propulsion-engines-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a><a href="/research-forge-propulsion-engines-site/library/">Library</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a>
+        <a href="/research-forge-propulsion-engines-site/llms.txt">llms.txt</a><a href="/research-forge-propulsion-engines-site/api/v1/index.json">JSON API</a><a href="/research-forge-propulsion-engines-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-propulsion-engines-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-propulsion-engines-site/papers/">Papers</a><span aria-hidden="true">/</span><span>2612.46742</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><span>Rank #0</span></p>
+  <h1>High-Resolution Estimation of Optical Spectra from Short-Time RT-TDDFT Data Using SVD-ESPRIT</h1>
+  
+  <p class="authors">Yasunari Zempo, Satoru S. Kano</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/2612.46742v1" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/2612.46742v1" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-propulsion-engines-site/papers/2612-46742/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-propulsion-engines-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week  · rank #0 · score 0.0000 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">In real-time time-dependent density functional theory (RT-TDDFT), the resolution of optical spectra obtained by the Fourier transform (FT) is limited by the finite propagation time. We apply ESPRIT, which exploits the rotational invariance of the signal subspace obtained by singular value decomposition (SVD), to short-time dipole responses. The excitation energies and damping rates are obtained from the one-step time shift of the subspace by total least squares, and the amplitudes by least-squares fitting. Since the lines are well separated, each can be given the width of its own damping rate. The retained rank must be chosen appropriately: if too small, lines disappear or merge; if too large, noise is taken up as spurious lines. The rank needed depends on the energy range of interest, and the choice is checked by the reproduction of the original dipole moment, which is limited by the data length. ESPRIT and the FT are applied to the same data. For ethylene and the acenes from benzene to tetracene, ESPRIT with 5000 steps reproduced the lowest bright lines of a 20000-step FT reference within 0.01 eV. In the $y$ component of ethylene, two lines 0.62 eV apart were separated by ESPRIT (rank 256) with 4000 and 5000 steps, whereas the FT required 6000. The resolution has a lower limit set by noise, which hardly depends on the rank. When two lines with a known spacing were added to the actual response, ESPRIT with 5000 steps separated lines 0.11 eV apart, which is close to this limit, whereas the FT required 0.68 eV. With 1000 steps, the lowest bright line was found within 0.09 eV, but not reliably at all ranks, and close lines were not separated.</p>
+      
+
+      
+      
+
+      
+
+      
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2026-12-29</dd></div>
+        <div><dt>Rank</dt><dd>#0 · 0.0000</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 2612.46742v1</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+      </ul>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/2612.46742v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-propulsion-engines-site/">
+          <img class="mark" src="/research-forge-propulsion-engines-site/assets/logos/propulsion-engines.svg" alt="" width="28" height="28">
+          <span>Research Forge — Propulsion &amp; Engines</span>
+        </a>
+        <p>Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.</p>
+        <p class="muted">Week 2026-W53 · 427 papers · 9 topics · 10 prototypes · 13 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-propulsion-engines-site/papers/">Papers</a><a href="/research-forge-propulsion-engines-site/topics/">Topics</a><a href="/research-forge-propulsion-engines-site/radar/">Code Radar</a><a href="/research-forge-propulsion-engines-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-propulsion-engines-site/library/">Datasets &amp; tools</a><a href="/research-forge-propulsion-engines-site/issues/">Weekly Letter</a><a href="/research-forge-propulsion-engines-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-propulsion-engines-site/llms.txt">llms.txt</a><a href="/research-forge-propulsion-engines-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-propulsion-engines-site/api/v1/index.json">JSON API</a><a href="/research-forge-propulsion-engines-site/feed.xml">RSS</a><a href="/research-forge-propulsion-engines-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-propulsion-engines-site/assets/site.js" defer></script>
+</body>
+</html>

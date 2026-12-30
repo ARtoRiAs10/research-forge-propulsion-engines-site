@@ -30,7 +30,7 @@
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 18,
+      "count": 21,
       "paper_ids": [
         "2612.30063",
         "2612.30453",
@@ -47,6 +47,9 @@
         "2612.38832",
         "2612.40079",
         "2612.44133",
+        "2612.45444",
+        "2612.46419",
+        "2612.47025",
         "ntrs-19900063590",
         "ntrs-19910012813",
         "ntrs-19950042442"
@@ -93,7 +96,7 @@
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 55,
+      "count": 60,
       "paper_ids": [
         "2612.29949",
         "2612.30063",
@@ -146,6 +149,11 @@
         "2612.44133",
         "2612.44647",
         "2612.44749",
+        "2612.45444",
+        "2612.46444",
+        "2612.46955",
+        "2612.47025",
+        "2612.47107",
         "ntrs-19900016854",
         "ntrs-19910012813",
         "ntrs-19910021867",
@@ -156,7 +164,7 @@
       "id": "thermodynamic-cycles",
       "name": "Thermodynamic Cycles",
       "description": "Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.",
-      "count": 14,
+      "count": 15,
       "paper_ids": [
         "2612.29885",
         "2612.30459",
@@ -171,7 +179,8 @@
         "2612.36601",
         "2612.38744",
         "2612.38832",
-        "2612.45032"
+        "2612.45032",
+        "2612.45444"
       ]
     },
     {
@@ -219,7 +228,7 @@
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 73,
+      "count": 75,
       "paper_ids": [
         "2612.29767",
         "2612.29779",
@@ -292,6 +301,8 @@
         "2612.44804",
         "2612.44872",
         "2612.44893",
+        "2612.45444",
+        "2612.46989",
         "ntrs-19900016854",
         "ntrs-19910012813"
       ]

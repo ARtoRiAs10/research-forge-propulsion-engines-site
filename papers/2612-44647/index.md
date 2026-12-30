@@ -4,7 +4,7 @@
 - Authors: P Sangeerth, Pushpak Jagtap
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3119
+- Rank: #28 · Score: 0.3081
 - Topics: Engine Control & ML, ICE & Hybrid Powertrains
 
 ## Abstract

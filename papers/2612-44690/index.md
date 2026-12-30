@@ -4,7 +4,7 @@
 - Authors: Amit Joshi, Bastien Maubert, Aniello Murano
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3023
+- Rank: #43 · Score: 0.2986
 - Topics: Engine Control & ML
 
 ## Abstract

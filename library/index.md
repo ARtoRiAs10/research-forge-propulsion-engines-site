@@ -2,7 +2,7 @@
 
 ## Datasets mentioned
 
-- MATH (38 papers)
+- MATH (41 papers)
 - CSI (1 papers)
 - MNIST (1 papers)
 - The (1 papers)

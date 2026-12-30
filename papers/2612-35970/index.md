@@ -4,7 +4,7 @@
 - Authors: Philipp Schlatter, Jie Yao, Daniele Massaro, Fazle Hussain, Ramis Örlü
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #42 · Score: 0.2993
+- Rank: #47 · Score: 0.2959
 - Topics: Engine Control & ML
 
 ## Abstract

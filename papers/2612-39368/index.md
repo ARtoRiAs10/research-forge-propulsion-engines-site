@@ -4,7 +4,7 @@
 - Authors: Tuan H. Nguyen, Kaihong Sun, Enes Suyabatmaz, Raphael F. Ribeiro
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3139
+- Rank: #25 · Score: 0.3104
 - Topics: Engine Control & ML
 
 ## Abstract

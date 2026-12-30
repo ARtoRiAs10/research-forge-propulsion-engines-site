@@ -4,7 +4,7 @@
 - Authors: Riccardo Travaglini, Dimitrios Xevgenos, Kenneth Bruninx
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3043
+- Rank: #38 · Score: 0.3008
 - Topics: ICE & Hybrid Powertrains, Fuel Cells & Hydrogen, Thermodynamic Cycles
 
 ## Abstract

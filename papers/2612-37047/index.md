@@ -4,7 +4,7 @@
 - Authors: Giaan Kler-Young, Flaviano Della Pia, Timo Lebeda, Gábor Csányi, Fabian Berger, Angelos Michaelides
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #7 · Score: 0.3598
+- Rank: #8 · Score: 0.3563
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

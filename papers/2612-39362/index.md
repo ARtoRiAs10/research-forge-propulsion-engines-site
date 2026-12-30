@@ -4,7 +4,7 @@
 - Authors: Francisco A. Delesma, Moritz Leucke, Patrick Rinke, Dorothea Golze
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3030
+- Rank: #39 · Score: 0.2995
 - Topics: Fuel Cells & Hydrogen
 
 ## Abstract

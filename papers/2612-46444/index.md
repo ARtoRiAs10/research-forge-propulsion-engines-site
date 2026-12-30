@@ -1,0 +1,43 @@
+# RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps
+
+- Paper: [2612.46444](https://arxiv.org/abs/2612.46444v1)
+- Authors: Aryama V Murthy, Yashas Kotre, Mukund Hebbar, Maneesh Kumar Singh, Priyesh Shukla
+- Published: 2026-12-29 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #24 · Score: 0.3108
+- Topics: ICE & Hybrid Powertrains
+
+## Abstract
+
+Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model. This coupling, however, makes the drafter difficult to reuse when the target changes. LoRA adaptation shifts these features, and replacing the target can even change their dimensionality. We introduce RelaySpec, a method that adapts a pretrained drafter to a new target by learning a linear transformation of the new target's features, while keeping the drafter's transformer frozen. When transferring a Qwen3-4B drafter to Qwen3-8B with in-domain fitting data, the adapted drafter reaches 94--100\% of native-drafter throughput across math, code, and chat. The reverse transfer, from Qwen3-8B to Qwen3-4B, reaches 88--97\%. A single fit on mixed data reaches 99.4\% of native throughput on Spec-Bench, and across model families, the Qwen3-4B drafter adapted to Llama3.1-8B is 1.83$\times$ faster than autoregressive decoding. On five LoRA-fine-tuned targets, RelaySpec speeds up the unadapted DFlash drafter by 1.40$\times$ on average, and by up to 2.42$\times$ on two further targets. In vLLM serving, one frozen drafter serves Qwen3-4B, a LoRA fine-tune of it and Qwen3-8B together, with 2.91--3.83$\times$ the throughput of autoregressive decoding. RelaySpec also generalizes to EAGLE-3, improving throughput by up to 105\% over the unadapted drafter across three LoRA-fine-tuned targets. RelaySpec adapts an existing drafter with thousands of target-generated trajectories instead of training a new one from scratch, which for DFlash takes roughly 800,000 examples.
+
+## Summary (pipeline, original wording)
+
+- **Problem:** This coupling, however, makes the drafter difficult to reuse when the target changes.
+- **Method:** We introduce RelaySpec, a method that adapts a pretrained drafter to a new target by learning a linear transformation of the new target's features, while keeping the drafter's transformer frozen.
+- **Key result:** Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model.
+- **Claimed novelty:** We introduce RelaySpec, a method that adapts a pretrained drafter to a new target by learning a linear transformation of the new target's features, while keeping the drafter's transformer frozen.
+- **Confidence:** 0.95
+- **Unsupported claims flagged:** none
+- **Assumptions:** Not explicitly stated in the abstract.
+- **Limitations:** This coupling, however, makes the drafter difficult to reuse when the target changes.
+- **Datasets:** MATH
+- **Equations (LaTeX):** $\times$; $\times$; $\times$
+- **Source:** https://arxiv.org/abs/2612.46444v1
+- **Key numbers:**
+  - 4 reported value (B) — When transferring a Qwen3-4B drafter to Qwen3-8B with in-domain fitting data, the adapted drafter reaches 94--100\% of native-drafter throughput across math, code, and chat. (source: https://arxiv.org/abs/2612.46444v1)
+  - 8 reported value (B) — When transferring a Qwen3-4B drafter to Qwen3-8B with in-domain fitting data, the adapted drafter reaches 94--100\% of native-drafter throughput across math, code, and chat. (source: https://arxiv.org/abs/2612.46444v1)
+  - 94 reported value — When transferring a Qwen3-4B drafter to Qwen3-8B with in-domain fitting data, the adapted drafter reaches 94--100\% of native-drafter throughput across math, code, and chat. (source: https://arxiv.org/abs/2612.46444v1)
+  - 100 reported value — When transferring a Qwen3-4B drafter to Qwen3-8B with in-domain fitting data, the adapted drafter reaches 94--100\% of native-drafter throughput across math, code, and chat. (source: https://arxiv.org/abs/2612.46444v1)
+  - 8 reported value (B) — The reverse transfer, from Qwen3-8B to Qwen3-4B, reaches 88--97\%. (source: https://arxiv.org/abs/2612.46444v1)
+  - 4 reported value (B) — The reverse transfer, from Qwen3-8B to Qwen3-4B, reaches 88--97\%. (source: https://arxiv.org/abs/2612.46444v1)
+
+## Buildability
+
+- Method family: None
+- Reproducibility difficulty: 4/5 — baseline: method requires re-implementation from the abstract; +1: no code link found
+- Application potential: 4/5 — baseline: potential for adaptation is plausible but unverified; +1: named datasets found; +1: practical cues: fast
+- Compute: CPU-sufficient prototype; original compute not fully specified in the abstract.
+- Algorithm steps: Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel.; Recent high-performance drafters improve proposal quality by conditioning on intermediate features from the target model.; We introduce RelaySpec, a method that adapts a pretrained drafter to a new target by learning a linear transformation of the new target's features, while keeping the drafter's transformer frozen.; On five LoRA-fine-tuned targets, RelaySpec speeds up the unadapted DFlash drafter by 1.40$\times$ on average, and by up to 2.42$\times$ on two further targets.; RelaySpec also generalizes to EAGLE-3, improving throughput by up to 105\% over the unadapted drafter across three LoRA-fine-tuned targets.
+- Inputs: paper abstract and metadata; dataset: MATH
+- Outputs: measured properties / benchmark results; REPRODUCTION_REPORT.md
