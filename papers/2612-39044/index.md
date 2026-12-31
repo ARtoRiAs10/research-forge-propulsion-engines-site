@@ -4,7 +4,7 @@
 - Authors: Tian Long, Jie Zhang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3030
+- Rank: #45 · Score: 0.2995
 - Topics: Engine Control & ML
 
 ## Abstract

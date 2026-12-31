@@ -4,7 +4,7 @@
 - Authors: Ian Tice
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3135
+- Rank: #32 · Score: 0.3097
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

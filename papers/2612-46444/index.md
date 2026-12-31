@@ -4,7 +4,7 @@
 - Authors: Aryama V Murthy, Yashas Kotre, Mukund Hebbar, Maneesh Kumar Singh, Priyesh Shukla
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #24 · Score: 0.3108
+- Rank: #34 · Score: 0.3070
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Umair Ahmed, Robert Stewart Cant
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3227
+- Rank: #25 · Score: 0.3193
 - Topics: Combustion & Chemical Kinetics, Fuel Cells & Hydrogen
 
 ## Abstract

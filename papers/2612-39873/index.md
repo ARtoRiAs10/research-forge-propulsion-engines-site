@@ -4,7 +4,7 @@
 - Authors: Andrei A. Osiptsov, Alexander N. Osiptsov
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3008
+- Rank: #48 · Score: 0.2974
 - Topics: Heat Transfer
 
 ## Abstract

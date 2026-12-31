@@ -4,7 +4,7 @@
 - Authors: Joseph Yaker, Nicolas Dirnegger
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.3552
+- Rank: #11 · Score: 0.3517
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

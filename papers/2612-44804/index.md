@@ -4,7 +4,7 @@
 - Authors: Soheil Khooyooz, Jacque Wernicke, Chibueze Elesulam Peter, Moritz Jakob, Mostafa Haghi, Nima Taherinejad
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3032
+- Rank: #46 · Score: 0.2995
 - Topics: Engine Control & ML
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Zongxi Liu, Hongyang Du, Kaibin Huang, Dong In Kim
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3549
+- Rank: #12 · Score: 0.3515
 - Topics: Engine Control & ML
 
 ## Abstract

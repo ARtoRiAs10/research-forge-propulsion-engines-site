@@ -30,7 +30,7 @@
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 21,
+      "count": 25,
       "paper_ids": [
         "2612.30063",
         "2612.30453",
@@ -50,6 +50,10 @@
         "2612.45444",
         "2612.46419",
         "2612.47025",
+        "2612.47821",
+        "2612.47895",
+        "2612.48141",
+        "2612.48558",
         "ntrs-19900063590",
         "ntrs-19910012813",
         "ntrs-19950042442"
@@ -59,7 +63,7 @@
       "id": "rocket-jet-propulsion",
       "name": "Rocket & Jet Propulsion",
       "description": "Nozzles, thrust chambers, air-breathing and rocket engines.",
-      "count": 11,
+      "count": 12,
       "paper_ids": [
         "2612.29885",
         "2612.30877",
@@ -67,6 +71,7 @@
         "2612.35050",
         "2612.38855",
         "2612.44749",
+        "2612.48058",
         "ntrs-19900016854",
         "ntrs-19900063590",
         "ntrs-19910021867",
@@ -78,7 +83,7 @@
       "id": "electric-propulsion",
       "name": "Electric Propulsion",
       "description": "Ion and Hall thrusters, plasma propulsion, power processing.",
-      "count": 10,
+      "count": 12,
       "paper_ids": [
         "2612.29918",
         "2612.30017",
@@ -89,14 +94,16 @@
         "2612.36684",
         "2612.37420",
         "2612.38734",
-        "2612.40455"
+        "2612.40455",
+        "2612.48764",
+        "2612.48872"
       ]
     },
     {
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 60,
+      "count": 63,
       "paper_ids": [
         "2612.29949",
         "2612.30063",
@@ -154,6 +161,9 @@
         "2612.46955",
         "2612.47025",
         "2612.47107",
+        "2612.48141",
+        "2612.48785",
+        "2612.48872",
         "ntrs-19900016854",
         "ntrs-19910012813",
         "ntrs-19910021867",
@@ -187,13 +197,14 @@
       "id": "heat-transfer",
       "name": "Heat Transfer",
       "description": "Conduction, convection, radiation, cooling and thermal management.",
-      "count": 6,
+      "count": 7,
       "paper_ids": [
         "2612.36589",
         "2612.37625",
         "2612.39873",
         "2612.43983",
         "2612.44749",
+        "2612.47895",
         "ntrs-20040053551"
       ]
     },
@@ -201,7 +212,7 @@
       "id": "fuel-cells-hydrogen",
       "name": "Fuel Cells & Hydrogen",
       "description": "Fuel cell systems, electrolysis, hydrogen storage and combustion.",
-      "count": 19,
+      "count": 21,
       "paper_ids": [
         "2612.30060",
         "2612.30432",
@@ -221,14 +232,16 @@
         "2612.39362",
         "2612.39644",
         "2612.41369",
-        "2612.44818"
+        "2612.44818",
+        "2612.47524",
+        "2612.49024"
       ]
     },
     {
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 75,
+      "count": 77,
       "paper_ids": [
         "2612.29767",
         "2612.29779",
@@ -303,6 +316,8 @@
         "2612.44893",
         "2612.45444",
         "2612.46989",
+        "2612.48141",
+        "2612.48239",
         "ntrs-19900016854",
         "ntrs-19910012813"
       ]

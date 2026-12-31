@@ -1,0 +1,16 @@
+# Quantum virial coefficients of atoms and molecules from a diagrammatic expansion
+
+- Paper: [2612.48450](https://arxiv.org/abs/2612.48450v1)
+- Authors: Giovanni Garberoglio, Robert Hellmann
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We extend the hypertree expansion of Hellmann and Bich for the $n$th virial coefficient $B_n$ to quantum systems, using the path-integral formulation with Boltzmann statistics. Our quantum generalization reduces to a sum over the proper colorings of the clusters (hyperedges) that make up the Hellmann-Bich diagrams, where each color represents an independent ring polymer realization. We evaluate this sum efficiently with a tree recursion that introduces no catastrophic cancellation. The method applies at any order to atoms and to rigid and flexible molecules; it neglects only exchange effects, which matter for helium and hydrogen below about 8 K and 10 K, respectively. Using state-of-the-art two-, three-, and four-body potentials, we compute path-integral and semiclassical values of $B_4$-$B_7$ for ${}^4$He and of $B_5$ and $B_6$ for natural neon. Additionally, we report semiclassical values of $B_8$ for ${}^4$He. The four-body contribution is not included in the values of $B_6$-$B_8$ for ${}^4$He. The semiclassical approximation is adequate for neon, but fails for helium below about 120 K for $B_4$, 270 K for $B_5$, and 500 K for $B_6$, and shows deviations of about 1\% up to at least 1000 K for $B_7$. Our results agree with literature values of $B_4$, $B_5$, and $B_7$ for helium, but show a significant discrepancy for $B_6$.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

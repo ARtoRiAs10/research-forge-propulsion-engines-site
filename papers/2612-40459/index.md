@@ -4,7 +4,7 @@
 - Authors: Sadman Sakib, Shamsun Nahar Edib, Md Zahidul Islam
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3023
+- Rank: #47 · Score: 0.2989
 - Topics: Engine Control & ML
 
 ## Abstract

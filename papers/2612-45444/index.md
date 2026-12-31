@@ -4,7 +4,7 @@
 - Authors: Vincent Bezold, Nathanael Weckerlein, Felix Schnell, Alexander Sauer
 - Published: 2026-12-28 · Venue: 2025 6th International Conference on Clean and Green Energy Engineering (CGEE), IEEE, pp. 95-99, 2025
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.3861
+- Rank: #5 · Score: 0.3824
 - Topics: Engine Control & ML, Turbomachinery, Thermodynamic Cycles, ICE & Hybrid Powertrains
 
 ## Abstract

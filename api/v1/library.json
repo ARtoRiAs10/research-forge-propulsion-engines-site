@@ -4,7 +4,11 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 41
+        "count": 49
+      },
+      {
+        "name": "AG News",
+        "count": 1
       },
       {
         "name": "CSI",

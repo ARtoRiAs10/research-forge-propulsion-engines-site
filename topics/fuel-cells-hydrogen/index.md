@@ -15,9 +15,11 @@ Fuel cell systems, electrolysis, hydrogen storage and combustion.
 - [Retrospective Deep-Learning Analysis of Ammonia Kinetic Models Reveals a Convergent Kinetic Backbone](/research-forge-propulsion-engines-site/papers/2612-36789/index.md) — score 0.288
 - [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](/research-forge-propulsion-engines-site/papers/2612-37350/index.md) — score 0.286
 - [Measurement of elastohydrodynamic adhesion in normal lubrication](/research-forge-propulsion-engines-site/papers/2612-37401/index.md) — score 0.283
-- [Economised open path integrals for nuclear momentum distributions](/research-forge-propulsion-engines-site/papers/2612-37703/index.md) — score 0.306
-- [Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure](/research-forge-propulsion-engines-site/papers/2612-38744/index.md) — score 0.301
-- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-propulsion-engines-site/papers/2612-39362/index.md) — score 0.300
-- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-propulsion-engines-site/papers/2612-39644/index.md) — score 0.331
-- [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-propulsion-engines-site/papers/2612-41369/index.md) — score 0.323
-- [Nuclear-scale metric captures multiscale bonding and spin-selective core-hole relaxation in many-electron wavefunctions](/research-forge-propulsion-engines-site/papers/2612-44818/index.md) — score 0.307
+- [Economised open path integrals for nuclear momentum distributions](/research-forge-propulsion-engines-site/papers/2612-37703/index.md) — score 0.303
+- [Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure](/research-forge-propulsion-engines-site/papers/2612-38744/index.md) — score 0.297
+- [Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks](/research-forge-propulsion-engines-site/papers/2612-39362/index.md) — score 0.296
+- [A Stable Aqueous Silver/Silver Chloride Reference Electrode with an Operational Temperature Window from 233K to 353K for Extreme Environments and Space Applications](/research-forge-propulsion-engines-site/papers/2612-39644/index.md) — score 0.328
+- [Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures](/research-forge-propulsion-engines-site/papers/2612-41369/index.md) — score 0.319
+- [Nuclear-scale metric captures multiscale bonding and spin-selective core-hole relaxation in many-electron wavefunctions](/research-forge-propulsion-engines-site/papers/2612-44818/index.md) — score 0.304
+- [How dissipative can Oldroyd-B?](/research-forge-propulsion-engines-site/papers/2612-47524/index.md) — score 0.307
+- [Considering the Contracted Schrödinger Equation for modeling the Probability Density Function. Application to the H and He atoms based on a mathematical methodology which involves the Laguerre functions](/research-forge-propulsion-engines-site/papers/2612-49024/index.md) — score 0.335

@@ -4,7 +4,7 @@
 - Authors: Luisa Schuhmacher, Georgios Mystriotis, Robbert Beerten, Achiel Colpaert, Qing Zhang, Hazem Sallouha Sofie Pollin
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3056
+- Rank: #43 · Score: 0.3022
 - Topics: Engine Control & ML
 
 ## Abstract

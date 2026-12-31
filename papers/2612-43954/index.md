@@ -4,7 +4,7 @@
 - Authors: Zablon Ombiro
 - Published: 2026-12-27 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3736
+- Rank: #7 · Score: 0.3699
 - Topics: Engine Control & ML
 
 ## Abstract

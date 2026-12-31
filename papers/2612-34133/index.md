@@ -4,7 +4,7 @@
 - Authors: Yahya Saleh, Álvaro Fernández Corral, Emil Vogt, Andrey Yachmenev
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3492
+- Rank: #14 · Score: 0.3459
 - Topics: Engine Control & ML
 
 ## Abstract
