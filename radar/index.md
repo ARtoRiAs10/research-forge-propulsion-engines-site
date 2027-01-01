@@ -2,9 +2,11 @@
 
 Related repositories linked from screened papers.
 
+- [https://github.com/GriRes/GRIP](https://github.com/GriRes/GRIP) — from [Admission Region of Periodic AI Training Loads: Analytical Boundary in Amplitude and Frequency (Long Version)](/research-forge-propulsion-engines-site/papers/2612-50220/index.md)
 - [https://github.com/fedefirefox/AUQChem](https://github.com/fedefirefox/AUQChem) — from [Agentic quantum chemistry for predicting ultrafast molecular observables](/research-forge-propulsion-engines-site/papers/2612-30509/index.md)
 - [https://github.com/teleanuflorin/closed-loop-nmr](https://github.com/teleanuflorin/closed-loop-nmr) — from [Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments](/research-forge-propulsion-engines-site/papers/2612-48764/index.md)
 - [https://github.com/fazlurnu/MixedVarLSE](https://github.com/fazlurnu/MixedVarLSE) — from [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-propulsion-engines-site/papers/2612-39707/index.md)
+- [https://github.com/arthur-fyon/CDC_2027_Fyon](https://github.com/arthur-fyon/CDC_2027_Fyon) — from [Designing Bursting Types on the Nyquist Plot](/research-forge-propulsion-engines-site/papers/2612-50623/index.md)
 - [https://github.com/lukaswittmann/libhdme](https://github.com/lukaswittmann/libhdme) — from [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-propulsion-engines-site/papers/2612-38734/index.md)
 - [https://github.com/LlIishang/femoco-rc](https://github.com/LlIishang/femoco-rc) — from [New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis](/research-forge-propulsion-engines-site/papers/2612-39749/index.md)
 - [https://github.com/NACHN/Potato](https://github.com/NACHN/Potato) — from [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md)

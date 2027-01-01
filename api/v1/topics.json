@@ -30,7 +30,7 @@
       "id": "turbomachinery",
       "name": "Turbomachinery",
       "description": "Turbines, compressors, fans and blade aerodynamics.",
-      "count": 25,
+      "count": 28,
       "paper_ids": [
         "2612.30063",
         "2612.30453",
@@ -54,6 +54,9 @@
         "2612.47895",
         "2612.48141",
         "2612.48558",
+        "2612.50353",
+        "2612.50623",
+        "2612.51110",
         "ntrs-19900063590",
         "ntrs-19910012813",
         "ntrs-19950042442"
@@ -103,7 +106,7 @@
       "id": "ice-hybrid",
       "name": "ICE & Hybrid Powertrains",
       "description": "Internal combustion engines, hybrid and electrified powertrains.",
-      "count": 63,
+      "count": 65,
       "paper_ids": [
         "2612.29949",
         "2612.30063",
@@ -164,6 +167,8 @@
         "2612.48141",
         "2612.48785",
         "2612.48872",
+        "2612.50327",
+        "2612.51110",
         "ntrs-19900016854",
         "ntrs-19910012813",
         "ntrs-19910021867",
@@ -174,7 +179,7 @@
       "id": "thermodynamic-cycles",
       "name": "Thermodynamic Cycles",
       "description": "Brayton, Rankine, Otto, Diesel, combined cycles and efficiency.",
-      "count": 15,
+      "count": 16,
       "paper_ids": [
         "2612.29885",
         "2612.30459",
@@ -190,14 +195,15 @@
         "2612.38744",
         "2612.38832",
         "2612.45032",
-        "2612.45444"
+        "2612.45444",
+        "2612.49746"
       ]
     },
     {
       "id": "heat-transfer",
       "name": "Heat Transfer",
       "description": "Conduction, convection, radiation, cooling and thermal management.",
-      "count": 7,
+      "count": 9,
       "paper_ids": [
         "2612.36589",
         "2612.37625",
@@ -205,6 +211,8 @@
         "2612.43983",
         "2612.44749",
         "2612.47895",
+        "2612.49967",
+        "2612.50843",
         "ntrs-20040053551"
       ]
     },
@@ -241,7 +249,7 @@
       "id": "engine-control-ml",
       "name": "Engine Control & ML",
       "description": "Engine control, estimation, diagnostics and learned surrogates.",
-      "count": 77,
+      "count": 82,
       "paper_ids": [
         "2612.29767",
         "2612.29779",
@@ -318,6 +326,11 @@
         "2612.46989",
         "2612.48141",
         "2612.48239",
+        "2612.49596",
+        "2612.49887",
+        "2612.49967",
+        "2612.50220",
+        "2612.50752",
         "ntrs-19900016854",
         "ntrs-19910012813"
       ]

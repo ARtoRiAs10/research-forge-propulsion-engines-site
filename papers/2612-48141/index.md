@@ -4,7 +4,7 @@
 - Authors: Heng Shi, Tianyu Gao, Longjie Gao, Minchi Kuang, Jihong Zhu
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3266
+- Rank: #26 · Score: 0.3228
 - Topics: Engine Control & ML, Turbomachinery, ICE & Hybrid Powertrains
 
 ## Abstract

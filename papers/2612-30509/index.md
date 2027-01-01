@@ -4,7 +4,7 @@
 - Authors: Federico Vismarra, Antonio Picón, Sebastian Mai, Marc Alias-Rodriguez, David Cesar, Leticia González, Hans Jakob Wörner, James P. Cryan
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #17 · Score: 0.3401
+- Rank: #19 · Score: 0.3370
 - Topics: Turbomachinery
 
 ## Abstract

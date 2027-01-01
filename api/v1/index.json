@@ -2,14 +2,14 @@
   "name": "Research Forge — Propulsion & Engines",
   "domain": "propulsion-engines",
   "description": "Propulsion and engine research: combustion and chemical kinetics, turbomachinery, rocket and jet propulsion, electric propulsion, ICE and hybrid powertrains, thermodynamic cycles, heat transfer, fuel cells and hydrogen, engine control and ML.",
-  "updated": "2026-12-31",
-  "build": "2026-12-31T14:54:55.335561+00:00",
+  "updated": "2027-01-01",
+  "build": "2027-01-01T15:20:27.210821+00:00",
   "counts": {
-    "papers": 487,
+    "papers": 547,
     "topics": 9,
     "prototypes": 10,
     "issues": 2,
-    "repos": 15
+    "repos": 17
   },
   "endpoints": {
     "papers": "/research-forge-propulsion-engines-site/api/v1/papers.json",

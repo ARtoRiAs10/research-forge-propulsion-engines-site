@@ -4,7 +4,7 @@
 - Authors: A. Lazarian
 - Published: 2026-12-27 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3227
+- Rank: #30 · Score: 0.3191
 - Topics: Heat Transfer
 
 ## Abstract

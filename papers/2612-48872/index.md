@@ -4,7 +4,7 @@
 - Authors: Anna Roccaforte, Ehsan Shakerinasab, Clara Zaccaria, Chiara Guidolin, Riccardo Fiorotto, Giacomo Cogo, Claudia Longo, Boris Kalinic, Alessandro Patelli, Filippo Pisano
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #38 · Score: 0.3050
+- Rank: #49 · Score: 0.3012
 - Topics: Electric Propulsion, ICE & Hybrid Powertrains
 
 ## Abstract

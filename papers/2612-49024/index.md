@@ -4,7 +4,7 @@
 - Authors: J. E. Pérez, D. G. Zaccari, A. T. Soltermann
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #18 · Score: 0.3350
+- Rank: #20 · Score: 0.3313
 - Topics: Fuel Cells & Hydrogen
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Benedikt Barthel Sorensen
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #19 · Score: 0.3294
+- Rank: #23 · Score: 0.3256
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

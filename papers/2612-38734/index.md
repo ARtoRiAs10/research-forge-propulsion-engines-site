@@ -4,7 +4,7 @@
 - Authors: Lukas Wittmann
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #15 · Score: 0.3456
+- Rank: #17 · Score: 0.3422
 - Topics: ICE & Hybrid Powertrains, Engine Control & ML, Electric Propulsion
 
 ## Abstract

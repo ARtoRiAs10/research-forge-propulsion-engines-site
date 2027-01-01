@@ -4,7 +4,7 @@
 - Authors: Z. Liu, S. H. Lui, M. Phaneuf, F. G. Roque, P. Mojabi
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3143
+- Rank: #39 · Score: 0.3105
 - Topics: Turbomachinery
 
 ## Abstract
