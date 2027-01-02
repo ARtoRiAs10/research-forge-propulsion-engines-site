@@ -4,7 +4,7 @@
 - Authors: Dieter Bothe, Matthias Niethammer, Günter Brenn
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #21 · Score: 0.3307
+- Rank: #21 · Score: 0.3269
 - Topics: Engine Control & ML
 
 ## Abstract

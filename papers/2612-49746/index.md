@@ -4,7 +4,7 @@
 - Authors: Raihan Khan Akash
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #35 · Score: 0.3127
+- Rank: #35 · Score: 0.3090
 - Topics: Thermodynamic Cycles
 
 ## Abstract

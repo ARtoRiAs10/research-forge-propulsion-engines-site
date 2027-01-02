@@ -4,7 +4,7 @@
 - Authors: Liding Zhang, Jiawen Hu, Teng Sun, Fan Wu, Zhenshan Bing, Jian Huang, Zhonghua Miao, Alois Knoll
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #46 · Score: 0.3021
+- Rank: #46 · Score: 0.2987
 - Topics: Electric Propulsion
 
 ## Abstract

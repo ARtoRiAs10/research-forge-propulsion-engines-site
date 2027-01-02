@@ -4,7 +4,7 @@
 - Authors: Yang Zhang
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #32 · Score: 0.3157
+- Rank: #32 · Score: 0.3120
 - Topics: Turbomachinery, Heat Transfer
 
 ## Abstract

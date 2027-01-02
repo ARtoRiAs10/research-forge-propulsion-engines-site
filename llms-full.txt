@@ -804,14 +804,6 @@ This work demonstrates broadband near-perfect microwave absorption in non-ground
 
 Summary: The optimized structures outperform homogeneous slabs of equivalent thickness despite containing less lossy material, while retaining the possibility of out-of-band transmission.
 
-## Sensor Redundancy Expands the Regulation Region Over a Gaussian Feedback MAC
-URL: https://arxiv.org/abs/2612.48239v1
-Page: /papers/2612-48239/index.md
-
-We study how sensor redundancy affects the regulation of an $N$-dimensional linear system. Sensors communicate with a remote controller over a shared Gaussian multiple-access channel with feedback under a total transmit power budget $P$. We show that adding any one sensor to a collectively observable set strictly expands its regulation region. For any two collectively observable sensor sets $\mathcal I$ and $\mathcal J$, the ratio of their required transmit powers approaches $|\mathcal J|/|\mathcal I|$ as the target root-mean-square (RMS) regulation exponent tends to infinity. For the same power budget $P$, the difference between their optimal RMS regulation exponents approaches $\frac{1}{2N}\log_2(|\mathcal I|/|\mathcal J|)$ bits per slot as $P\to\infty$. We derive a lower bound on the required transmit power using mutual information and show that approaching this bound requires nearly identical channel inputs. We propose a periodic feedback coding and deadbeat control scheme that asymptotically achieves this bound even when the sensors have no observable state component in common.
-
-Summary: For the same power budget $P$, the difference between their optimal RMS regulation exponents approaches $\frac{1}{2N}\log_2(|\mathcal I|/|\mathcal J|)$ bits per slot as $P\to\infty$.
-
 ## Nuclear-scale metric captures multiscale bonding and spin-selective core-hole relaxation in many-electron wavefunctions
 URL: https://arxiv.org/abs/2612.44818v1
 Page: /papers/2612-44818/index.md
@@ -819,6 +811,14 @@ Page: /papers/2612-44818/index.md
 Dynamic Voronoi Metropolis sampling (DVMS) partitions many-electron wavefunctions into real-space bonding motifs, but its Euclidean metric mixes compact cores with diffuse valence shells and compresses outer shells. Here we introduce a nuclear-scale metric (NSM) that maps near-nuclear logarithmic radii onto orthogonal core channels and transitions smoothly to a scale-invariant valence space. Across 21 main-group and $3d$ transition-metal systems, NSM-DVMS confines heavy-atom cores to their host nuclei, produces spherical $4s$ shells, and reveals $0.6$--$5.6\%$ correlation-driven $4s$ contraction. Paired with two-cell sampling, it extracts mirror-conjugate localized core holes from inversion-symmetric $\mathrm{N}_2^+$ ($1s^{-1}$) eigenstates. Core--valence exchange with the unpaired $1s$ electron differentiates the spin channels, yielding a spin-fractional bond order ($\mathrm{BO} = 2.5$) despite matching the total valence screening of closed-shell $\mathrm{NO}^+$. In $\mathrm{CO}^+$, $\mathrm{C}\ 1s$ ionization retains a triple bond ($\mathrm{BO} = 3.0$) whereas $\mathrm{O}\ 1s$ ionization yields a polar double bond ($\mathrm{BO} = 2.0$), following the measured bond-length ordering.
 
 Summary: Across 21 main-group and $3d$ transition-metal systems, NSM-DVMS confines heavy-atom cores to their host nuclei, produces spherical $4s$ shells, and reveals $0.6$--$5.6\%$ correlation-driven $4s$ contraction.
+
+## Sensor Redundancy Expands the Regulation Region Over a Gaussian Feedback MAC
+URL: https://arxiv.org/abs/2612.48239v1
+Page: /papers/2612-48239/index.md
+
+We study how sensor redundancy affects the regulation of an $N$-dimensional linear system. Sensors communicate with a remote controller over a shared Gaussian multiple-access channel with feedback under a total transmit power budget $P$. We show that adding any one sensor to a collectively observable set strictly expands its regulation region. For any two collectively observable sensor sets $\mathcal I$ and $\mathcal J$, the ratio of their required transmit powers approaches $|\mathcal J|/|\mathcal I|$ as the target root-mean-square (RMS) regulation exponent tends to infinity. For the same power budget $P$, the difference between their optimal RMS regulation exponents approaches $\frac{1}{2N}\log_2(|\mathcal I|/|\mathcal J|)$ bits per slot as $P\to\infty$. We derive a lower bound on the required transmit power using mutual information and show that approaching this bound requires nearly identical channel inputs. We propose a periodic feedback coding and deadbeat control scheme that asymptotically achieves this bound even when the sensors have no observable state component in common.
+
+Summary: For the same power budget $P$, the difference between their optimal RMS regulation exponents approaches $\frac{1}{2N}\log_2(|\mathcal I|/|\mathcal J|)$ bits per slot as $P\to\infty$.
 
 ## Machine learning interatomic potentials for electrochemistry: Merging GRACE with ACKS2 charge equilibration
 URL: https://arxiv.org/abs/2612.30432v1
@@ -860,14 +860,6 @@ We study the client drift issue in the federated LQR problem with heterogeneous 
 
 Summary: To our knowledge, these are the first global convergence results that address client drift in federated LQR.
 
-## Anisotropic planetary fluids
-URL: https://arxiv.org/abs/2612.47107v1
-Page: /papers/2612-47107/index.md
-
-We develop mathematical models of planetary fluids based on rational continuum mechanics. To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$. We derive thermodynamically consistent anisotropic viscous stress tensors and heat fluxes for both incompressible and compressible fluids, and we identify novel viscosity mechanisms not present in the ad hoc modifications. We then use the resulting anisotropic fluid models to formulate free boundary problems with shallow layers of fluid lying above a rigid rotating planetary body, with shallowness measured by a dimensionless parameter $\varepsilon >0$. To evaluate formal asymptotic limits as $\varepsilon\to 0$, we pull the free boundary problems back to a fixed vector bundle over an $\varepsilon$-independent domain. The limits split into three distinct regimes. Regimes (I) and (II) yield geometric PDE systems governed by covariant differential operators over the curved planetary surface: (I) an $O(1)$ gravity limit produces a system in which the free surface does not contribute a hydrostatic bulk force, while (II) an $O(\varepsilon^{-1})$ gravity limit over a gravitational equipotential restores this bulk contribution. Regime (III) executes a localized expanding-geometry limit over an effective geopotential surface, collapsing the geometric operators to recover a generalized Euclidean primitive system with an $f$-plane Coriolis approximation. Across all three limits, the free boundary formulation avoids the depth-integrated horizontal constraints and nonlocal Lagrange multipliers inherent to rigid lid models.
-
-Summary: To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$.
-
 ## Economised open path integrals for nuclear momentum distributions
 URL: https://arxiv.org/abs/2612.37703v1
 Page: /papers/2612-37703/index.md
@@ -875,6 +867,14 @@ Page: /papers/2612-37703/index.md
 We extend the economised path integral approach to the calculation of quantum momentum distributions using open paths. The internal normal-mode frequencies of the open path are determined by jointly fitting its harmonic mean-square radius of gyration and end-to-end variance over the range of physical frequencies of the system of interest. The construction retains the open-chain normal-mode transformation and the standard estimators of the Trotter open path integral, preserving the symmetry of the open chain polymer spring matrix exactly. The resulting harmonic fitting errors decrease substantially faster with bead number than those obtained using Trotter frequencies over the range examined. We test the method on a one-dimensional quartic oscillator and on proton momentum distributions in hexagonal ice at $271\,\mathrm{K}$. For the quartic oscillator, 8 Eco beads give agreement with a diagonalisation benchmark comparable to that obtained with 32 Trotter beads. For hexagonal ice, the 16-bead Eco distribution closely follows the converged 64-bead Trotter momentum distribution. Using a machine-learned interatomic potential, we apply the method to water confined in MOF-801 and to the ferroelectric material potassium dihydrogen phosphate (KDP). These applications find little impact of water crowding on the radial proton momentum distribution in MOF-801 and no evidence of a secondary maximum in the momentum profile along the hydrogen bond in KDP.
 
 Summary: We test the method on a one-dimensional quartic oscillator and on proton momentum distributions in hexagonal ice at $271\,\mathrm{K}$.
+
+## Anisotropic planetary fluids
+URL: https://arxiv.org/abs/2612.47107v1
+Page: /papers/2612-47107/index.md
+
+We develop mathematical models of planetary fluids based on rational continuum mechanics. To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$. We derive thermodynamically consistent anisotropic viscous stress tensors and heat fluxes for both incompressible and compressible fluids, and we identify novel viscosity mechanisms not present in the ad hoc modifications. We then use the resulting anisotropic fluid models to formulate free boundary problems with shallow layers of fluid lying above a rigid rotating planetary body, with shallowness measured by a dimensionless parameter $\varepsilon >0$. To evaluate formal asymptotic limits as $\varepsilon\to 0$, we pull the free boundary problems back to a fixed vector bundle over an $\varepsilon$-independent domain. The limits split into three distinct regimes. Regimes (I) and (II) yield geometric PDE systems governed by covariant differential operators over the curved planetary surface: (I) an $O(1)$ gravity limit produces a system in which the free surface does not contribute a hydrostatic bulk force, while (II) an $O(\varepsilon^{-1})$ gravity limit over a gravitational equipotential restores this bulk contribution. Regime (III) executes a localized expanding-geometry limit over an effective geopotential surface, collapsing the geometric operators to recover a generalized Euclidean primitive system with an $f$-plane Coriolis approximation. Across all three limits, the free boundary formulation avoids the depth-integrated horizontal constraints and nonlocal Lagrange multipliers inherent to rigid lid models.
+
+Summary: To incorporate the direction-dependent viscosity effects observed in shallow geophysical flows without relying on ad hoc modifications to the Navier-Stokes system, we model the fluid as a material continuum with an effective local symmetry group given by $O_n(3) = \{R \in O(3) \mid Rn = n \}$, the stabilizer of the planetary surface normal $n$.
 
 ## Effects of Rotor Speed Modulation on Hydraulic Performance and Internal Flow Structures in a Centrifugal Left Ventricular Assist Device
 URL: https://arxiv.org/abs/2612.47025v1
@@ -924,14 +924,6 @@ This paper develops sparsity-promoting model predictive control (MPC) for redist
 
 Summary: Starting from a conventional minimum-time formulation, we introduce an $\ell_1$-regularized objective to promote balancing commands with fewer active links.
 
-## Symplectic Kernel Polynomial Method for Large Polaritonic Systems
-URL: https://arxiv.org/abs/2612.39368v1
-Page: /papers/2612-39368/index.md
-
-Simulating molecular disorder and multimode light-matter coupling often requires large polaritonic models for which direct symplectic diagonalization is computationally prohibitive. In this work, we introduce the Symplectic Kernel Polynomial Method (Symp-KPM) to efficiently compute spectral observables, such as projected local densities of states (LDOSs) and generalized participation ratios (GPRs), for large quadratic bosonic systems. By combining Symp-KPM with the nonuniform fast Fourier transform, we achieve quasi-linear computational cost and linear memory scaling at fixed spectral resolution. We demonstrate this scalability by computing LDOSs and GPRs for 600,000 vibrational modes coupled to approximately 600,000 photonic modes in 35 minutes on two NVIDIA A100 GPUs. Applied to an equimolar mixture of $\mathrm{W(CO)}_6$ and $\mathrm{W}({}^{13}\mathrm{CO})_6$ in a multimode Fabry--Pérot cavity, Symp-KPM resolves the lower-, middle-, and upper-polariton bands and reveals how microcavity tuning controls their spectral extent while energetic disorder drives localization near the bare vibrational resonances. These developments enable efficient spectral and delocalization analyses of mesoscopic light-matter systems and provide a foundation for broader applications to general quadratic bosonic Hamiltonians.
-
-Summary: By combining Symp-KPM with the nonuniform fast Fourier transform, we achieve quasi-linear computational cost and linear memory scaling at fixed spectral resolution.
-
 ## A massive MIMO-based CSI Dataset for Wireless UE Tracking
 URL: https://arxiv.org/abs/2612.40084v1
 Page: /papers/2612-40084/index.md
@@ -939,6 +931,14 @@ Page: /papers/2612-40084/index.md
 Channel State Information (CSI) obtained from massive Multiple-Input Multiple-Output (MIMO) systems has emerged as a valuable source of information for localization, tracking, and wireless sensing applications. Recent advances in machine learning have increased the demand for realistic and accurately labeled CSI datasets that enable the development and benchmarking of data-driven tracking algorithms. This paper presents a new massive MIMO CSI dataset for User Equipment (UE) tracking collected using the 64-antenna KU Leuven massive MIMO testbed and a motion-capture system providing accurate ground-truth positions. The dataset comprises measurements in three indoor room layouts with varying obstruction levels and includes static, robotic, human-carried, and multi-user scenarios. Mobile measurements contain both structured robot trajectories and natural human movement patterns with varying speeds. Each experiment is repeated three times to facilitate reproducible evaluation and robustness analysis. In total, the dataset contains over 45 minutes of synchronized CSI and position measurements. The combination of controlled obstacle layouts, multiple UE types, multi-user experiments, and motion-capture ground truth makes the dataset a valuable benchmark for CSI-based localization, tracking, sensing, and machine learning research.
 
 Summary: Recent advances in machine learning have increased the demand for realistic and accurately labeled CSI datasets that enable the development and benchmarking of data-driven tracking algorithms.
+
+## Symplectic Kernel Polynomial Method for Large Polaritonic Systems
+URL: https://arxiv.org/abs/2612.39368v1
+Page: /papers/2612-39368/index.md
+
+Simulating molecular disorder and multimode light-matter coupling often requires large polaritonic models for which direct symplectic diagonalization is computationally prohibitive. In this work, we introduce the Symplectic Kernel Polynomial Method (Symp-KPM) to efficiently compute spectral observables, such as projected local densities of states (LDOSs) and generalized participation ratios (GPRs), for large quadratic bosonic systems. By combining Symp-KPM with the nonuniform fast Fourier transform, we achieve quasi-linear computational cost and linear memory scaling at fixed spectral resolution. We demonstrate this scalability by computing LDOSs and GPRs for 600,000 vibrational modes coupled to approximately 600,000 photonic modes in 35 minutes on two NVIDIA A100 GPUs. Applied to an equimolar mixture of $\mathrm{W(CO)}_6$ and $\mathrm{W}({}^{13}\mathrm{CO})_6$ in a multimode Fabry--Pérot cavity, Symp-KPM resolves the lower-, middle-, and upper-polariton bands and reveals how microcavity tuning controls their spectral extent while energetic disorder drives localization near the bare vibrational resonances. These developments enable efficient spectral and delocalization analyses of mesoscopic light-matter systems and provide a foundation for broader applications to general quadratic bosonic Hamiltonians.
+
+Summary: By combining Symp-KPM with the nonuniform fast Fourier transform, we achieve quasi-linear computational cost and linear memory scaling at fixed spectral resolution.
 
 ## PSC: A Communication-Efficient and Scalable Decentralized Coordination Framework for Multi-Agent Systems
 URL: https://arxiv.org/abs/2612.44690v1
@@ -988,14 +988,6 @@ Discrete collision checks can miss contact during a soft robot's motion. We coup
 
 Summary: The independently fitted map predicts 100 centerline nodes from three activations.
 
-## How dissipative can Oldroyd-B?
-URL: https://arxiv.org/abs/2612.47524v1
-Page: /papers/2612-47524/index.md
-
-A mathematical approach called the background method has been used to derive bounds on turbulent averages in a number of fluid models governed by the Navier-Stokes or Boussinesq equations. For the first time, Chen et al. (J. Fluid Mech. 1038:A26, 2026) have extended this approach to a viscoelastic model, where the conformation tensor brings new difficulties but also new flexibility in the method. They obtain bounds on mean dissipation in a regime of strong inertial turbulence with weak viscoelasticity. This raises the open challenge of treating strongly viscoelastic fluids, where the mathematical impediment resembles the impediment to surpassing the energy method in stability analysis.
-
-Summary: 1038:A26, 2026) have extended this approach to a viscoelastic model, where the conformation tensor brings new difficulties but also new flexibility in the method.
-
 ## A three-dimensional gas-kinetic scheme for hypersonic flows in thermochemical nonequilibrium
 URL: https://arxiv.org/abs/2612.38832v1
 Page: /papers/2612-38832/index.md
@@ -1003,6 +995,14 @@ Page: /papers/2612-38832/index.md
 We develop a three-dimensional reactive two-temperature gas-kinetic scheme (R2T-GKS) for hypersonic flows in thermochemical nonequilibrium. The scheme couples finite-rate air chemistry, vibrational relaxation and species transport. The finite-volume update advances the mass and momentum of each of five neutral species and two mixture energies, total and vibrational--electronic. Moments of reconstructed species distributions give the interface fluxes, including the enthalpy carried by diffusion. We derive the interspecies drag coefficients from binary diffusivities to recover Stefan--Maxwell diffusion in smooth, nonreacting flows with fast mechanical relaxation. A catalytic kinetic wall boundary condition redistributes the incident mass among the emitted species according to the prescribed catalytic efficiencies while conserving each element. The incident and emitted distributions also yield the wall heat flux. We verify the source terms in a homogeneous reactor. In a smooth periodic diffusion test on 128 cells, the diffusion fluxes differ from an independent Stefan--Maxwell solution by 0.163% in the relative $L_2$ norm. In a linearized steady diffusion test with constant drag, the corrected interface flux removes a uniform bias in the species mass flux. For the HEG 627 cylinder, full catalysis increases near-stagnation heating by 10.85% relative to a non-catalytic wall. For the ELECTRE blunt cone, we compare the predicted wall heat flux with flight measurements and the bow-shock stand-off distance with published numerical results. For Apollo AS-202, the mean absolute difference from the flight medians at 19 calorimeters is 1.67 $\mathrm{kW/m^2}$ over a measured range of 1.22--43.74 $\mathrm{kW/m^2}$. Local afterbody heating remains sensitive to mesh resolution and iteration history.
 
 Summary: We develop a three-dimensional reactive two-temperature gas-kinetic scheme (R2T-GKS) for hypersonic flows in thermochemical nonequilibrium.
+
+## How dissipative can Oldroyd-B?
+URL: https://arxiv.org/abs/2612.47524v1
+Page: /papers/2612-47524/index.md
+
+A mathematical approach called the background method has been used to derive bounds on turbulent averages in a number of fluid models governed by the Navier-Stokes or Boussinesq equations. For the first time, Chen et al. (J. Fluid Mech. 1038:A26, 2026) have extended this approach to a viscoelastic model, where the conformation tensor brings new difficulties but also new flexibility in the method. They obtain bounds on mean dissipation in a regime of strong inertial turbulence with weak viscoelasticity. This raises the open challenge of treating strongly viscoelastic fluids, where the mathematical impediment resembles the impediment to surpassing the energy method in stability analysis.
+
+Summary: 1038:A26, 2026) have extended this approach to a viscoelastic model, where the conformation tensor brings new difficulties but also new flexibility in the method.
 
 ## Electrorefraction in $InAs/In(Ga)As$ quantum dots: Comparison between non-intentionally doped and p-doped barrier
 URL: https://arxiv.org/abs/2612.38855v1
@@ -1132,14 +1132,6 @@ Power systems with a growing share of intermittent renewable generation need inc
 
 Summary: In simulation on a 200-home fleet over three Belgian winters, dispatch delivers the committed plan with an imbalance of about 11% of the committed energy.
 
-## Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning
-URL: https://arxiv.org/abs/2612.40455v1
-Page: /papers/2612-40455/index.md
-
-Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples provide problem-specific information about obstacles. This article introduces Fuzzy Learning Informed Trees (FLIT*), which uses a duo-branch Takagi--Sugeno--Kang fuzzy system to adapt the batch size and neighbor count from global and local invalid-sample ratios and a clipped proxy for the informed set's Lebesgue measure. Moreover, FLIT* trains both actors with deep deterministic policy gradient (DDPG), using separate critics and shared path-cost rewards discounted from each actor's decision time. This design helps the search find feasible paths sooner and refine them within the planning budget while maintaining high success rates in confined environments. Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\mathbb{R}^4$ to $\mathbb{R}^{16}$. We also validate FLIT* on two real-world robot manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/FLIT-DuoFuzzy/
-
-Summary: Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\mathbb{R}^4$ to $\mathbb{R}^{16}$.
-
 ## Wink: An Open-Source Reconfigurable Modular Wearable Platform for Multisite Health Monitoring
 URL: https://arxiv.org/abs/2612.44804v1
 Page: /papers/2612-44804/index.md
@@ -1147,6 +1139,14 @@ Page: /papers/2612-44804/index.md
 Wearable healthcare systems are emerging as promising tools for the future of healthcare, enabling the monitoring of health parameters beyond episodic measurements in healthcare facilities. However, available solutions for customers and researchers face several challenges. This includes costs, licensing limitations, access to raw data, robustness, compactness, comfort, extended and multisite wearability, configurability, and extensibility. In this paper, we introduce Wink (Wearable Link), an open-source modular, reconfigurable wearable platform featuring interchangeable plug-and-play sensing, actuation, power and processing modules, as well as a plug-and-play software lab, i.e., an Android application for configuration, signal processing, visualization, and recording. Its permissive license and open-source ecosystem promote transparency, reproducibility, rapid prototyping and lower barriers to adoption for researchers and end-users, giving them full control over their data, software, and hardware. While application-specific designs limit hardware reuse and adaptability, increase manufacturing costs and resource demands, our plug-and-play software and hardware turn Wink into a lego-land for wearable healthcare. We evaluated five wearable configurations across four representative use cases, leading to high usability of collected data and accuracy of measurements. Our experiments demonstrate Wink's versatility as a reconfigurable, extensible, reusable platform supporting multimodal health monitoring with high accuracy and reliability, accelerating wearable healthcare research, development, and adoption.
 
 Summary: While application-specific designs limit hardware reuse and adaptability, increase manufacturing costs and resource demands, our plug-and-play software and hardware turn Wink into a lego-land for wearable healthcare.
+
+## Duo-Branch Fuzzy System via DDPG with Shared Rewards for Batch and Neighbor Decisions in Motion Planning
+URL: https://arxiv.org/abs/2612.40455v1
+Page: /papers/2612-40455/index.md
+
+Robot motion planning often involves searching high-dimensional, continuous configuration spaces. Popular informed planners such as Batch Informed Trees (BIT*) build graphs from batches of sampled states to prioritize candidate connections. However, valid states are hard to sample in narrow passages, and standard rules for batch size and neighbor count ignore where samples lie in obstacles, even though those samples provide problem-specific information about obstacles. This article introduces Fuzzy Learning Informed Trees (FLIT*), which uses a duo-branch Takagi--Sugeno--Kang fuzzy system to adapt the batch size and neighbor count from global and local invalid-sample ratios and a clipped proxy for the informed set's Lebesgue measure. Moreover, FLIT* trains both actors with deep deterministic policy gradient (DDPG), using separate critics and shared path-cost rewards discounted from each actor's decision time. This design helps the search find feasible paths sooner and refine them within the planning budget while maintaining high success rates in confined environments. Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\mathbb{R}^4$ to $\mathbb{R}^{16}$. We also validate FLIT* on two real-world robot manipulation tasks. A website showcasing our method and experimental results is available at: https://robotzld-lab.github.io/FLIT-DuoFuzzy/
+
+Summary: Through simulations and real-world experiments, we show that FLIT* achieves the lowest median time to the initial path and the lowest median final path cost among the tested planners on 12 tasks in dimensions ranging from $\mathbb{R}^4$ to $\mathbb{R}^{16}$.
 
 ## Quantum Chemical Diagnostics for Reactive Atmospheric Intermediates
 URL: https://arxiv.org/abs/2612.38909v1
@@ -1204,14 +1204,6 @@ Structured-light projection for endoscopic 3D metrology requires compact optics 
 
 Summary: Structured-light projection for endoscopic 3D metrology requires compact optics that can generate distinct illumination patterns within the limited space of a probe head.
 
-## Fixed-order stabilization in the Belgian chocolate problem
-URL: https://arxiv.org/abs/2612.44893v1
-Page: /papers/2612-44893/index.md
-
-For the Belgian chocolate problem with arbitrary proper controllers, we determine the stabilization threshold at every order. At order $2m$ the limiting controllers are selected by comparing ordered binary trees with $m$ leaves. Every even-order maximizer has the factorization proposed by Charles and Boston, up to scaling and reversal. The odd bounds $n>1$ that improve on $n-1$ are $3,5,7$. A common system of real equations and linear inequalities handles both parities. We obtain a two-term expansion of the loss relative to unrestricted order, with an explicit positive coefficient of $n^{-1}$ and a negative coefficient of $n^{-4/3}$. For even $n$ we use $\exp(O(\log^3(n+1)))$ bit operations to construct a list containing every winning tree and an isolated algebraic encoding of the threshold, a controller and the number of winners. The encoding of the threshold and a limiting controller extends to every order. Printing a winning tree and deciding uniqueness take $O(\log^3(n+1))$ additional nonadaptive $\mathsf{PosSLP}$ queries. Our unconditional algorithm for this explicit output takes $2^{O(n)}$ bit operations and polynomial space. We certify a unique winning tree at every even order through $8192$ and at infinitely many larger orders. A positive proportion of sizes are skipped by every linear price on leaves for squared height.
-
-Summary: At order $2m$ the limiting controllers are selected by comparing ordered binary trees with $m$ leaves.
-
 ## LLM-Assisted Adaptive MILP for Load Restoration with Heterogeneous Operational Information
 URL: https://arxiv.org/abs/2612.40459v1
 Page: /papers/2612-40459/index.md
@@ -1219,6 +1211,14 @@ Page: /papers/2612-40459/index.md
 Post-disaster load restoration requires adapting optimization models as system conditions and operational requirements evolve. This paper proposes a large language model (LLM)-assisted framework for incorporating heterogeneous operational information into load restoration decision-making without requiring operators to manually modify the underlying optimization model. The framework interprets natural-language operational messages and translates actionable requirements into structured rules selected from a catalog of 16 predefined rule types. Candidate rules undergo multi-stage validation, including statement-level verification, equipment grounding, conflict detection, and operational feasibility checks, with operator supervision before incorporation into the restoration model. Validated and approved rules are translated into mathematical model modifications through predefined procedures, while operator corrections provide reusable guidance to improve subsequent interpretations without retraining the LLM. Evaluated on 425 test cases across ten evaluation tiers, the full framework achieves overall rule-generation accuracies of 98.3%, 97.7%, and 84.6% with Gemma~4~31B, Qwen3.8-27B, and gpt-oss-120b, respectively, compared with 37.4--47.5% without the framework.
 
 Summary: The framework interprets natural-language operational messages and translates actionable requirements into structured rules selected from a catalog of 16 predefined rule types.
+
+## Fixed-order stabilization in the Belgian chocolate problem
+URL: https://arxiv.org/abs/2612.44893v1
+Page: /papers/2612-44893/index.md
+
+For the Belgian chocolate problem with arbitrary proper controllers, we determine the stabilization threshold at every order. At order $2m$ the limiting controllers are selected by comparing ordered binary trees with $m$ leaves. Every even-order maximizer has the factorization proposed by Charles and Boston, up to scaling and reversal. The odd bounds $n>1$ that improve on $n-1$ are $3,5,7$. A common system of real equations and linear inequalities handles both parities. We obtain a two-term expansion of the loss relative to unrestricted order, with an explicit positive coefficient of $n^{-1}$ and a negative coefficient of $n^{-4/3}$. For even $n$ we use $\exp(O(\log^3(n+1)))$ bit operations to construct a list containing every winning tree and an isolated algebraic encoding of the threshold, a controller and the number of winners. The encoding of the threshold and a limiting controller extends to every order. Printing a winning tree and deciding uniqueness take $O(\log^3(n+1))$ additional nonadaptive $\mathsf{PosSLP}$ queries. Our unconditional algorithm for this explicit output takes $2^{O(n)}$ bit operations and polynomial space. We certify a unique winning tree at every even order through $8192$ and at infinitely many larger orders. A positive proportion of sizes are skipped by every linear price on leaves for squared height.
+
+Summary: At order $2m$ the limiting controllers are selected by comparing ordered binary trees with $m$ leaves.
 
 ## The dip and the hump of the log-law indicator function: a universal inner structure of wall turbulence
 URL: https://arxiv.org/abs/2612.35970v1
@@ -1348,13 +1348,13 @@ We analyse origin-invariance in cavity Born-Oppenheimer coupled cluster (CBO-CC)
 
 Summary: A connection between CBO-RMP2/-RMP3 and origin-invariant linearized CBO-RCCD (CBO-LinRCCD) indicates that origin-dependence in CBO-RMPn models can be interpreted as truncation artefact, which becomes weaker at higher orders of perturbation theory and vanishes entirely in the infinite-order CBO-LinRCCD limit.
 
-## Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis
-URL: https://arxiv.org/abs/2612.48872v1
-Page: /papers/2612-48872/index.md
+## Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients
+URL: https://arxiv.org/abs/2612.40273v1
+Page: /papers/2612-40273/index.md
 
-Fiber-based surface-enhanced Raman spectroscopy (SERS) is attracting increasing attention as a promising approach for remote, label-free, molecular spectroscopy. However, existing strategies for producing SERS-active fibers still struggle to provide accessible, scalable and versatile fabrication methods. To address these limitations, we present an approach based on low-temperature atmospheric plasma synthesis of uncapped gold nanoparticles and on a scalable integration onto multimode optical fiber tips. We describe the fabrication strategy and the morphology of the nanostructured fiber tips, using FDTD simulations to investigate the electromagnetic enhancement properties and quantitatively describe the role of interparticle interactions considering their spatial arrangement. We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber. As our approach enables fiber-SERS probes without lithographic nanopatterning, added nanoparticle capping agents, or high temperature processing, we view it as a promising contribution towards real-world applications of SERS through fiber.
+Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\mathit{Ma}_{\mathrm{in}}=1.58$ and $5.86$. For the higher Mach number, a characteristic-based reverse-design method is proposed for the external compression field and coupled with compressible equivalent boundary-layer inflow and characteristic relaxation at the upper boundary. At comparable kinematic pressure-gradient strengths, the lower-Mach-number layer thickens downstream, whereas the higher-Mach-number layer contracts by $32.3\%$, with the sonic line moving towards the wall as the Reynolds numbers increase. Mean streamlines descend more steeply than the contracting edge, so that fluid continues to enter the layer. Under nearly isentropic compression, the density rise accompanying modest external deceleration more than offsets the thickening associated with this influx. Despite the contraction, the kinematic shape factor remains nearly constant and the outer velocity defect retains streamwise self-similarity. A local hybrid stress scale incorporating the pressure gradient collapses the peak Reynolds shear stresses across Mach numbers. Owing to the near balance between outward heat transport and inward shear work, the corresponding shear-work scale likewise collapses the outer turbulent heat-flux profiles. At the wall, the skin-friction coefficient rises by $13.1\%$ as the wall-to-edge density ratio increases, while a compressible Renard--Deck decomposition shows that turbulent production, increasingly shifted towards the outer layer, becomes the primary dynamical contributor to skin friction under strong adverse pressure gradients. Strong adverse-pressure-gradient compression preserves the nearly quadratic mean velocity--temperature relation while depressing the adiabatic recovery factor below its zero-pressure-gradient value.
 
-Summary: We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber.
+Summary: Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\mathit{Ma}_{\mathrm{in}}=1.58$ and $5.86$.
 
 ## Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure
 URL: https://arxiv.org/abs/2612.38744v1
@@ -1420,13 +1420,13 @@ Large-scale geophysical flows are primarily governed by geostrophic equilibrium,
 
 Summary: Finally, we apply the proposed schemes to the simulation of a real meteotsunami event, using atmospheric forcing data and realistic topobathymetry.
 
-## Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients
-URL: https://arxiv.org/abs/2612.40273v1
-Page: /papers/2612-40273/index.md
+## Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis
+URL: https://arxiv.org/abs/2612.48872v1
+Page: /papers/2612-48872/index.md
 
-Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\mathit{Ma}_{\mathrm{in}}=1.58$ and $5.86$. For the higher Mach number, a characteristic-based reverse-design method is proposed for the external compression field and coupled with compressible equivalent boundary-layer inflow and characteristic relaxation at the upper boundary. At comparable kinematic pressure-gradient strengths, the lower-Mach-number layer thickens downstream, whereas the higher-Mach-number layer contracts by $32.3\%$, with the sonic line moving towards the wall as the Reynolds numbers increase. Mean streamlines descend more steeply than the contracting edge, so that fluid continues to enter the layer. Under nearly isentropic compression, the density rise accompanying modest external deceleration more than offsets the thickening associated with this influx. Despite the contraction, the kinematic shape factor remains nearly constant and the outer velocity defect retains streamwise self-similarity. A local hybrid stress scale incorporating the pressure gradient collapses the peak Reynolds shear stresses across Mach numbers. Owing to the near balance between outward heat transport and inward shear work, the corresponding shear-work scale likewise collapses the outer turbulent heat-flux profiles. At the wall, the skin-friction coefficient rises by $13.1\%$ as the wall-to-edge density ratio increases, while a compressible Renard--Deck decomposition shows that turbulent production, increasingly shifted towards the outer layer, becomes the primary dynamical contributor to skin friction under strong adverse pressure gradients. Strong adverse-pressure-gradient compression preserves the nearly quadratic mean velocity--temperature relation while depressing the adiabatic recovery factor below its zero-pressure-gradient value.
+Fiber-based surface-enhanced Raman spectroscopy (SERS) is attracting increasing attention as a promising approach for remote, label-free, molecular spectroscopy. However, existing strategies for producing SERS-active fibers still struggle to provide accessible, scalable and versatile fabrication methods. To address these limitations, we present an approach based on low-temperature atmospheric plasma synthesis of uncapped gold nanoparticles and on a scalable integration onto multimode optical fiber tips. We describe the fabrication strategy and the morphology of the nanostructured fiber tips, using FDTD simulations to investigate the electromagnetic enhancement properties and quantitatively describe the role of interparticle interactions considering their spatial arrangement. We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber. As our approach enables fiber-SERS probes without lithographic nanopatterning, added nanoparticle capping agents, or high temperature processing, we view it as a promising contribution towards real-world applications of SERS through fiber.
 
-Summary: Direct numerical simulations of adiabatic flat-plate turbulent boundary layers with adverse pressure gradients are performed at inlet Mach numbers $\mathit{Ma}_{\mathrm{in}}=1.58$ and $5.86$.
+Summary: We demonstrate that our probes can detect rhodamine 6G at concentrations down to 100 nM, with both excitation and signal collection performed through the fiber.
 
 ## Massively Parallel Low-Scaling Random Phase Approximation for Large Finite Systems: Application to Covalent Organic Frameworks
 URL: https://arxiv.org/abs/2612.39362v1

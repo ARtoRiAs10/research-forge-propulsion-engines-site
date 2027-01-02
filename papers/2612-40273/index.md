@@ -4,7 +4,7 @@
 - Authors: Ruixin Li, Fuzhou Lyu, Lihao Zhao, Chunxiao Xu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #50 · Score: 0.3010
+- Rank: #49 · Score: 0.2976
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

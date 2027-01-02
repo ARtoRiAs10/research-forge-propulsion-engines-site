@@ -6,11 +6,11 @@ Week: 2026-W53 · Papers: 547 · Prototypes: 10 · Topics: 9
 
 ## Top picks
 
-- [1. Quantum Grand-Canonical Optimal Transport](/research-forge-propulsion-engines-site/papers/2612-48058/index.md) — score 0.421
+- [1. Quantum Grand-Canonical Optimal Transport](/research-forge-propulsion-engines-site/papers/2612-48058/index.md) — score 0.418
 - [1. Mathematical description of complex chemical kinetics and application to CFD modeling codes](/research-forge-propulsion-engines-site/papers/ntrs-19950042442/index.md) — score 0.113
-- [2. Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.402
+- [2. Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.399
 - [2. Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
-- [3. On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.398
+- [3. On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.394
 
 ## Pages
 

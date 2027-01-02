@@ -4,7 +4,7 @@
 - Authors: Tianshi Cheng, Venkata Dinavahi
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3293
+- Rank: #22 · Score: 0.3255
 - Topics: Engine Control & ML, Heat Transfer
 
 ## Abstract

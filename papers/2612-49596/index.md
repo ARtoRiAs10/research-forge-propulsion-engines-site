@@ -4,7 +4,7 @@
 - Authors: Takeshi Hyodo, Kenji Sawada, Yohei Watanabe, Mitsugu Iwamoto
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #48 · Score: 0.3015
+- Rank: #48 · Score: 0.2977
 - Topics: Engine Control & ML
 
 ## Abstract

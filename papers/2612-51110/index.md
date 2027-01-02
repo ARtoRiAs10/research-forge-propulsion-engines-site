@@ -4,7 +4,7 @@
 - Authors: Zhiwen Xiao, Gexue Ren
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #33 · Score: 0.3146
+- Rank: #33 · Score: 0.3108
 - Topics: Turbomachinery, ICE & Hybrid Powertrains
 
 ## Abstract

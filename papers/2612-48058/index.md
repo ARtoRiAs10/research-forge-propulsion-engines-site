@@ -4,7 +4,7 @@
 - Authors: Mihály A. Csirik
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4215
+- Rank: #1 · Score: 0.4178
 - Topics: Rocket & Jet Propulsion
 
 ## Abstract

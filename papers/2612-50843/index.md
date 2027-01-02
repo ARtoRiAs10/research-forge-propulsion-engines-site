@@ -4,7 +4,7 @@
 - Authors: Armand Wirgin
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3193
+- Rank: #29 · Score: 0.3156
 - Topics: Heat Transfer
 
 ## Abstract

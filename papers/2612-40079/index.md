@@ -4,7 +4,7 @@
 - Authors: Mohamed Khalid M Jaffar, Yi-Hsuan Chen, Michael Otte
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #11 · Score: 0.3510
+- Rank: #11 · Score: 0.3476
 - Topics: Engine Control & ML, Turbomachinery
 
 ## Abstract

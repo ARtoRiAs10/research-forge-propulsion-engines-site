@@ -4,7 +4,7 @@
 - Authors: Qichao Wang, Daoyu Dong
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #47 · Score: 0.3018
+- Rank: #47 · Score: 0.2982
 - Topics: Engine Control & ML
 
 ## Abstract

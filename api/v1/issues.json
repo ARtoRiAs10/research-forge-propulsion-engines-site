@@ -4,7 +4,7 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "paper_ids": [
         "2612.48058",
         "2612.34338",
@@ -54,15 +54,15 @@
         "2612.40455",
         "2612.44893",
         "2612.49596",
-        "2612.48872",
-        "2612.40273"
+        "2612.40273",
+        "2612.48872"
       ],
       "top_picks": [
         {
           "paper_id": "2612.48058",
           "rank": 1,
           "title": "Quantum Grand-Canonical Optimal Transport",
-          "score": 0.421476,
+          "score": 0.417771,
           "topics": [
             "rocket-jet-propulsion"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.34338",
           "rank": 2,
           "title": "Physics-informed and safe reinforcement learning for power and energy systems: A critical review",
-          "score": 0.401918,
+          "score": 0.398692,
           "topics": [
             "ice-hybrid",
             "engine-control-ml",
@@ -84,7 +84,7 @@
           "paper_id": "2612.34778",
           "rank": 3,
           "title": "On the Interaction of Tokens in a Dynamic Field",
-          "score": 0.397668,
+          "score": 0.394442,
           "topics": [
             "ice-hybrid"
           ],

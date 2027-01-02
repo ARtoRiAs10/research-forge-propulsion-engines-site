@@ -4,7 +4,7 @@
 - Authors: Florin Teleanu, Kushal Seetharam, Haribabu Arthanari, Alexej Jerschow
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.3892
+- Rank: #4 · Score: 0.3855
 - Topics: Electric Propulsion
 
 ## Abstract

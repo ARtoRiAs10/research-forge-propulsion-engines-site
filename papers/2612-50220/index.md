@@ -4,7 +4,7 @@
 - Authors: Francis Yunhe Hou, Wei Sun
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.3836
+- Rank: #5 · Score: 0.3799
 - Topics: Engine Control & ML
 
 ## Abstract

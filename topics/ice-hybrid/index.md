@@ -18,14 +18,14 @@ Internal combustion engines, hybrid and electrified powertrains.
 - [Absolute thermodynamic limit to force sensing](/research-forge-propulsion-engines-site/papers/2612-34069/index.md) — score 0.281
 - [Simultaneous Measurement of Non-Commuting Observables: A Polynomial Matrix Programming Approach](/research-forge-propulsion-engines-site/papers/2612-34136/index.md) — score 0.286
 - [Multi-advisor Learning-based Control for Event-driven Home Energy Management Toward Cost Efficiency and Energy Resilience](/research-forge-propulsion-engines-site/papers/2612-34310/index.md) — score 0.283
-- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.402
+- [Physics-informed and safe reinforcement learning for power and energy systems: A critical review](/research-forge-propulsion-engines-site/papers/2612-34338/index.md) — score 0.399
 - [ISL-OR-Agent: Autonomous Optimization Modeling for Traffic Engineering in LEO Satellite Networks](/research-forge-propulsion-engines-site/papers/2612-34426/index.md) — score 0.294
 - [Communication and Control Co-Design for Nonlinear Control-Non-Affine Wireless Systems with Limited Resources](/research-forge-propulsion-engines-site/papers/2612-34456/index.md) — score 0.278
 - [Uncertainty-Aware and Risk-Controlled Identification of Abnormal Parametric Changes in Space Launcher Electrical Valve Actuators](/research-forge-propulsion-engines-site/papers/2612-34471/index.md) — score 0.280
 - [Contraction with respect to the maximum subset-sum norm: theory and applications](/research-forge-propulsion-engines-site/papers/2612-34480/index.md) — score 0.281
 - [Analytic Nuclear Gradients for RI-Doubles Connected Moments: Backward Differentiation, an Orbital Z-Vector, and Lanczos Projection](/research-forge-propulsion-engines-site/papers/2612-34584/index.md) — score 0.277
 - [Myelin Water Imaging at 0.55 T: Feasibility and Effects of Acceleration, Reconstruction, and Denoising](/research-forge-propulsion-engines-site/papers/2612-34693/index.md) — score 0.288
-- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.398
+- [On the Interaction of Tokens in a Dynamic Field](/research-forge-propulsion-engines-site/papers/2612-34778/index.md) — score 0.394
 - [Magnetization as a control variable: visual feedback manipulation of soft magnetic structures](/research-forge-propulsion-engines-site/papers/2612-34932/index.md) — score 0.283
 - [Resistance spot weldability of a 770 MPa TRIP/TWIP medium Mn steel](/research-forge-propulsion-engines-site/papers/2612-34940/index.md) — score 0.285
 - [Mixed Quantum-Classical Approach to Anharmonic Vibrational Frequencies](/research-forge-propulsion-engines-site/papers/2612-35109/index.md) — score 0.278
@@ -38,31 +38,31 @@ Internal combustion engines, hybrid and electrified powertrains.
 - [A Physically Consistent Gradient-Boosted Surrogate for Adequacy Assessment in Wind-Integrated Power Systems with Battery Storage](/research-forge-propulsion-engines-site/papers/2612-36325/index.md) — score 0.296
 - [Model Predictive Online Trajectory Planning for Transient-Aware Energy Management of Fuel Cell Plug-in Hybrid Electric Vehicles](/research-forge-propulsion-engines-site/papers/2612-36601/index.md) — score 0.285
 - [Scaling Hessian Interatomic Potentials via Self-Distillation](/research-forge-propulsion-engines-site/papers/2612-36853/index.md) — score 0.285
-- [What is the best density functional for adsorption? Assessment on CADS36](/research-forge-propulsion-engines-site/papers/2612-37047/index.md) — score 0.350
+- [What is the best density functional for adsorption? Assessment on CADS36](/research-forge-propulsion-engines-site/papers/2612-37047/index.md) — score 0.346
 - [Rotational symmetry and optimal shear dispersion in multiple-relaxation-time regularized lattice Boltzmann models on D3Q27](/research-forge-propulsion-engines-site/papers/2612-37147/index.md) — score 0.299
 - [Toward Disturbance Intelligence: Understanding, Reconstruction, and Utilization of Disturbances in Fixed-Wing Aircraft](/research-forge-propulsion-engines-site/papers/2612-37564/index.md) — score 0.285
 - [Economised open path integrals for nuclear momentum distributions](/research-forge-propulsion-engines-site/papers/2612-37703/index.md) — score 0.303
 - [Spectrally multiplexed and scalable sources of pure single photons in thin-film lithium niobate](/research-forge-propulsion-engines-site/papers/2612-38320/index.md) — score 0.294
 - [Hybrid Riemannian Gradient Tracking for Decentralized Geodesically Convex Optimization](/research-forge-propulsion-engines-site/papers/2612-38385/index.md) — score 0.296
-- [Surface participation of superconducting circuits from two capacitance calculations](/research-forge-propulsion-engines-site/papers/2612-38566/index.md) — score 0.348
-- [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-propulsion-engines-site/papers/2612-38734/index.md) — score 0.342
+- [Surface participation of superconducting circuits from two capacitance calculations](/research-forge-propulsion-engines-site/papers/2612-38566/index.md) — score 0.345
+- [Hermite-Density Mesh Ewald I. Fast and Linear-Scaling Electrostatics for Gaussian-Basis Molecular Electronic Structure](/research-forge-propulsion-engines-site/papers/2612-38734/index.md) — score 0.339
 - [Green hydrogen integration in refineries: optimizing multi-stack electrolyzer and steam-methane reformer operation under renewable intermittency and market exposure](/research-forge-propulsion-engines-site/papers/2612-38744/index.md) — score 0.297
 - [Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins](/research-forge-propulsion-engines-site/papers/2612-39471/index.md) — score 0.296
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-propulsion-engines-site/papers/2612-39707/index.md) — score 0.353
-- [Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients](/research-forge-propulsion-engines-site/papers/2612-40273/index.md) — score 0.301
-- [A mathematical framework for improving first-year electricity delivery during onshore wind repowering](/research-forge-propulsion-engines-site/papers/2612-44133/index.md) — score 0.323
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-propulsion-engines-site/papers/2612-39707/index.md) — score 0.350
+- [Direct numerical simulation of supersonic flat-plate turbulent boundary layers with adverse pressure gradients](/research-forge-propulsion-engines-site/papers/2612-40273/index.md) — score 0.298
+- [A mathematical framework for improving first-year electricity delivery during onshore wind repowering](/research-forge-propulsion-engines-site/papers/2612-44133/index.md) — score 0.319
 - [Guaranteed Transfer of Tabular Q-Learning Policies to Continuous Spaces under Incremental Stability](/research-forge-propulsion-engines-site/papers/2612-44647/index.md) — score 0.304
 - ["Negative Temperature Coefficient" Behavior in Hypergolic Bipropellant Combustion for Orbit-Maneuvering Rocket Engines: The Critical Role of Liquid-Phase Reactions](/research-forge-propulsion-engines-site/papers/2612-44749/index.md) — score 0.295
-- [Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data](/research-forge-propulsion-engines-site/papers/2612-45444/index.md) — score 0.379
-- [RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps](/research-forge-propulsion-engines-site/papers/2612-46444/index.md) — score 0.303
+- [Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data](/research-forge-propulsion-engines-site/papers/2612-45444/index.md) — score 0.375
+- [RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps](/research-forge-propulsion-engines-site/papers/2612-46444/index.md) — score 0.300
 - [Efficient Generalized Kohn-Sham Density Functional Theory within an Orthogonalized Projector Augmented Wave Framework](/research-forge-propulsion-engines-site/papers/2612-46955/index.md) — score 0.297
 - [Effects of Rotor Speed Modulation on Hydraulic Performance and Internal Flow Structures in a Centrifugal Left Ventricular Assist Device](/research-forge-propulsion-engines-site/papers/2612-47025/index.md) — score 0.299
-- [Anisotropic planetary fluids](/research-forge-propulsion-engines-site/papers/2612-47107/index.md) — score 0.306
-- [Minimum-Displacement Safe Admission to Open Formations Under Fixed Deadlines](/research-forge-propulsion-engines-site/papers/2612-48141/index.md) — score 0.323
-- [A unified theory of modal analysis in fluid flows](/research-forge-propulsion-engines-site/papers/2612-48785/index.md) — score 0.326
-- [Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis](/research-forge-propulsion-engines-site/papers/2612-48872/index.md) — score 0.301
-- [Topology Optimized Integrated Silicon Nitride Mode Converters in Visible Range](/research-forge-propulsion-engines-site/papers/2612-50327/index.md) — score 0.319
-- [Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points](/research-forge-propulsion-engines-site/papers/2612-51110/index.md) — score 0.315
+- [Anisotropic planetary fluids](/research-forge-propulsion-engines-site/papers/2612-47107/index.md) — score 0.302
+- [Minimum-Displacement Safe Admission to Open Formations Under Fixed Deadlines](/research-forge-propulsion-engines-site/papers/2612-48141/index.md) — score 0.319
+- [A unified theory of modal analysis in fluid flows](/research-forge-propulsion-engines-site/papers/2612-48785/index.md) — score 0.322
+- [Nanostructured multi-mode optical fiber SERS probes using self-assembly of gold nanoparticles from atmospheric plasma synthesis](/research-forge-propulsion-engines-site/papers/2612-48872/index.md) — score 0.298
+- [Topology Optimized Integrated Silicon Nitride Mode Converters in Visible Range](/research-forge-propulsion-engines-site/papers/2612-50327/index.md) — score 0.316
+- [Post-linearization physical-state realization for constrained rigid-flexible multibody systems at moving operating points](/research-forge-propulsion-engines-site/papers/2612-51110/index.md) — score 0.311
 - [Critical evaluation of Jet-A spray combustion using propane chemical kinetics in gas turbine combustion simulated by KIVA-2](/research-forge-propulsion-engines-site/papers/ntrs-19900016854/index.md) — score 0.090
 - [Application of mixing-controlled combustion models to gas turbine combustors](/research-forge-propulsion-engines-site/papers/ntrs-19910012813/index.md) — score 0.100
 - [Jet-A reaction mechanism study for combustion application](/research-forge-propulsion-engines-site/papers/ntrs-19910021867/index.md) — score 0.077

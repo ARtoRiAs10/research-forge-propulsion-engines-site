@@ -4,7 +4,7 @@
 - Authors: Zhiyi Cheng, Shun Cheng
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #40 · Score: 0.3072
+- Rank: #40 · Score: 0.3036
 - Topics: Engine Control & ML
 
 ## Abstract

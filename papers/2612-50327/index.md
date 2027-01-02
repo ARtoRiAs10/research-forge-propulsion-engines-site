@@ -4,7 +4,7 @@
 - Authors: Qiyuan Sheng, Humeyra Caglayan
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3195
+- Rank: #28 · Score: 0.3157
 - Topics: ICE & Hybrid Powertrains
 
 ## Abstract

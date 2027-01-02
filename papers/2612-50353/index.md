@@ -4,7 +4,7 @@
 - Authors: Ianto Cannon, Daniel Morón, Marc Avila, Alberto Vela-Martín
 - Published: 2026-12-31 · Venue: Proc. 14th Int. Symp. Turbul. Shear Flow Phenom. (TSFP14), Paper 262 (2026)
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3219
+- Rank: #27 · Score: 0.3181
 - Topics: Turbomachinery
 
 ## Abstract

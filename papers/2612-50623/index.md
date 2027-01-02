@@ -4,7 +4,7 @@
 - Authors: Arthur Fyon, Julien Brandoit, Pierre Sacré, Guillaume Drion, Christian Fernandez Lorden, Gustave Bainier
 - Published: 2026-12-31 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.3789
+- Rank: #6 · Score: 0.3752
 - Topics: Turbomachinery
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Yuanming Su, Xin Liu
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #37 · Score: 0.3119
+- Rank: #37 · Score: 0.3082
 - Topics: Turbomachinery
 
 ## Abstract
